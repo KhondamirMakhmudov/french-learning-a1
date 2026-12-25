@@ -1,0 +1,776 @@
+[
+{
+"id": "51",
+"p": 126,
+"t": "Il y a deux ans, pendant deux ans, depuis deux ans, dans deux ans",
+"s": "Vaqt: … oldin, … davomida, …dan beri, … dan keyin",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "O'zbekchada «ikki yil **oldin**», «ikki yil **davomida**», «ikki yil**dan beri**», «ikki yil**dan keyin**» deymiz. Fransuz tilida bu to'rt ma'no uchun to'rtta so'z bor va ular sondan **oldin** keladi.",
+"_pre": 1
+},
+{
+"t": [
+[
+"Predlog",
+"Ma'nosi",
+"Zamon",
+"Misol"
+],
+[
+"**il y a**",
+"… oldin",
+"o'tgan",
+"Je suis arrivé **il y a** deux ans."
+],
+[
+"**pendant**",
+"… davomida",
+"tugallangan",
+"J'ai travaillé **pendant** deux ans."
+],
+[
+"**depuis**",
+"…dan beri",
+"hozirgi (davom etmoqda)",
+"J'habite ici **depuis** deux ans."
+],
+[
+"**dans**",
+"… dan keyin",
+"kelasi",
+"Je pars **dans** deux jours."
+]
+]
+},
+{
+"w": "**depuis** bilan fe'l hozirgi zamonda bo'ladi, chunki ish hali davom etmoqda: **J'apprends le français depuis un mois.**"
+}
+],
+"v": [
+[
+"il y a",
+"ilya",
+"… oldin"
+],
+[
+"pendant",
+"pandan",
+"… davomida"
+],
+[
+"depuis",
+"döpüi",
+"…dan beri"
+],
+[
+"dans",
+"dan",
+"… dan keyin"
+],
+[
+"un an",
+"önan",
+"bir yil"
+],
+[
+"un mois",
+"ön mua",
+"bir oy"
+],
+[
+"une semaine",
+"ün sömen",
+"bir hafta"
+],
+[
+"une minute",
+"ün minüt",
+"bir daqiqa"
+]
+],
+"x": [
+{
+"q": "Je suis arrivé ___ deux ans. (oldin)",
+"a": [
+"il y a"
+],
+"e": "… oldin: **il y a**."
+},
+{
+"q": "J'ai travaillé ___ trois heures. (davomida)",
+"a": [
+"pendant"
+],
+"e": "… davomida: **pendant**."
+},
+{
+"q": "J'habite à Tachkent ___ 2020. (…dan beri)",
+"a": [
+"depuis"
+],
+"e": "…dan beri: **depuis**."
+},
+{
+"q": "Le train part ___ dix minutes. (keyin)",
+"a": [
+"dans"
+],
+"e": "… dan keyin: **dans**."
+},
+{
+"q": "J'apprends le français ___ un mois.",
+"c": [
+"il y a",
+"pendant",
+"depuis",
+"dans"
+],
+"a": "depuis",
+"e": "Hali davom etmoqda: **depuis**."
+},
+{
+"q": "Il est parti ___ une semaine.",
+"c": [
+"il y a",
+"pendant",
+"depuis",
+"dans"
+],
+"a": "il y a",
+"e": "O'tgan, … oldin: **il y a**."
+},
+{
+"q": "Je reviens ___ une heure.",
+"c": [
+"il y a",
+"pendant",
+"depuis",
+"dans"
+],
+"a": "dans",
+"e": "Kelajak, … dan keyin: **dans**."
+}
+],
+"d": "Ish qachon bo'lganini va qancha davom etganini aytish: «ikki yil oldin», «ikki yildan beri».",
+"en": "Time expressions: il y a (ago), pendant (for/during), depuis (since/for), dans (in)."
+},
+{
+"id": "52",
+"p": 128,
+"t": "Où ? Quand ? Comment ? Combien ? Pourquoi ?",
+"s": "So'roq so'zlari: qayerda? qachon? qanday? qancha? nega?",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "5-darsda «ha / yo'q» savollarini o'rgandik. Endi ma'lumot so'raydigan savollar: qayerda, qachon, qanday va hokazo. So'roq so'zini gapning boshiga yoki (so'zlashuvda) oxiriga qo'yish mumkin.",
+"_pre": 1
+},
+{
+"t": [
+[
+"So'z",
+"Ma'nosi"
+],
+[
+"où ?",
+"qayerda? qayerga?"
+],
+[
+"quand ?",
+"qachon?"
+],
+[
+"comment ?",
+"qanday?"
+],
+[
+"combien ?",
+"qancha? necha?"
+],
+[
+"pourquoi ?",
+"nega?"
+]
+]
+},
+{
+"h": "Savolning 3 shakli"
+},
+{
+"p": "1) **Vous habitez où ?** (so'zlashuv) · 2) **Où est-ce que vous habitez ?** · 3) **Où habitez-vous ?** (rasmiy)"
+},
+{
+"h": "Pourquoi → parce que"
+},
+{
+"p": "**Pourquoi** savoliga **Parce que …** (chunki) bilan javob beriladi: **— Pourquoi tu apprends le français ? — Parce que je veux aller au Canada.**"
+}
+],
+"v": [
+[
+"où",
+"u",
+"qayerda, qayerga"
+],
+[
+"quand",
+"kan",
+"qachon"
+],
+[
+"comment",
+"koman",
+"qanday"
+],
+[
+"combien",
+"konbyan",
+"qancha"
+],
+[
+"pourquoi",
+"purkua",
+"nega"
+],
+[
+"parce que",
+"pars kö",
+"chunki"
+],
+[
+"coûter",
+"kute",
+"turmoq (narx)"
+],
+[
+"un euro",
+"önörö",
+"yevro"
+]
+],
+"x": [
+{
+"q": "___ habitez-vous ? — À Tachkent.",
+"a": [
+"Où"
+],
+"e": "Joy: **où**."
+},
+{
+"q": "___ partez-vous ? — Demain.",
+"a": [
+"Quand"
+],
+"e": "Vaqt: **quand**."
+},
+{
+"q": "___ allez-vous ? — Très bien, merci.",
+"a": [
+"Comment"
+],
+"e": "Holat: **comment**."
+},
+{
+"q": "___ ça coûte ? — Dix euros.",
+"a": [
+"Combien"
+],
+"e": "Narx: **combien**."
+},
+{
+"q": "___ tu apprends le français ? — Parce que je veux aller au Canada.",
+"a": [
+"Pourquoi"
+],
+"e": "Sabab: **pourquoi**."
+},
+{
+"q": "— Pourquoi tu restes ? — ___ je suis fatigué.",
+"a": [
+"Parce que"
+],
+"e": "Javob: **parce que**."
+},
+{
+"q": "___ de frères as-tu ? — Deux.",
+"a": [
+"Combien"
+],
+"e": "Miqdor: **combien de**."
+}
+],
+"d": "Ma'lumot so'raydigan savollarni tuzish va «chunki» bilan javob berish.",
+"en": "Question words: où, quand, comment, combien, pourquoi (+ parce que)."
+},
+{
+"id": "53",
+"p": 130,
+"t": "Qui habite ici ? Qu'est-ce qu'il fait ? Quelle est sa profession ?",
+"s": "So'roq so'zlari: kim? nima? qaysi?",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "O'zbek tilida «kim?», «nima?», «qaysi?» so'zlari o'zgarmaydi. Fransuz tilida esa **quel** (qaysi) ot bilan rod va sonda moslashadi va to'rt shaklga ega: **quel, quelle, quels, quelles**.",
+"_pre": 1
+},
+{
+"h": "Qui — kim?"
+},
+{
+"p": "**Qui habite ici ?** — Bu yerda kim yashaydi? **Qui** dan keyin to'g'ridan-to'g'ri fe'l keladi."
+},
+{
+"h": "Qu'est-ce que — nima?"
+},
+{
+"p": "**Qu'est-ce que tu fais ?** — Nima qilyapsan? Unli oldida **qu'est-ce qu'**: **Qu'est-ce qu'il mange ?** Rasmiy shakli: **Que fais-tu ?**"
+},
+{
+"h": "Quel — qaysi?"
+},
+{
+"p": "**quel** ot bilan moslashadi:"
+},
+{
+"t": [
+[
+"",
+"Birlik",
+"Ko'plik"
+],
+[
+"Erkak rodi",
+"quel",
+"quels"
+],
+[
+"Ayol rodi",
+"quelle",
+"quelles"
+]
+]
+},
+{
+"e": [
+[
+"Quel est ton nom ?",
+"Isming nima?"
+],
+[
+"Quelle est sa profession ?",
+"Uning kasbi nima?"
+],
+[
+"Quelles langues parlez-vous ?",
+"Qaysi tillarda gapirasiz?"
+]
+]
+}
+],
+"v": [
+[
+"qui",
+"ki",
+"kim"
+],
+[
+"qu'est-ce que",
+"keskö",
+"nima"
+],
+[
+"quel / quelle",
+"kel",
+"qaysi"
+],
+[
+"le nom",
+"lö non",
+"ism"
+],
+[
+"la profession",
+"la profesyon",
+"kasb"
+],
+[
+"une langue",
+"ün lang",
+"til"
+],
+[
+"l'adresse",
+"ladres",
+"manzil"
+]
+],
+"x": [
+{
+"q": "___ habite ici ? — Paul.",
+"a": [
+"Qui"
+],
+"e": "Odam: **qui**."
+},
+{
+"q": "___ tu fais ? — Je travaille.",
+"a": [
+"Qu'est-ce que"
+],
+"e": "Narsa, ish: **qu'est-ce que**."
+},
+{
+"q": "Qu'est-ce ___ il mange ?",
+"a": [
+"qu'"
+],
+"e": "Unli oldida **qu'**."
+},
+{
+"q": "___ est ton nom ?",
+"a": [
+"Quel"
+],
+"e": "**le nom** erkak rodi: **quel**."
+},
+{
+"q": "___ est sa profession ?",
+"a": [
+"Quelle"
+],
+"e": "**la profession** ayol rodi: **quelle**."
+},
+{
+"q": "___ langues parlez-vous ?",
+"a": [
+"Quelles"
+],
+"e": "Ayol rodi, ko'plik: **quelles**."
+},
+{
+"q": "___ livres lisez-vous ?",
+"a": [
+"Quels"
+],
+"e": "Erkak rodi, ko'plik: **quels**."
+},
+{
+"q": "___ est ton adresse ?",
+"a": [
+"Quelle"
+],
+"e": "**l'adresse** ayol rodi: **quelle**."
+}
+],
+"d": "Odam haqida (qui), narsa yoki ish haqida (qu'est-ce que) va tanlov haqida (quel) so'rash.",
+"en": "Asking about people and things: qui, qu'est-ce que, quel / quelle."
+},
+{
+"id": "54",
+"p": 132,
+"t": "Il ne dit rien. Il ne sort jamais. Il ne rit plus.",
+"s": "Inkor (2): hech narsa, hech qachon, endi … emas, hech kim",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "**ne … pas** — oddiy inkor. **pas** o'rniga boshqa so'z qo'yib, inkorning ma'nosini aniqlashtirish mumkin: **rien** (hech narsa), **jamais** (hech qachon), **plus** (endi … emas), **personne** (hech kim).",
+"_pre": 1
+},
+{
+"p": "O'zbekchadagi kabi fransuz tilida ham ikki inkor so'z birga keladi: «U **hech narsa** de**ma**ydi» → **Il ne dit rien.**",
+"_pre": 1
+},
+{
+"t": [
+[
+"Inkor",
+"Ma'nosi",
+"Misol"
+],
+[
+"ne … pas",
+"… emas",
+"Il ne sort pas."
+],
+[
+"ne … rien",
+"hech narsa",
+"Il ne dit **rien**."
+],
+[
+"ne … jamais",
+"hech qachon",
+"Il ne sort **jamais**."
+],
+[
+"ne … plus",
+"endi … emas",
+"Il ne rit **plus**."
+],
+[
+"ne … personne",
+"hech kim",
+"Je ne vois **personne**."
+]
+]
+},
+{
+"p": "Tasdiq shakllari: **quelque chose** (nimadir) → **rien**; **toujours / souvent** → **jamais**; **encore** (hali ham) → **plus**; **quelqu'un** (kimdir) → **personne**."
+},
+{
+"p": "Ega bo'lib kelishi ham mumkin: **Personne ne vient. Rien n'est facile.**"
+}
+],
+"v": [
+[
+"rien",
+"ryan",
+"hech narsa"
+],
+[
+"jamais",
+"jame",
+"hech qachon"
+],
+[
+"plus",
+"plü",
+"endi (inkorda)"
+],
+[
+"personne",
+"person",
+"hech kim"
+],
+[
+"quelque chose",
+"kelkö shoz",
+"nimadir"
+],
+[
+"quelqu'un",
+"kelkön",
+"kimdir"
+],
+[
+"encore",
+"ankor",
+"hali ham, yana"
+],
+[
+"toujours",
+"tujur",
+"doim"
+],
+[
+"rire",
+"rir",
+"kulmoq"
+],
+[
+"fumer",
+"füme",
+"chekmoq"
+]
+],
+"x": [
+{
+"i": "Inkor qiling",
+"q": "Il dit quelque chose.",
+"a": [
+"Il ne dit rien."
+],
+"e": "**quelque chose → rien**."
+},
+{
+"i": "Inkor qiling",
+"q": "Il sort toujours.",
+"a": [
+"Il ne sort jamais."
+],
+"e": "**toujours → jamais**."
+},
+{
+"i": "Inkor qiling",
+"q": "Il rit encore.",
+"a": [
+"Il ne rit plus."
+],
+"e": "**encore → plus**."
+},
+{
+"i": "Inkor qiling",
+"q": "Je vois quelqu'un.",
+"a": [
+"Je ne vois personne."
+],
+"e": "**quelqu'un → personne**."
+},
+{
+"q": "Je ne mange ___ de viande. (endi)",
+"a": [
+"plus"
+],
+"e": "Endi … emas: **ne … plus**."
+},
+{
+"q": "Elle ne fume ___. (hech qachon)",
+"a": [
+"jamais"
+],
+"e": "**ne … jamais**."
+},
+{
+"q": "Il n'y a ___ dans la rue. (hech kim)",
+"a": [
+"personne"
+],
+"e": "**ne … personne**."
+},
+{
+"q": "Je ne comprends ___. (hech narsa)",
+"a": [
+"rien"
+],
+"e": "**ne … rien**."
+}
+],
+"d": "ne … pas dan tashqari inkor shakllari: «U hech narsa demaydi», «U hech qachon chiqmaydi».",
+"en": "Other negations: ne … rien (nothing), jamais (never), plus (no longer), personne (nobody)."
+},
+{
+"id": "55",
+"p": 134,
+"t": "Il n'a pas mangé. Il n'est pas sorti.",
+"s": "O'tgan zamonda inkor va savol",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "O'tgan zamonda fe'l ikki qismdan iborat: **avoir / être** + participe passé. Inkorda **ne … pas** faqat birinchi qismni, ya'ni yordamchi fe'lni o'raydi: **Il n'a pas mangé.**",
+"_pre": 1
+},
+{
+"h": "Inkor"
+},
+{
+"p": "**ne … pas** yordamchi fe'l (**avoir / être**) atrofida turadi: **Il n'a pas mangé. Il n'est pas sorti.**"
+},
+{
+"p": "O'zlik fe'llarda: **Je ne me suis pas levé.**"
+},
+{
+"p": "**rien, jamais, plus** ham shu joyda: **Je n'ai rien vu. Il n'est jamais allé en France.** Lekin **personne** participedan keyin keladi: **Je n'ai vu personne.**"
+},
+{
+"h": "Savol"
+},
+{
+"p": "**Tu as mangé ?** · **Est-ce que tu as mangé ?** · **As-tu mangé ?**"
+}
+],
+"v": [
+[
+"déjà",
+"deja",
+"allaqachon"
+],
+[
+"pas encore",
+"pazankor",
+"hali … emas"
+],
+[
+"la clé",
+"la kle",
+"kalit"
+],
+[
+"l'examen",
+"legzamen",
+"imtihon"
+]
+],
+"x": [
+{
+"i": "Inkor qiling",
+"q": "J'ai mangé.",
+"a": [
+"Je n'ai pas mangé."
+],
+"e": "**ne** + **ai** + **pas** + mangé."
+},
+{
+"i": "Inkor qiling",
+"q": "Elle est partie.",
+"a": [
+"Elle n'est pas partie."
+],
+"e": "**n'est pas partie**."
+},
+{
+"i": "Inkor qiling",
+"q": "Nous avons vu le film.",
+"a": [
+"Nous n'avons pas vu le film."
+],
+"e": "**n'avons pas vu**."
+},
+{
+"q": "Il ___ rien compris.",
+"a": [
+"n'a"
+],
+"e": "**il n'a rien compris**."
+},
+{
+"q": "Je n'ai vu ___. (hech kim)",
+"a": [
+"personne"
+],
+"e": "**personne** participedan keyin."
+},
+{
+"i": "Est-ce que bilan savol tuzing",
+"q": "Tu as fini.",
+"a": [
+"Est-ce que tu as fini ?"
+],
+"e": "**Est-ce que** + gap."
+},
+{
+"q": "Ils ne ___ jamais allés en France.",
+"a": [
+"sont"
+],
+"e": "**aller** — **être**: **ils ne sont jamais allés**."
+},
+{
+"i": "Inkor qiling",
+"q": "Je me suis levé tôt.",
+"a": [
+"Je ne me suis pas levé tôt."
+],
+"e": "**ne** olmoshdan oldin, **pas** yordamchi fe'ldan keyin."
+}
+],
+"d": "«Ovqatlanmadim», «U chiqmadi», «Tugatdingmi?» kabi gaplarni tuzish.",
+"en": "Negation and questions in the passé composé: Il n'a pas mangé."
+}
+]

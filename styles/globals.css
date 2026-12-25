@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Ranglar RGB formatda: Tailwind'da bg-blue/50 kabi shaffoflik ishlashi uchun */
+:root {
+  --paper: 248 250 255; --card: 255 255 255; --soft: 238 242 254; --ink: 22 32 51; --mute: 95 106 132;
+  --blue: 39 71 212; --bluef: 39 71 212; --red: 224 57 63; --line: 226 232 250;
+  --ok: 17 134 74; --okbg: 228 246 236; --bad: 201 48 43; --badbg: 253 236 235; --warn: 135 89 0; --warnbg: 255 244 220;
+  --rule: rgba(39, 71, 212, .07);
+  color-scheme: light;
+}
+.dark {
+  --paper: 17 20 30; --card: 25 29 43; --soft: 32 37 58; --ink: 233 237 248; --mute: 162 171 196;
+  --blue: 142 165 255; --bluef: 39 71 212; --red: 255 107 111; --line: 37 43 64;
+  --ok: 79 209 141; --okbg: 20 41 31; --bad: 255 123 117; --badbg: 46 24 24; --warn: 242 195 91; --warnbg: 44 36 18;
+  --rule: rgba(142, 165, 255, .06);
+  color-scheme: dark;
+}
+
+html { scroll-padding-top: 72px; }
+body { @apply bg-paper text-ink font-sans antialiased; overflow-x: clip; }
+h1, h2, h3 { @apply font-head tracking-tight; line-height: 1.12; }
+*:focus-visible { outline: 3px solid rgb(var(--red)); outline-offset: 2px; }
+
+@layer components {
+  .card { @apply bg-card border border-line rounded-[18px] shadow-card; }
+  .btn { @apply inline-flex items-center justify-center gap-2 bg-bluef text-white font-semibold px-[18px] rounded-xl min-h-[46px] transition active:scale-[.98]; }
+  .btn-ghost { @apply inline-flex items-center justify-center gap-2 bg-soft text-blue font-semibold px-[18px] rounded-xl min-h-[46px] transition active:scale-[.98]; }
+  .btn-red { @apply inline-flex items-center justify-center gap-2 bg-red text-white font-semibold px-[18px] rounded-xl min-h-[46px]; }
+  .chip { @apply min-h-[36px] px-3 rounded-full bg-soft text-mute text-sm font-semibold; }
+  .chip[aria-pressed='true'] { @apply bg-bluef text-white; }
+  .eyebrow { @apply block font-hand font-bold text-[22px] text-red mb-0.5; }
+  .lead { @apply text-mute mb-6 max-w-[62ch]; }
+  .inp { @apply flex-1 basis-[200px] text-base px-3.5 py-2.5 rounded-xl border-2 border-line bg-paper min-h-[46px] outline-none focus:border-blue; }
+  .tabs { @apply flex gap-1 bg-soft p-1 rounded-[14px] mb-5 overflow-x-auto; }
+  .tab { @apply flex-[1_0_auto] font-semibold px-3.5 text-mute text-[15px] rounded-xl min-h-[44px]; }
+  .tab[aria-selected='true'] { @apply bg-card text-blue shadow-card; }
+  .bar { @apply h-2 rounded-lg bg-line overflow-hidden; }
+  .bar > i { @apply block h-full bg-bluef rounded-lg transition-[width] duration-500; }
+  .bar.red > i { @apply bg-red; }
+  .fb-ok { @apply mt-2.5 rounded-[10px] px-3 py-2.5 text-[15px] bg-okbg text-ok; }
+  .fb-bad { @apply mt-2.5 rounded-[10px] px-3 py-2.5 text-[15px] bg-badbg text-bad; }
+  .fb-warn { @apply mt-2.5 rounded-[10px] px-3 py-2.5 text-[15px] bg-warnbg text-warn; }
+  .sec { @apply text-xl mt-1.5 mb-3; }
+}
+
+/* Daftar varag'i: chiziqlar va qizil hoshiya */
+.paper {
+  position: relative; overflow: hidden;
+  background-image: repeating-linear-gradient(rgb(var(--card)) 0 31px, var(--rule) 31px 32px);
+  padding: 24px 24px 24px 44px;
+}
+.paper::before { content: ''; position: absolute; left: 24px; top: 0; bottom: 0; width: 2px; background: rgb(var(--red)); opacity: .55; }
+
+.rule h3 { @apply text-[19px] mt-6 mb-2 text-blue; }
+.rule h3:first-child { margin-top: 0; }
+.rule p { @apply mb-2.5 max-w-[70ch]; }
+.rule table { @apply border-collapse my-1.5 mb-3.5 text-[15px]; min-width: min(100%, 420px); }
+.rule th, .rule td { @apply border-b border-line px-3 py-2 text-left align-top; }
+.rule th { @apply text-mute font-semibold text-[13px]; }
+
+.blur-uz { filter: blur(6px); cursor: pointer; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

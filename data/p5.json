@@ -1,0 +1,1378 @@
+[
+{
+"id": "36",
+"p": 90,
+"t": "Je grandis, vous grandissez",
+"s": "-ir fe'llar (1): finir turi",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "**-er** fe'llardan keyin ikkinchi katta guruh — **-ir** bilan tugaydigan fe'llar. Ularning bir qismi **finir** kabi tuslanadi: birlikda shakl qisqa bo'ladi, ko'plikda esa **-iss-** qo'shimchasi paydo bo'ladi.",
+"_pre": 1
+},
+{
+"h": "finir — tugatmoq"
+},
+{
+"t": [
+[
+"Shaxs",
+"finir",
+"O'qilishi"
+],
+[
+"je",
+"finis",
+"fini"
+],
+[
+"tu",
+"finis",
+"fini"
+],
+[
+"il / elle",
+"finit",
+"fini"
+],
+[
+"nous",
+"fin**iss**ons",
+"finison"
+],
+[
+"vous",
+"fin**iss**ez",
+"finise"
+],
+[
+"ils / elles",
+"fin**iss**ent",
+"finis"
+]
+]
+},
+{
+"p": "Birlikda **-is, -is, -it**, ko'plikda esa **-iss-** qo'shiladi. Shu turdagi fe'llar: **choisir, grandir, réussir, réfléchir, maigrir, grossir, obéir**."
+},
+{
+"e": [
+[
+"Je finis à six heures.",
+"Men soat oltida tugataman."
+],
+[
+"Les enfants grandissent vite.",
+"Bolalar tez o'sadi."
+]
+]
+}
+],
+"v": [
+[
+"finir",
+"finir",
+"tugatmoq"
+],
+[
+"choisir",
+"shuazir",
+"tanlamoq"
+],
+[
+"grandir",
+"grandir",
+"o'smoq, katta bo'lmoq"
+],
+[
+"réussir",
+"reüsir",
+"muvaffaqiyatga erishmoq"
+],
+[
+"réfléchir",
+"refleshir",
+"o'ylab ko'rmoq"
+],
+[
+"maigrir",
+"megrir",
+"ozmoq"
+],
+[
+"grossir",
+"grosir",
+"semirmoq"
+],
+[
+"obéir",
+"obeir",
+"bo'ysunmoq"
+]
+],
+"x": [
+{
+"q": "Je ___ mon travail. (finir)",
+"a": [
+"finis"
+],
+"e": "**je finis**."
+},
+{
+"q": "Nous ___ un restaurant. (choisir)",
+"a": [
+"choisissons"
+],
+"e": "Ko'plikda **-iss-**: **choisissons**."
+},
+{
+"q": "Les enfants ___ vite. (grandir)",
+"a": [
+"grandissent"
+],
+"e": "**ils grandissent**."
+},
+{
+"q": "Il ___ son examen. (réussir)",
+"a": [
+"réussit"
+],
+"e": "**il réussit** (-it)."
+},
+{
+"q": "Vous ___ ? (réfléchir)",
+"a": [
+"réfléchissez"
+],
+"e": "**vous réfléchissez**."
+},
+{
+"q": "Tu ___ à quelle heure ? (finir)",
+"a": [
+"finis"
+],
+"e": "**tu finis**."
+},
+{
+"q": "Elles ___ à leurs parents. (obéir)",
+"a": [
+"obéissent"
+],
+"e": "**elles obéissent**."
+}
+],
+"d": "finir (tugatmoq), choisir (tanlamoq) kabi fe'llar va ularning ko'plikdagi -iss- qo'shimchasi.",
+"en": "Regular -ir verbs like finir: nous finissons."
+},
+{
+"id": "37",
+"p": 92,
+"t": "Je pars, vous partez",
+"s": "-ir fe'llar (2): partir turi",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "**-ir** fe'llarning ikkinchi turi **finir** dan boshqacha tuslanadi: **-iss-** qo'shilmaydi. Buning o'rniga birlikda ildizning oxirgi undoshi tushib qoladi: **dormir → je dors**, **partir → je pars**.",
+"_pre": 1
+},
+{
+"h": "partir — jo'nab ketmoq"
+},
+{
+"t": [
+[
+"Shaxs",
+"partir",
+"sortir",
+"dormir"
+],
+[
+"je",
+"pars",
+"sors",
+"dors"
+],
+[
+"tu",
+"pars",
+"sors",
+"dors"
+],
+[
+"il / elle",
+"part",
+"sort",
+"dort"
+],
+[
+"nous",
+"partons",
+"sortons",
+"dormons"
+],
+[
+"vous",
+"partez",
+"sortez",
+"dormez"
+],
+[
+"ils / elles",
+"partent",
+"sortent",
+"dorment"
+]
+]
+},
+{
+"p": "Birlikda fe'lning oxirgi undoshi tushib qoladi: **part-ir → je par-s**. Ko'plikda qaytib keladi: **nous part-ons**."
+},
+{
+"p": "Shunday fe'llar: **partir, sortir, dormir, servir, sentir**."
+}
+],
+"v": [
+[
+"partir",
+"partir",
+"jo'nab ketmoq"
+],
+[
+"sortir",
+"sortir",
+"chiqmoq"
+],
+[
+"dormir",
+"dormir",
+"uxlamoq"
+],
+[
+"servir",
+"servir",
+"xizmat qilmoq, tortmoq (ovqat)"
+],
+[
+"sentir",
+"santir",
+"hidlamoq, sezmoq"
+],
+[
+"ce soir",
+"sö suar",
+"bugun kechqurun"
+],
+[
+"en vacances",
+"an vakans",
+"ta'tilga"
+]
+],
+"x": [
+{
+"q": "Je ___ demain. (partir)",
+"a": [
+"pars"
+],
+"e": "**je pars**."
+},
+{
+"q": "Nous ___ ce soir. (sortir)",
+"a": [
+"sortons"
+],
+"e": "**nous sortons**."
+},
+{
+"q": "Le bébé ___ bien. (dormir)",
+"a": [
+"dort"
+],
+"e": "**il dort**."
+},
+{
+"q": "Vous ___ en vacances ? (partir)",
+"a": [
+"partez"
+],
+"e": "**vous partez**."
+},
+{
+"q": "Ils ___ huit heures par nuit. (dormir)",
+"a": [
+"dorment"
+],
+"e": "**ils dorment**."
+},
+{
+"q": "Tu ___ avec tes amis ? (sortir)",
+"a": [
+"sors"
+],
+"e": "**tu sors**."
+},
+{
+"q": "Le serveur ___ le café. (servir)",
+"a": [
+"sert"
+],
+"e": "**il sert**."
+}
+],
+"d": "partir (ketmoq), sortir (chiqmoq), dormir (uxlamoq) kabi fe'llarning tuslanishi.",
+"en": "-ir verbs like partir: je pars, nous partons."
+},
+{
+"id": "38",
+"p": 94,
+"t": "J'écris, vous écrivez",
+"s": "-re fe'llar: yozmoq, o'qimoq, haydamoq, yashamoq",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "Bu fe'llarning ikkita ildizi bor: birlik uchun qisqa ildiz (**j'écris**), ko'plik uchun esa bitta undosh qo'shilgan ildiz (**nous écrivons**).",
+"_pre": 1
+},
+{
+"t": [
+[
+"Shaxs",
+"écrire",
+"lire",
+"conduire",
+"vivre"
+],
+[
+"je",
+"écris",
+"lis",
+"conduis",
+"vis"
+],
+[
+"tu",
+"écris",
+"lis",
+"conduis",
+"vis"
+],
+[
+"il / elle",
+"écrit",
+"lit",
+"conduit",
+"vit"
+],
+[
+"nous",
+"écri**v**ons",
+"li**s**ons",
+"condui**s**ons",
+"vi**v**ons"
+],
+[
+"vous",
+"écri**v**ez",
+"li**s**ez",
+"condui**s**ez",
+"vi**v**ez"
+],
+[
+"ils / elles",
+"écri**v**ent",
+"li**s**ent",
+"condui**s**ent",
+"vi**v**ent"
+]
+]
+},
+{
+"p": "Birlikda **-s, -s, -t**. Ko'plikda undosh qo'shiladi: **v** (écrire, vivre) yoki **s** (lire, conduire)."
+},
+{
+"e": [
+[
+"J'écris une lettre.",
+"Men xat yozyapman."
+],
+[
+"Nous lisons le journal.",
+"Biz gazeta o'qiyapmiz."
+]
+]
+}
+],
+"v": [
+[
+"écrire",
+"ekrir",
+"yozmoq"
+],
+[
+"lire",
+"lir",
+"o'qimoq"
+],
+[
+"conduire",
+"kondüir",
+"mashina haydamoq"
+],
+[
+"vivre",
+"vivr",
+"yashamoq"
+],
+[
+"une lettre",
+"ün letr",
+"xat"
+],
+[
+"un roman",
+"ön roman",
+"roman"
+],
+[
+"un message",
+"ön mesaj",
+"xabar"
+],
+[
+"le journal",
+"lö jurnal",
+"gazeta"
+]
+],
+"x": [
+{
+"q": "J'___ une lettre. (écrire)",
+"a": [
+"écris"
+],
+"e": "**j'écris**."
+},
+{
+"q": "Nous ___ un roman. (lire)",
+"a": [
+"lisons"
+],
+"e": "**nous lisons** (s)."
+},
+{
+"q": "Vous ___ des messages ? (écrire)",
+"a": [
+"écrivez"
+],
+"e": "**vous écrivez** (v)."
+},
+{
+"q": "Il ___ prudemment. (conduire)",
+"a": [
+"conduit"
+],
+"e": "**il conduit**."
+},
+{
+"q": "Ils ___ en France. (vivre)",
+"a": [
+"vivent"
+],
+"e": "**ils vivent**."
+},
+{
+"q": "Tu ___ le journal ? (lire)",
+"a": [
+"lis"
+],
+"e": "**tu lis**."
+},
+{
+"q": "Elles ___ beaucoup. (écrire)",
+"a": [
+"écrivent"
+],
+"e": "**elles écrivent**."
+}
+],
+"d": "écrire, lire, conduire, vivre fe'llarining tuslanishi.",
+"en": "-re verbs with two stems: écrire, lire, conduire, vivre."
+},
+{
+"id": "39",
+"p": 96,
+"t": "Je sais. Je connais. Je crois. Je vois.",
+"s": "Bilmoq va tanimoq: savoir, connaître (croire, voir)",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "O'zbek tilida «Men Parijni bilaman» va «Men suzishni bilaman» gaplarida bitta fe'l ishlatiladi. Fransuz tilida esa ikkita: ma'lumot yoki mahoratni bilish — **savoir**, odam yoki joy bilan tanish bo'lish — **connaître**.",
+"_pre": 1
+},
+{
+"t": [
+[
+"Shaxs",
+"savoir",
+"connaître",
+"croire",
+"voir"
+],
+[
+"je",
+"sais",
+"connais",
+"crois",
+"vois"
+],
+[
+"tu",
+"sais",
+"connais",
+"crois",
+"vois"
+],
+[
+"il / elle",
+"sait",
+"conna**î**t",
+"croit",
+"voit"
+],
+[
+"nous",
+"savons",
+"connaissons",
+"croyons",
+"voyons"
+],
+[
+"vous",
+"savez",
+"connaissez",
+"croyez",
+"voyez"
+],
+[
+"ils / elles",
+"savent",
+"connaissent",
+"croient",
+"voient"
+]
+]
+},
+{
+"h": "savoir yoki connaître?"
+},
+{
+"p": "**savoir** — bilmoq (ma'lumot, mahorat): **Je sais nager. Je sais qu'il est là.**"
+},
+{
+"p": "**connaître** — tanimoq, tanish bo'lmoq (odam, joy): **Je connais Paul. Je connais Paris.**"
+}
+],
+"v": [
+[
+"savoir",
+"savuar",
+"bilmoq"
+],
+[
+"connaître",
+"konetr",
+"tanimoq"
+],
+[
+"croire",
+"kruar",
+"ishonmoq"
+],
+[
+"voir",
+"vuar",
+"ko'rmoq"
+],
+[
+"nager",
+"naje",
+"suzmoq"
+],
+[
+"la réponse",
+"la repons",
+"javob"
+],
+[
+"la vérité",
+"la verite",
+"haqiqat"
+]
+],
+"x": [
+{
+"q": "Je ___ nager. (savoir)",
+"a": [
+"sais"
+],
+"e": "Mahorat: **savoir**."
+},
+{
+"q": "Vous ___ Paris ? (connaître)",
+"a": [
+"connaissez"
+],
+"e": "Joy: **connaître**."
+},
+{
+"q": "Nous ___ la réponse. (savoir)",
+"a": [
+"savons"
+],
+"e": "**nous savons**."
+},
+{
+"q": "Ils ___ la mer. (voir)",
+"a": [
+"voient"
+],
+"e": "**ils voient**."
+},
+{
+"q": "Tu me ___ ? (croire)",
+"a": [
+"crois"
+],
+"e": "**tu crois**."
+},
+{
+"q": "Je ___ bien Marie.",
+"c": [
+"sais",
+"connais"
+],
+"a": "connais",
+"e": "Odamni tanish: **connaître**."
+},
+{
+"q": "Il ___ où est la gare.",
+"c": [
+"sait",
+"connaît"
+],
+"a": "sait",
+"e": "Ma'lumotni bilish: **savoir**."
+},
+{
+"q": "Elle ___ ce quartier. (connaître)",
+"a": [
+"connaît"
+],
+"e": "**elle connaît** (î)."
+}
+],
+"d": "O'zbekchadagi «bilmoq» fransuz tilida ikki xil fe'lga bo'linadi.",
+"en": "Savoir (to know facts/how to) vs connaître (to know people/places); croire, voir."
+},
+{
+"id": "40",
+"p": 98,
+"t": "Je bois, vous buvez, ils boivent",
+"s": "Uch ildizli fe'llar: ichmoq, olmoq, kelmoq",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "Bu fe'llarda ildiz uch marta o'zgaradi: birlikda bitta (**je bois**), **nous / vous** bilan boshqa (**nous buvons**), **ils** bilan uchinchi (**ils boivent**). Ular kundalik nutqda juda ko'p ishlatiladi, shuning uchun yod olish kerak.",
+"_pre": 1
+},
+{
+"p": "Bu fe'llarning uchta ildizi bor: birlik, **nous / vous** va **ils** uchun alohida."
+},
+{
+"t": [
+[
+"Shaxs",
+"boire",
+"prendre",
+"venir"
+],
+[
+"je",
+"bois",
+"prends",
+"viens"
+],
+[
+"tu",
+"bois",
+"prends",
+"viens"
+],
+[
+"il / elle",
+"boit",
+"prend",
+"vient"
+],
+[
+"nous",
+"**buv**ons",
+"**pren**ons",
+"**ven**ons"
+],
+[
+"vous",
+"**buv**ez",
+"**pren**ez",
+"**ven**ez"
+],
+[
+"ils / elles",
+"**boiv**ent",
+"**prenn**ent",
+"**vienn**ent"
+]
+]
+},
+{
+"p": "**prendre** turidagi fe'llar: **apprendre** (o'rganmoq), **comprendre** (tushunmoq)."
+},
+{
+"e": [
+[
+"Je prends le bus.",
+"Men avtobusga chiqaman."
+],
+[
+"Vous comprenez ?",
+"Tushunyapsizmi?"
+],
+[
+"Ils viennent de Lyon.",
+"Ular Liondan kelishadi."
+]
+]
+}
+],
+"v": [
+[
+"boire",
+"buar",
+"ichmoq"
+],
+[
+"prendre",
+"prandr",
+"olmoq; (transportga) chiqmoq"
+],
+[
+"apprendre",
+"aprandr",
+"o'rganmoq"
+],
+[
+"comprendre",
+"konprandr",
+"tushunmoq"
+],
+[
+"venir",
+"vönir",
+"kelmoq"
+],
+[
+"le bus",
+"lö büs",
+"avtobus"
+],
+[
+"le métro",
+"lö metro",
+"metro"
+],
+[
+"le thé",
+"lö te",
+"choy"
+]
+],
+"x": [
+{
+"q": "Je ___ du thé. (boire)",
+"a": [
+"bois"
+],
+"e": "**je bois**."
+},
+{
+"q": "Nous ___ de l'eau. (boire)",
+"a": [
+"buvons"
+],
+"e": "**nous buvons**."
+},
+{
+"q": "Ils ___ du café. (boire)",
+"a": [
+"boivent"
+],
+"e": "**ils boivent**."
+},
+{
+"q": "Vous ___ le métro ? (prendre)",
+"a": [
+"prenez"
+],
+"e": "**vous prenez**."
+},
+{
+"q": "Elles ___ le bus. (prendre)",
+"a": [
+"prennent"
+],
+"e": "**elles prennent** (nn)."
+},
+{
+"q": "Tu ___ avec nous ? (venir)",
+"a": [
+"viens"
+],
+"e": "**tu viens**."
+},
+{
+"q": "Ils ___ de Lyon. (venir)",
+"a": [
+"viennent"
+],
+"e": "**ils viennent** (nn)."
+},
+{
+"q": "Je ne ___ pas. (comprendre)",
+"a": [
+"comprends"
+],
+"e": "**je comprends**."
+}
+],
+"d": "boire, prendre, venir — shaxsga qarab uch xil ildizga ega fe'llar.",
+"en": "Three-stem verbs: boire, prendre, venir."
+},
+{
+"id": "41",
+"p": 100,
+"t": "Je veux partir ! Je peux partir ? Je dois partir.",
+"s": "Xohlamoq, qila olmoq, kerak: vouloir, pouvoir, devoir",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "O'zbek tilida «ketmoq**chiman**», «keta **olaman**», «ketishim **kerak**» deymiz. Fransuz tilida buning uchun uchta fe'l bor: **vouloir** (xohlamoq), **pouvoir** (qila olmoq), **devoir** (majbur bo'lmoq). Ulardan keyin asosiy fe'l o'zgarmagan holda keladi: **Je veux partir.**",
+"_pre": 1
+},
+{
+"t": [
+[
+"Shaxs",
+"vouloir (xohlamoq)",
+"pouvoir (qila olmoq)",
+"devoir (kerak, majbur)"
+],
+[
+"je",
+"veux",
+"peux",
+"dois"
+],
+[
+"tu",
+"veux",
+"peux",
+"dois"
+],
+[
+"il / elle",
+"veut",
+"peut",
+"doit"
+],
+[
+"nous",
+"voulons",
+"pouvons",
+"devons"
+],
+[
+"vous",
+"voulez",
+"pouvez",
+"devez"
+],
+[
+"ils / elles",
+"veulent",
+"peuvent",
+"doivent"
+]
+]
+},
+{
+"p": "Bu fe'llardan keyin ikkinchi fe'l o'zgarmasdan (infinitiv) keladi: **Je veux partir. Tu peux venir ? Nous devons travailler.**"
+},
+{
+"p": "Muloyim iltimos: **Je voudrais un café.** — Bir qahva olsam bo'ladimi."
+},
+{
+"p": "Inkor: **Je ne peux pas venir.**"
+}
+],
+"v": [
+[
+"vouloir",
+"vuluar",
+"xohlamoq"
+],
+[
+"pouvoir",
+"puvuar",
+"qila olmoq"
+],
+[
+"devoir",
+"dövuar",
+"majbur bo'lmoq"
+],
+[
+"je voudrais",
+"jö vudre",
+"xohlardim"
+],
+[
+"aider",
+"ede",
+"yordam bermoq"
+],
+[
+"attendre",
+"atandr",
+"kutmoq"
+],
+[
+"rester",
+"reste",
+"qolmoq"
+]
+],
+"x": [
+{
+"q": "Je ___ partir. (vouloir)",
+"a": [
+"veux"
+],
+"e": "**je veux**."
+},
+{
+"q": "Tu ___ m'aider ? (pouvoir)",
+"a": [
+"peux"
+],
+"e": "**tu peux**."
+},
+{
+"q": "Nous ___ travailler. (devoir)",
+"a": [
+"devons"
+],
+"e": "**nous devons**."
+},
+{
+"q": "Ils ___ rester. (vouloir)",
+"a": [
+"veulent"
+],
+"e": "**ils veulent**."
+},
+{
+"q": "Vous ___ attendre ici. (pouvoir)",
+"a": [
+"pouvez"
+],
+"e": "**vous pouvez**."
+},
+{
+"q": "Elle ___ partir à huit heures. (devoir)",
+"a": [
+"doit"
+],
+"e": "**elle doit**."
+},
+{
+"q": "Je ___ un café, s'il vous plaît. (muloyim)",
+"a": [
+"voudrais"
+],
+"e": "Muloyim shakl: **je voudrais**."
+},
+{
+"q": "Je veux ___. (sortir)",
+"c": [
+"sortir",
+"sors"
+],
+"a": "sortir",
+"e": "**vouloir** dan keyin infinitiv."
+}
+],
+"d": "«Ketmoqchiman», «keta olamanmi?», «ketishim kerak» — boshqa fe'l bilan birga ishlatiladigan fe'llar.",
+"en": "Modal verbs vouloir (to want), pouvoir (can), devoir (must) + infinitive."
+},
+{
+"id": "42",
+"p": 102,
+"t": "Je fais du tennis. Tu fais la cuisine.",
+"s": "faire (qilmoq) va dire (aytmoq)",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "**faire** — «qilmoq» degani va juda ko'p iboralarda ishlatiladi. O'zbekchada «sport bilan shug'ullanaman», «ovqat pishiraman», «uy yig'ishtiraman» deymiz, fransuzlar esa hammasini **faire** bilan aytadi: **faire du sport, faire la cuisine, faire le ménage**.",
+"_pre": 1
+},
+{
+"t": [
+[
+"Shaxs",
+"faire (qilmoq)",
+"dire (aytmoq)"
+],
+[
+"je",
+"fais",
+"dis"
+],
+[
+"tu",
+"fais",
+"dis"
+],
+[
+"il / elle",
+"fait",
+"dit"
+],
+[
+"nous",
+"faisons (fözon)",
+"disons"
+],
+[
+"vous",
+"**faites**",
+"**dites**"
+],
+[
+"ils / elles",
+"**font**",
+"disent"
+]
+]
+},
+{
+"h": "faire bilan mashg'ulotlar"
+},
+{
+"p": "Sport va musiqa: **faire du tennis, faire de la natation, faire du piano**."
+},
+{
+"p": "Uy ishlari: **faire la cuisine** (ovqat qilish), **faire les courses** (xarid qilish), **faire le ménage** (uy tozalash)."
+},
+{
+"w": "**vous faites** va **vous dites** — **-ez** bilan emas."
+}
+],
+"v": [
+[
+"faire",
+"fer",
+"qilmoq"
+],
+[
+"dire",
+"dir",
+"aytmoq"
+],
+[
+"faire la cuisine",
+"fer la küizin",
+"ovqat qilmoq"
+],
+[
+"faire les courses",
+"fer le kurs",
+"xarid qilmoq"
+],
+[
+"faire le ménage",
+"fer lö menaj",
+"uy tozalamoq"
+],
+[
+"faire du sport",
+"fer dü spor",
+"sport bilan shug'ullanmoq"
+],
+[
+"la natation",
+"la natasyon",
+"suzish (sport)"
+],
+[
+"le piano",
+"lö pyano",
+"pianino"
+]
+],
+"x": [
+{
+"q": "Je ___ du tennis. (faire)",
+"a": [
+"fais"
+],
+"e": "**je fais**."
+},
+{
+"q": "Vous ___ la cuisine ? (faire)",
+"a": [
+"faites"
+],
+"e": "Istisno: **vous faites**."
+},
+{
+"q": "Ils ___ les courses. (faire)",
+"a": [
+"font"
+],
+"e": "**ils font**."
+},
+{
+"q": "Nous ___ du sport. (faire)",
+"a": [
+"faisons"
+],
+"e": "**nous faisons**."
+},
+{
+"q": "Qu'est-ce que vous ___ ? (dire)",
+"a": [
+"dites"
+],
+"e": "Istisno: **vous dites**."
+},
+{
+"q": "Il ___ bonjour. (dire)",
+"a": [
+"dit"
+],
+"e": "**il dit**."
+},
+{
+"q": "Elle fait ___ natation.",
+"a": [
+"de la"
+],
+"e": "**la natation → faire de la natation**."
+},
+{
+"q": "Je fais ___ piano.",
+"a": [
+"du"
+],
+"e": "**le piano → faire du piano**."
+}
+],
+"d": "Sport, uy ishlari va mashg'ulotlar haqida faire bilan gapirish; dire fe'li.",
+"en": "Faire (to do/make) for activities and chores; dire (to say)."
+},
+{
+"id": "43",
+"p": 104,
+"t": "Je vais à Rome, tu vas à Londres",
+"s": "aller (bormoq) fe'li",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "**aller** juda noto'g'ri fe'l: uning shakllari bir-biriga o'xshamaydi (**je vais, nous allons, ils vont**). Lekin u eng ko'p ishlatiladigan fe'llardan biri: qayerga borishni aytish, salomlashish (**Ça va ?**) va yaqin kelasi zamonni yasash uchun kerak (44-dars).",
+"_pre": 1
+},
+{
+"t": [
+[
+"Shaxs",
+"aller",
+"O'qilishi"
+],
+[
+"je",
+"vais",
+"ve"
+],
+[
+"tu",
+"vas",
+"va"
+],
+[
+"il / elle",
+"va",
+"va"
+],
+[
+"nous",
+"allons",
+"nuzalon"
+],
+[
+"vous",
+"allez",
+"vuzale"
+],
+[
+"ils / elles",
+"vont",
+"von"
+]
+]
+},
+{
+"h": "Qayerga?"
+},
+{
+"p": "**aller à + shahar**: **Je vais à Rome.** **aller au / à la / à l' / aux**: **Je vais au cinéma.** **aller chez + odam**: **Je vais chez le médecin.**"
+},
+{
+"h": "Salomlashish"
+},
+{
+"p": "**Comment ça va ?** — **Ça va bien, merci.** · **Comment allez-vous ?** — Qalaysiz? (rasmiy)"
+}
+],
+"v": [
+[
+"aller",
+"ale",
+"bormoq"
+],
+[
+"Comment ça va ?",
+"koman sa va",
+"Qalaysan?"
+],
+[
+"Ça va bien.",
+"sa va byan",
+"Yaxshi."
+],
+[
+"Comment allez-vous ?",
+"komantale vu",
+"Qalaysiz?"
+],
+[
+"le marché",
+"lö marshe",
+"bozor"
+],
+[
+"le travail",
+"lö travay",
+"ish"
+],
+[
+"l'université",
+"lüniversite",
+"universitet"
+]
+],
+"x": [
+{
+"q": "Je ___ à Rome.",
+"a": [
+"vais"
+],
+"e": "**je vais**."
+},
+{
+"q": "Tu ___ à Londres ?",
+"a": [
+"vas"
+],
+"e": "**tu vas**."
+},
+{
+"q": "Nous ___ au marché.",
+"a": [
+"allons"
+],
+"e": "**nous allons**."
+},
+{
+"q": "Vous ___ bien ?",
+"a": [
+"allez"
+],
+"e": "**vous allez**."
+},
+{
+"q": "Ils ___ à l'université.",
+"a": [
+"vont"
+],
+"e": "**ils vont**."
+},
+{
+"q": "Elle va ___ cinéma.",
+"a": [
+"au"
+],
+"e": "**à + le = au**."
+},
+{
+"q": "Je vais ___ le médecin.",
+"a": [
+"chez"
+],
+"e": "Odamning oldiga: **chez**."
+},
+{
+"q": "Comment ça ___ ?",
+"a": [
+"va"
+],
+"e": "**Comment ça va ?**"
+}
+],
+"d": "«Bormoq» fe'lining tuslanishi, qayerga borishni aytish va «Qalaysan?» iborasi.",
+"en": "Aller (to go): conjugation, aller à / au / chez, Ça va ?"
+}
+]

@@ -1,0 +1,1193 @@
+[
+{
+"id": "44",
+"p": 108,
+"t": "Je vais manger, tu vas manger",
+"s": "Yaqin kelasi zamon: «ovqatlanaman» (aller + fe'l)",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "Bu zamon oson yasaladi: **aller** ning hozirgi shakli + asosiy fe'l (o'zgarmagan holda). Inglizchadagi **I'm going to eat** bilan bir xil: **Je vais manger.**",
+"_pre": 1
+},
+{
+"p": "So'zlashuvda kelajak haqida gapirganda ko'pincha shu shakl ishlatiladi.",
+"_pre": 1
+},
+{
+"h": "aller + infinitiv"
+},
+{
+"p": "Yaqin kelajakdagi ish **aller** (hozirgi zamon) + **infinitiv** bilan aytiladi: **Je vais manger.** — Men ovqatlanaman (hozir, birozdan keyin)."
+},
+{
+"t": [
+[
+"Shaxs",
+"futur proche"
+],
+[
+"je",
+"vais manger"
+],
+[
+"tu",
+"vas manger"
+],
+[
+"il / elle",
+"va manger"
+],
+[
+"nous",
+"allons manger"
+],
+[
+"vous",
+"allez manger"
+],
+[
+"ils / elles",
+"vont manger"
+]
+]
+},
+{
+"p": "Inkor **aller** atrofida bo'ladi: **Je ne vais pas manger.**"
+},
+{
+"p": "Vaqt so'zlari: **demain, ce soir, bientôt, la semaine prochaine**."
+}
+],
+"v": [
+[
+"demain",
+"dömen",
+"ertaga"
+],
+[
+"ce soir",
+"sö suar",
+"bugun kechqurun"
+],
+[
+"bientôt",
+"byanto",
+"tez orada"
+],
+[
+"la semaine prochaine",
+"la sömen proshen",
+"kelasi hafta"
+],
+[
+"l'année prochaine",
+"lane proshen",
+"kelasi yil"
+],
+[
+"pleuvoir",
+"plövuar",
+"yomg'ir yog'moq"
+]
+],
+"x": [
+{
+"q": "Je ___ manger. (aller)",
+"a": [
+"vais"
+],
+"e": "**je vais + infinitiv**."
+},
+{
+"q": "Nous ___ partir demain. (aller)",
+"a": [
+"allons"
+],
+"e": "**nous allons partir**."
+},
+{
+"q": "Ils ___ visiter Paris. (aller)",
+"a": [
+"vont"
+],
+"e": "**ils vont visiter**."
+},
+{
+"i": "Futur proche ga o'tkazing",
+"q": "Je mange.",
+"a": [
+"Je vais manger."
+],
+"e": "**aller + infinitiv**."
+},
+{
+"i": "Futur proche ga o'tkazing",
+"q": "Tu travailles.",
+"a": [
+"Tu vas travailler."
+],
+"e": "**tu vas travailler**."
+},
+{
+"i": "Inkor qiling",
+"q": "Je vais sortir.",
+"a": [
+"Je ne vais pas sortir."
+],
+"e": "Inkor **vais** atrofida."
+},
+{
+"i": "Fransuzchaga tarjima qiling",
+"q": "Ertaga men ishlayman.",
+"a": [
+"Demain, je vais travailler.",
+"Je vais travailler demain.",
+"Demain, je travaille."
+],
+"e": "**Demain, je vais travailler.**"
+},
+{
+"q": "Il va ___. (yomg'ir yog'adi)",
+"a": [
+"pleuvoir"
+],
+"e": "**il va pleuvoir**."
+}
+],
+"d": "Yaqin kelajakda qilinadigan ishni aytish: «Ertaga ketaman», «Hozir yomg'ir yog'adi».",
+"en": "Near future: aller + infinitive (I'm going to eat)."
+},
+{
+"id": "45",
+"p": 110,
+"t": "J'ai mangé, tu as mangé",
+"s": "O'tgan zamon (1): «ovqatlandim» (avoir + -é)",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "O'zbek tilida o'tgan zamon **-di** qo'shimchasi bilan yasaladi: ishla**di**m. Fransuz tilida esa ikki so'z kerak: **avoir** (hozirgi shaklda) + asosiy fe'lning o'tgan zamon shakli (**participe passé**).",
+"_pre": 1
+},
+{
+"p": "-er fe'llarda participe passé **-é** bilan tugaydi: **manger → mangé**, ya'ni **J'ai mangé** — men ovqatlandim. Inglizchadagi **I have eaten** ga o'xshaydi.",
+"_pre": 1
+},
+{
+"h": "avoir + participe passé"
+},
+{
+"p": "Tugallangan o'tgan ish: **avoir** (hozirgi zamon) + **participe passé**. **-er** fe'llarda participe **-é** bilan tugaydi: **manger → mangé**."
+},
+{
+"t": [
+[
+"Shaxs",
+"passé composé"
+],
+[
+"je",
+"**j'ai** mangé"
+],
+[
+"tu",
+"as mangé"
+],
+[
+"il / elle",
+"a mangé"
+],
+[
+"nous",
+"avons mangé"
+],
+[
+"vous",
+"avez mangé"
+],
+[
+"ils / elles",
+"ont mangé"
+]
+]
+},
+{
+"p": "Vaqt so'zlari: **hier, ce matin, la semaine dernière, l'année dernière**."
+},
+{
+"e": [
+[
+"Hier, j'ai travaillé.",
+"Kecha men ishladim."
+],
+[
+"Nous avons regardé un film.",
+"Biz film ko'rdik."
+]
+]
+}
+],
+"v": [
+[
+"hier",
+"yer",
+"kecha"
+],
+[
+"ce matin",
+"sö matan",
+"bugun ertalab"
+],
+[
+"la semaine dernière",
+"la sömen dernyer",
+"o'tgan hafta"
+],
+[
+"l'année dernière",
+"lane dernyer",
+"o'tgan yil"
+],
+[
+"déjà",
+"deja",
+"allaqachon"
+],
+[
+"une robe",
+"ün rob",
+"ko'ylak"
+]
+],
+"x": [
+{
+"q": "J'___ mangé.",
+"a": [
+"ai"
+],
+"e": "**j'ai mangé**."
+},
+{
+"q": "Nous avons ___ la télé. (regarder)",
+"a": [
+"regardé"
+],
+"e": "**-er → -é**."
+},
+{
+"q": "Ils ___ travaillé.",
+"a": [
+"ont"
+],
+"e": "**ils ont**."
+},
+{
+"i": "Passé composé ga o'tkazing",
+"q": "Je parle.",
+"a": [
+"J'ai parlé."
+],
+"e": "**j'ai parlé**."
+},
+{
+"i": "Passé composé ga o'tkazing",
+"q": "Elle achète une robe.",
+"a": [
+"Elle a acheté une robe."
+],
+"e": "Participe passé: **acheté** (è yo'q)."
+},
+{
+"q": "Hier, vous ___ dansé ?",
+"a": [
+"avez"
+],
+"e": "**vous avez**."
+},
+{
+"q": "Tu as ___ Marie ? (appeler)",
+"a": [
+"appelé"
+],
+"e": "**appeler → appelé**."
+},
+{
+"q": "On a ___ au restaurant. (manger)",
+"a": [
+"mangé"
+],
+"e": "**mangé**."
+}
+],
+"d": "Tugallangan o'tgan ishni aytish: «Kecha ishladim», «Film ko'rdik».",
+"en": "Passé composé with avoir for -er verbs: j'ai mangé (I ate / I have eaten)."
+},
+{
+"id": "46",
+"p": 112,
+"t": "J'ai vu, j'ai mis, j'ai fait",
+"s": "O'tgan zamon (2): noto'g'ri participe shakllari",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "45-darsdagi qoida o'zgarmaydi: **avoir + participe passé**. Faqat -er bilan tugamaydigan fe'llarning participe shakli boshqacha. Ular bir nechta guruhga bo'linadi (-i, -u, -is, -it), qolganlarini yodlash kerak.",
+"_pre": 1
+},
+{
+"h": "Participe passé shakllari"
+},
+{
+"t": [
+[
+"Oxiri",
+"Fe'llar"
+],
+[
+"-i",
+"finir → fini, dormir → dormi, partir → parti"
+],
+[
+"-u",
+"voir → vu, lire → lu, boire → bu, avoir → eu, pouvoir → pu, vouloir → voulu, savoir → su, connaître → connu"
+],
+[
+"-is",
+"prendre → pris, mettre → mis, comprendre → compris"
+],
+[
+"-it",
+"faire → fait, dire → dit, écrire → écrit"
+],
+[
+"boshqa",
+"être → été, devoir → dû"
+]
+]
+},
+{
+"e": [
+[
+"J'ai vu un film.",
+"Men film ko'rdim."
+],
+[
+"Il a pris le bus.",
+"U avtobusga chiqdi."
+],
+[
+"Nous avons fait les courses.",
+"Biz xarid qildik."
+]
+]
+}
+],
+"v": [
+[
+"vu",
+"vü",
+"ko'rgan (voir)"
+],
+[
+"lu",
+"lü",
+"o'qigan (lire)"
+],
+[
+"bu",
+"bü",
+"ichgan (boire)"
+],
+[
+"eu",
+"ü",
+"ega bo'lgan (avoir)"
+],
+[
+"pris",
+"pri",
+"olgan (prendre)"
+],
+[
+"mis",
+"mi",
+"qo'ygan (mettre)"
+],
+[
+"fait",
+"fe",
+"qilgan (faire)"
+],
+[
+"dit",
+"di",
+"aytgan (dire)"
+],
+[
+"écrit",
+"ekri",
+"yozgan (écrire)"
+],
+[
+"été",
+"ete",
+"bo'lgan (être)"
+]
+],
+"x": [
+{
+"q": "J'ai ___ un film. (voir)",
+"a": [
+"vu"
+],
+"e": "**voir → vu**."
+},
+{
+"q": "Il a ___ un livre. (lire)",
+"a": [
+"lu"
+],
+"e": "**lire → lu**."
+},
+{
+"q": "Nous avons ___ le bus. (prendre)",
+"a": [
+"pris"
+],
+"e": "**prendre → pris**."
+},
+{
+"q": "Tu as ___ du café ? (boire)",
+"a": [
+"bu"
+],
+"e": "**boire → bu**."
+},
+{
+"q": "Ils ont ___ les courses. (faire)",
+"a": [
+"fait"
+],
+"e": "**faire → fait**."
+},
+{
+"q": "Elle a ___ une lettre. (écrire)",
+"a": [
+"écrit"
+],
+"e": "**écrire → écrit**."
+},
+{
+"q": "J'ai ___ mon travail. (finir)",
+"a": [
+"fini"
+],
+"e": "**finir → fini**."
+},
+{
+"q": "Vous avez ___ ? (comprendre)",
+"a": [
+"compris"
+],
+"e": "**comprendre → compris**."
+}
+],
+"d": "-ir, -re, -oir fe'llarning o'tgan zamon shakllari: vu, lu, pris, fait.",
+"en": "Irregular past participles: vu, lu, pris, fait, écrit…"
+},
+{
+"id": "47",
+"p": 114,
+"t": "Il est arrivé, elle est partie",
+"s": "O'tgan zamon (3): être bilan (je suis allé)",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "Fe'llarning kichik bir guruhi o'tgan zamonda **avoir** emas, **être** bilan yasaladi. Bular asosan harakat yoki holat o'zgarishi haqidagi fe'llar: bormoq, kelmoq, ketmoq, tug'ilmoq va boshqalar.",
+"_pre": 1
+},
+{
+"p": "Bunda participe passé ega bilan moslashadi, xuddi sifat kabi: ayol uchun **-e**, ko'plik uchun **-s**.",
+"_pre": 1
+},
+{
+"h": "Qaysi fe'llar être bilan?"
+},
+{
+"p": "Asosan harakat va holat o'zgarishini bildiruvchi fe'llar: **aller, venir, arriver, partir, entrer, sortir, monter, descendre, naître, mourir, rester, tomber, retourner, passer**. Shuningdek barcha o'zlik fe'llar: **se lever, se coucher…**"
+},
+{
+"h": "Moslashish"
+},
+{
+"p": "**être** bilan participe passé ega bilan moslashadi: ayol rodida **+e**, ko'plikda **+s**."
+},
+{
+"t": [
+[
+"Shaxs",
+"partir"
+],
+[
+"je",
+"suis parti(e)"
+],
+[
+"tu",
+"es parti(e)"
+],
+[
+"il / elle",
+"est parti / partie"
+],
+[
+"nous",
+"sommes parti(e)s"
+],
+[
+"vous",
+"êtes parti(e)(s)"
+],
+[
+"ils / elles",
+"sont partis / parties"
+]
+]
+},
+{
+"p": "O'zlik fe'llar: **Je me suis levé(e). Elle s'est couchée.**"
+}
+],
+"v": [
+[
+"arriver",
+"arive",
+"yetib kelmoq"
+],
+[
+"naître → né",
+"netr → ne",
+"tug'ilmoq"
+],
+[
+"mourir → mort",
+"murir → mor",
+"vafot etmoq"
+],
+[
+"rester",
+"reste",
+"qolmoq"
+],
+[
+"tomber",
+"tonbe",
+"yiqilmoq"
+],
+[
+"monter",
+"monte",
+"chiqmoq (yuqoriga)"
+],
+[
+"descendre",
+"desandr",
+"tushmoq"
+],
+[
+"entrer",
+"antre",
+"kirmoq"
+]
+],
+"x": [
+{
+"q": "Je ___ allé au cinéma.",
+"a": [
+"suis"
+],
+"e": "**aller** — **être** bilan."
+},
+{
+"q": "Elle est ___ hier. (partir)",
+"a": [
+"partie"
+],
+"e": "Ayol rodi: **partie**."
+},
+{
+"q": "Ils sont ___ à huit heures. (arriver)",
+"a": [
+"arrivés"
+],
+"e": "Ko'plik: **arrivés**."
+},
+{
+"q": "Nous ___ restés à la maison.",
+"a": [
+"sommes"
+],
+"e": "**nous sommes**."
+},
+{
+"q": "Marie est ___ en 2000. (naître)",
+"a": [
+"née"
+],
+"e": "**naître → né**, ayol rodi: **née**."
+},
+{
+"q": "Elles sont ___ avec nous. (venir)",
+"a": [
+"venues"
+],
+"e": "**venir → venu**, ayol rodi ko'plik: **venues**."
+},
+{
+"q": "Il ___ levé tôt. (se lever)",
+"a": [
+"s'est"
+],
+"e": "O'zlik fe'l: **il s'est levé**."
+},
+{
+"q": "Elle ___ sortie.",
+"c": [
+"a",
+"est"
+],
+"a": "est",
+"e": "**sortir** — **être** bilan."
+}
+],
+"d": "Ba'zi fe'llar o'tgan zamonda avoir emas, être bilan ishlatiladi va ega bilan moslashadi.",
+"en": "Passé composé with être (verbs of movement, reflexive verbs) and agreement."
+},
+{
+"id": "48",
+"p": 118,
+"t": "Quand j'étais petit, j'avais un chien.",
+"s": "O'tgan davomli zamon (imparfait): «o'ynardim»",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "O'zbek tilida o'tmishdagi odat uchun **-ardi** ishlatiladi: o'yna**rdi**m, yasha**rdi**k. Fransuz tilidagi **imparfait** ham xuddi shunday: o'tmishdagi takrorlanuvchi ish, holat yoki tasvir uchun.",
+"_pre": 1
+},
+{
+"p": "**passé composé** (45–47-darslar) esa bir marta bo'lib o'tgan, tugallangan ish uchun.",
+"_pre": 1
+},
+{
+"h": "Qanday yasaladi?"
+},
+{
+"p": "**nous** shaklidan **-ons** olib tashlanadi va **-ais, -ais, -ait, -ions, -iez, -aient** qo'shiladi: **nous parl-ons → je parlais**."
+},
+{
+"t": [
+[
+"Shaxs",
+"parler",
+"avoir",
+"être"
+],
+[
+"je",
+"parlais",
+"avais",
+"**étais**"
+],
+[
+"tu",
+"parlais",
+"avais",
+"étais"
+],
+[
+"il / elle",
+"parlait",
+"avait",
+"était"
+],
+[
+"nous",
+"parlions",
+"avions",
+"étions"
+],
+[
+"vous",
+"parliez",
+"aviez",
+"étiez"
+],
+[
+"ils / elles",
+"parlaient",
+"avaient",
+"étaient"
+]
+]
+},
+{
+"p": "Yagona istisno — **être**: ildizi **ét-**."
+},
+{
+"h": "Qachon ishlatiladi?"
+},
+{
+"p": "O'tmishdagi **tasvir** va **odat**: **Quand j'étais petit, je jouais au football.** — Kichikligimda futbol o'ynardim."
+}
+],
+"v": [
+[
+"quand j'étais petit",
+"kan jete pöti",
+"kichikligimda"
+],
+[
+"avant",
+"avan",
+"avval, ilgari"
+],
+[
+"autrefois",
+"otrefua",
+"qadimda"
+],
+[
+"souvent",
+"suvan",
+"tez-tez"
+],
+[
+"tous les jours",
+"tu le jur",
+"har kuni"
+],
+[
+"un bonbon",
+"ön bonbon",
+"konfet"
+]
+],
+"x": [
+{
+"q": "Quand j'___ petit… (être)",
+"a": [
+"étais"
+],
+"e": "**être → ét- → j'étais**."
+},
+{
+"q": "J'___ un chien. (avoir)",
+"a": [
+"avais"
+],
+"e": "**nous avons → av- → j'avais**."
+},
+{
+"q": "Nous ___ à Paris. (habiter)",
+"a": [
+"habitions"
+],
+"e": "**nous** bilan **-ions**."
+},
+{
+"q": "Il ___ beau. (faire)",
+"a": [
+"faisait"
+],
+"e": "**nous faisons → fais- → il faisait**."
+},
+{
+"q": "Ils ___ au football. (jouer)",
+"a": [
+"jouaient"
+],
+"e": "**ils** bilan **-aient**."
+},
+{
+"q": "Tu ___ la télé ? (regarder)",
+"a": [
+"regardais"
+],
+"e": "**tu regardais**."
+},
+{
+"q": "Vous ___ jeunes. (être)",
+"a": [
+"étiez"
+],
+"e": "**vous étiez**."
+},
+{
+"q": "Avant, elle ___ beaucoup. (lire)",
+"a": [
+"lisait"
+],
+"e": "**nous lisons → lis- → elle lisait**."
+}
+],
+"d": "O'tmishdagi tasvir va odatlar: «Kichikligimda itim bor edi», «Har kuni futbol o'ynardik».",
+"en": "Imparfait: past descriptions and habits (I used to…, I was …ing)."
+},
+{
+"id": "49",
+"p": 120,
+"t": "Quand je serai grand, je serai président.",
+"s": "Kelasi zamon (futur simple): «boraman», «bo'laman»",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "Bu zamon bitta so'z bilan yasaladi: fe'lning noaniq shakliga qo'shimcha qo'shiladi: **parler + ai = je parlerai**. Inglizchadagi **will** ga to'g'ri keladi.",
+"_pre": 1
+},
+{
+"p": "**futur proche** (44-dars) yaqin va aniq kelajak uchun, **futur simple** esa uzoqroq kelajak va rejalar uchun ko'proq ishlatiladi.",
+"_pre": 1
+},
+{
+"h": "Qanday yasaladi?"
+},
+{
+"p": "**Infinitiv + -ai, -as, -a, -ons, -ez, -ont**. **-re** bilan tugaydigan fe'llarda oxirgi **e** tushib qoladi: **prendre → je prendrai**."
+},
+{
+"t": [
+[
+"Shaxs",
+"parler",
+"prendre"
+],
+[
+"je",
+"parlerai",
+"prendrai"
+],
+[
+"tu",
+"parleras",
+"prendras"
+],
+[
+"il / elle",
+"parlera",
+"prendra"
+],
+[
+"nous",
+"parlerons",
+"prendrons"
+],
+[
+"vous",
+"parlerez",
+"prendrez"
+],
+[
+"ils / elles",
+"parleront",
+"prendront"
+]
+]
+},
+{
+"h": "Noto'g'ri ildizlar"
+},
+{
+"t": [
+[
+"Fe'l",
+"Ildiz",
+"Fe'l",
+"Ildiz"
+],
+[
+"être",
+"**ser**-",
+"venir",
+"**viendr**-"
+],
+[
+"avoir",
+"**aur**-",
+"pouvoir",
+"**pourr**-"
+],
+[
+"aller",
+"**ir**-",
+"voir",
+"**verr**-"
+],
+[
+"faire",
+"**fer**-",
+"vouloir",
+"**voudr**-"
+]
+]
+}
+],
+"v": [
+[
+"je serai",
+"jö söre",
+"men … bo'laman"
+],
+[
+"j'aurai",
+"jore",
+"menda … bo'ladi"
+],
+[
+"j'irai",
+"jire",
+"men boraman"
+],
+[
+"je ferai",
+"jö före",
+"men qilaman"
+],
+[
+"je viendrai",
+"jö vyandre",
+"men kelaman"
+],
+[
+"un jour",
+"ön jur",
+"bir kun"
+],
+[
+"plus tard",
+"plü tar",
+"keyinroq"
+]
+],
+"x": [
+{
+"q": "Je ___ président. (être)",
+"a": [
+"serai"
+],
+"e": "**être → ser- → je serai**."
+},
+{
+"q": "Demain, il ___ beau. (faire)",
+"a": [
+"fera"
+],
+"e": "**faire → fer- → il fera**."
+},
+{
+"q": "Nous ___ en France. (aller)",
+"a": [
+"irons"
+],
+"e": "**aller → ir- → nous irons**."
+},
+{
+"q": "Tu ___ le temps. (avoir)",
+"a": [
+"auras"
+],
+"e": "**avoir → aur- → tu auras**."
+},
+{
+"q": "Ils ___ demain. (partir)",
+"a": [
+"partiront"
+],
+"e": "**partir + ont**."
+},
+{
+"q": "Vous ___ ce livre. (lire)",
+"a": [
+"lirez"
+],
+"e": "**lire → lir- + ez**."
+},
+{
+"q": "Je te ___ demain. (téléphoner)",
+"a": [
+"téléphonerai"
+],
+"e": "**téléphoner + ai**."
+},
+{
+"q": "Elle ___ nous voir. (venir)",
+"a": [
+"viendra"
+],
+"e": "**venir → viendr- → elle viendra**."
+}
+],
+"d": "Kelajakdagi reja va bashoratlarni aytish: «Katta bo'lganimda prezident bo'laman».",
+"en": "Simple future: infinitive + endings (je parlerai = I will speak)."
+},
+{
+"id": "50",
+"p": 122,
+"t": "Je mange, j'ai mangé, je vais manger, je mangeais, je mangerai",
+"s": "Barcha zamonlarni takrorlash",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "Endi beshta zamonni bilasiz. Gapdagi vaqt so'zi (kecha, ertaga, ilgari, hozir) qaysi zamonni tanlash kerakligiga eng yaxshi ishora beradi.",
+"_pre": 1
+},
+{
+"t": [
+[
+"Zamon",
+"Qachon",
+"Misol"
+],
+[
+"présent",
+"hozir, odat",
+"Je **mange**."
+],
+[
+"passé composé",
+"tugallangan o'tgan ish",
+"Hier, j'**ai mangé**."
+],
+[
+"imparfait",
+"o'tmishdagi tasvir, odat",
+"Avant, je **mangeais** beaucoup."
+],
+[
+"futur proche",
+"yaqin kelajak",
+"Ce soir, je **vais manger**."
+],
+[
+"futur simple",
+"kelajak, reja",
+"L'année prochaine, je **mangerai** mieux."
+]
+]
+},
+{
+"p": "Vaqt so'zlari zamonni tanlashga yordam beradi: **maintenant** (hozir), **hier** (kecha), **avant / quand j'étais petit** (ilgari), **ce soir** (bugun kechqurun), **l'année prochaine** (kelasi yil)."
+}
+],
+"v": [
+[
+"maintenant",
+"mentnan",
+"hozir"
+],
+[
+"hier",
+"yer",
+"kecha"
+],
+[
+"avant",
+"avan",
+"ilgari"
+],
+[
+"ce soir",
+"sö suar",
+"bugun kechqurun"
+],
+[
+"l'année prochaine",
+"lane proshen",
+"kelasi yil"
+],
+[
+"toujours",
+"tujur",
+"doim"
+]
+],
+"x": [
+{
+"q": "Maintenant, je ___. (manger, présent)",
+"a": [
+"mange"
+],
+"e": "Hozir: **présent**."
+},
+{
+"q": "Hier, j'___ au restaurant. (manger, passé composé)",
+"a": [
+"ai mangé"
+],
+"e": "Kecha: **j'ai mangé**."
+},
+{
+"q": "Ce soir, je ___ chez moi. (manger, futur proche)",
+"a": [
+"vais manger"
+],
+"e": "Bugun kechqurun: **je vais manger**."
+},
+{
+"q": "Quand j'étais petit, je ___ des bonbons. (manger, imparfait)",
+"a": [
+"mangeais"
+],
+"e": "Ilgarigi odat: **je mangeais** (e saqlanadi)."
+},
+{
+"q": "L'année prochaine, j'___ en France. (habiter, futur simple)",
+"a": [
+"habiterai"
+],
+"e": "Kelasi yil: **j'habiterai**."
+},
+{
+"q": "Hier, nous ___ un film.",
+"c": [
+"regardons",
+"avons regardé",
+"allons regarder"
+],
+"a": "avons regardé",
+"e": "**hier** — passé composé."
+},
+{
+"q": "Demain, il ___.",
+"c": [
+"part",
+"est parti",
+"partira"
+],
+"a": "partira",
+"e": "**demain** — kelasi zamon."
+}
+],
+"d": "Hozirgi, o'tgan, o'tgan davomli, yaqin kelasi va kelasi zamonlarni solishtirish va to'g'ri tanlash.",
+"en": "Review of all tenses and how time words help you choose."
+}
+]

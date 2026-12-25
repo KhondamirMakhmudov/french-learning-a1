@@ -1,0 +1,1446 @@
+[
+{
+"id": "28",
+"p": 72,
+"t": "Un, deux, trois… Dix, vingt, cent",
+"s": "Sonlar: 0 dan 1000 gacha",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "0 dan 16 gacha bo'lgan sonlarni yodlash kerak. Undan keyin sonlar mantiqiy yasaladi: 17 = **dix-sept** (o'n yetti).",
+"_pre": 1
+},
+{
+"p": "Faqat 70, 80 va 90 g'alati: fransuzlar 70 ni «oltmish o'n», 80 ni «to'rt yigirma», 90 ni «to'rt yigirma o'n» deb aytadi.",
+"_pre": 1
+},
+{
+"h": "0–20"
+},
+{
+"t": [
+[
+"",
+"",
+"",
+""
+],
+[
+"0 zéro",
+"1 un",
+"2 deux",
+"3 trois"
+],
+[
+"4 quatre",
+"5 cinq",
+"6 six",
+"7 sept"
+],
+[
+"8 huit",
+"9 neuf",
+"10 dix",
+"11 onze"
+],
+[
+"12 douze",
+"13 treize",
+"14 quatorze",
+"15 quinze"
+],
+[
+"16 seize",
+"17 dix-sept",
+"18 dix-huit",
+"19 dix-neuf"
+]
+]
+},
+{
+"h": "O'nliklar"
+},
+{
+"t": [
+[
+"Son",
+"Fransuzcha",
+"O'qilishi"
+],
+[
+"20",
+"vingt",
+"van"
+],
+[
+"30",
+"trente",
+"trant"
+],
+[
+"40",
+"quarante",
+"karant"
+],
+[
+"50",
+"cinquante",
+"sankant"
+],
+[
+"60",
+"soixante",
+"suasant"
+],
+[
+"70",
+"soixante-dix (60+10)",
+"suasant dis"
+],
+[
+"80",
+"quatre-vingts (4×20)",
+"katr van"
+],
+[
+"90",
+"quatre-vingt-dix (4×20+10)",
+"katr van dis"
+],
+[
+"100",
+"cent",
+"san"
+],
+[
+"1000",
+"mille",
+"mil"
+]
+]
+},
+{
+"p": "21, 31, 41, 51, 61 va 71 da **et** qo'shiladi: **vingt et un, soixante et onze**. 81 va 91 da esa qo'shilmaydi: **quatre-vingt-un**."
+},
+{
+"p": "**quatre-vingts** va **deux cents** oxiridagi **-s** dan keyin boshqa son kelsa, u tushib qoladi: **quatre-vingt-deux, deux cent cinq**."
+}
+],
+"v": [
+[
+"un",
+"ön",
+"bir"
+],
+[
+"deux",
+"dö",
+"ikki"
+],
+[
+"trois",
+"trua",
+"uch"
+],
+[
+"quatre",
+"katr",
+"to'rt"
+],
+[
+"cinq",
+"sank",
+"besh"
+],
+[
+"six",
+"sis",
+"olti"
+],
+[
+"sept",
+"set",
+"yetti"
+],
+[
+"huit",
+"üit",
+"sakkiz"
+],
+[
+"neuf",
+"nöf",
+"to'qqiz"
+],
+[
+"dix",
+"dis",
+"o'n"
+],
+[
+"vingt",
+"van",
+"yigirma"
+],
+[
+"cent",
+"san",
+"yuz"
+],
+[
+"mille",
+"mil",
+"ming"
+]
+],
+"x": [
+{
+"i": "Harflar bilan yozing",
+"q": "7",
+"a": [
+"sept"
+],
+"e": "**sept** (p o'qilmaydi)."
+},
+{
+"i": "Harflar bilan yozing",
+"q": "12",
+"a": [
+"douze"
+],
+"e": "**douze**."
+},
+{
+"i": "Harflar bilan yozing",
+"q": "15",
+"a": [
+"quinze"
+],
+"e": "**quinze**."
+},
+{
+"i": "Harflar bilan yozing",
+"q": "21",
+"a": [
+"vingt et un",
+"vingt-et-un"
+],
+"e": "21 da **et** qo'shiladi."
+},
+{
+"i": "Harflar bilan yozing",
+"q": "70",
+"a": [
+"soixante-dix",
+"soixante dix"
+],
+"e": "70 = 60 + 10."
+},
+{
+"i": "Harflar bilan yozing",
+"q": "80",
+"a": [
+"quatre-vingts",
+"quatre vingts"
+],
+"e": "80 = 4 × 20, oxirida **-s**."
+},
+{
+"i": "Harflar bilan yozing",
+"q": "99",
+"a": [
+"quatre-vingt-dix-neuf",
+"quatre vingt dix neuf"
+],
+"e": "80 + 19."
+},
+{
+"i": "Harflar bilan yozing",
+"q": "100",
+"a": [
+"cent"
+],
+"e": "**cent**."
+}
+],
+"d": "Sanash uchun sonlar, ayniqsa 70, 80 va 90 ning o'ziga xos yasalishi.",
+"en": "Numbers 0–1000; 70 = 60+10, 80 = 4×20, 90 = 4×20+10."
+},
+{
+"id": "29",
+"p": 74,
+"t": "Premier, deuxième… La date et le jour",
+"s": "Tartib sonlar, sana va hafta kunlari",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "O'zbek tilida tartib son **-inchi** bilan yasaladi: ikki → ikki**nchi**. Fransuz tilida esa **-ième** qo'shiladi: deux → deux**ième**.",
+"_pre": 1
+},
+{
+"p": "Sanada esa fransuzlar oddiy sonni ishlatadi: «14-iyul» → **le 14 juillet** (so'zma-so'z «o'n to'rt iyul»).",
+"_pre": 1
+},
+{
+"h": "Tartib sonlar"
+},
+{
+"p": "Son + **-ième**: deux → **deuxième**, trois → **troisième**. Istisnolar: **premier / première** (birinchi), **cinquième** (q → qu), **neuvième** (f → v)."
+},
+{
+"h": "Sana"
+},
+{
+"p": "**le + son + oy**: **le 14 juillet**. Oyning 1-kuni uchun **le premier**: **le premier mai**."
+},
+{
+"p": "**Quelle est la date ?** — **C'est le 3 mars.** · **Quel jour sommes-nous ?** — **Nous sommes lundi.**"
+},
+{
+"h": "Hafta kunlari"
+},
+{
+"p": "Artiklsiz — bitta aniq kun: **lundi** (shu dushanba). **le** bilan — har hafta: **le lundi** (har dushanba)."
+}
+],
+"v": [
+[
+"lundi",
+"landi",
+"dushanba"
+],
+[
+"mardi",
+"mardi",
+"seshanba"
+],
+[
+"mercredi",
+"merkrödi",
+"chorshanba"
+],
+[
+"jeudi",
+"jödi",
+"payshanba"
+],
+[
+"vendredi",
+"vandrödi",
+"juma"
+],
+[
+"samedi",
+"samdi",
+"shanba"
+],
+[
+"dimanche",
+"dimansh",
+"yakshanba"
+],
+[
+"premier / première",
+"prömye / prömyer",
+"birinchi"
+],
+[
+"aujourd'hui",
+"ojurdüi",
+"bugun"
+],
+[
+"demain",
+"dömen",
+"ertaga"
+],
+[
+"hier",
+"yer",
+"kecha"
+]
+],
+"x": [
+{
+"q": "1er → le ___",
+"a": [
+"premier"
+],
+"e": "**premier**."
+},
+{
+"q": "2e → le ___",
+"a": [
+"deuxième"
+],
+"e": "**deux + ième**."
+},
+{
+"q": "5e → le ___",
+"a": [
+"cinquième"
+],
+"e": "**cinq → cinquième** (qu)."
+},
+{
+"q": "9e → le ___",
+"a": [
+"neuvième"
+],
+"e": "**neuf → neuvième** (v)."
+},
+{
+"i": "Fransuzchaga tarjima qiling",
+"q": "1-may",
+"a": [
+"le premier mai",
+"le 1er mai"
+],
+"e": "Oyning 1-kuni: **le premier**."
+},
+{
+"q": "Aujourd'hui, nous sommes ___. (juma)",
+"a": [
+"vendredi"
+],
+"e": "**vendredi** — juma."
+},
+{
+"i": "Har dushanba ishlayman",
+"q": "Je travaille ___.",
+"c": [
+"le lundi",
+"lundi"
+],
+"a": "le lundi",
+"e": "Har hafta takrorlanadi: **le lundi**."
+},
+{
+"q": "Demain, c'est ___. (shanba)",
+"a": [
+"samedi"
+],
+"e": "**samedi** — shanba."
+}
+],
+"d": "«Birinchi, ikkinchi», «14-iyul», «dushanba kuni» va «har dushanba» deyish.",
+"en": "Ordinal numbers, dates and days of the week."
+},
+{
+"id": "30",
+"p": 76,
+"t": "Il est cinq heures.",
+"s": "Soat necha?",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "O'zbek tilida «Soat besh» deymiz. Fransuz tilida esa gap **Il est** bilan boshlanadi: **Il est cinq heures.** Bu yerdagi **il** hech kimni bildirmaydi, shunchaki gapning egasi o'rnida turadi (inglizchadagi **It is five o'clock** kabi).",
+"_pre": 1
+},
+{
+"h": "Soat necha?"
+},
+{
+"p": "**Quelle heure est-il ?** — **Il est + son + heure(s).** 1 da **une heure**, qolganlarida **heures**."
+},
+{
+"t": [
+[
+"Soat",
+"Fransuzcha"
+],
+[
+"8:00",
+"Il est huit heures."
+],
+[
+"8:15",
+"Il est huit heures **et quart**."
+],
+[
+"8:30",
+"Il est huit heures **et demie**."
+],
+[
+"8:45",
+"Il est neuf heures **moins le quart**."
+],
+[
+"8:50",
+"Il est neuf heures **moins dix**."
+],
+[
+"12:00",
+"Il est **midi** / **minuit**."
+]
+]
+},
+{
+"p": "Rasmiy (24 soat) tizimda: **14 h 30 = quatorze heures trente**."
+},
+{
+"h": "Qachon?"
+},
+{
+"p": "**À quelle heure … ?** — **À huit heures.**"
+}
+],
+"v": [
+[
+"Quelle heure est-il ?",
+"kel ör etil",
+"Soat necha?"
+],
+[
+"une heure",
+"ünör",
+"soat bir"
+],
+[
+"et quart",
+"e kar",
+"o'n besh daqiqa o'tdi"
+],
+[
+"et demie",
+"e dömi",
+"yarim"
+],
+[
+"moins le quart",
+"muan lö kar",
+"o'n besh daqiqa kam"
+],
+[
+"midi",
+"midi",
+"tush payti (12:00)"
+],
+[
+"minuit",
+"minüi",
+"yarim tun"
+],
+[
+"à quelle heure ?",
+"a kel ör",
+"soat nechada?"
+],
+[
+"du matin",
+"dü matan",
+"ertalabki"
+],
+[
+"du soir",
+"dü suar",
+"kechki"
+]
+],
+"x": [
+{
+"q": "8:00 → Il est huit ___.",
+"a": [
+"heures"
+],
+"e": "Ko'plik: **heures**."
+},
+{
+"q": "1:00 → Il est une ___.",
+"a": [
+"heure"
+],
+"e": "Birlik: **une heure**."
+},
+{
+"q": "3:15 → Il est trois heures et ___.",
+"a": [
+"quart"
+],
+"e": "15 daqiqa: **et quart**."
+},
+{
+"q": "6:30 → Il est six heures et ___.",
+"a": [
+"demie"
+],
+"e": "Yarim: **et demie**."
+},
+{
+"q": "12:00 (kunduzi) → Il est ___.",
+"a": [
+"midi"
+],
+"e": "**midi**."
+},
+{
+"q": "4:45 → Il est cinq heures moins le ___.",
+"a": [
+"quart"
+],
+"e": "15 daqiqa kam: **moins le quart**."
+},
+{
+"q": "___ heure est-il ?",
+"a": [
+"Quelle"
+],
+"e": "**Quelle heure est-il ?**"
+},
+{
+"i": "Fransuzchaga tarjima qiling",
+"q": "Soat nechada?",
+"a": [
+"À quelle heure ?"
+],
+"e": "**À quelle heure ?**"
+}
+],
+"d": "Vaqtni so'rash va aytish: «soat besh», «yetti yarim», «o'n besh daqiqa kam».",
+"en": "Telling the time: Il est cinq heures."
+},
+{
+"id": "31",
+"p": 78,
+"t": "Il fait froid, en hiver. Il fait beau, en juillet.",
+"s": "Ob-havo, oylar va fasllar",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "Ob-havo haqida gapirganda fransuz tilida **il fait** ishlatiladi: **Il fait chaud** — havo issiq. Bu yerda ham **il** hech kimni bildirmaydi (inglizchadagi **It is hot** kabi).",
+"_pre": 1
+},
+{
+"h": "Ob-havo"
+},
+{
+"p": "**Il fait + sifat**: **il fait beau** (havo yaxshi), **il fait mauvais**, **il fait chaud**, **il fait froid**."
+},
+{
+"p": "Boshqa iboralar: **il pleut** (yomg'ir yog'yapti), **il neige** (qor yog'yapti), **il y a du vent / du soleil**."
+},
+{
+"h": "Oylar"
+},
+{
+"p": "janvier, février, mars, avril, mai, juin, juillet, août, septembre, octobre, novembre, décembre. **en janvier** — yanvarda."
+},
+{
+"h": "Fasllar"
+},
+{
+"t": [
+[
+"Fasl",
+"Qachon"
+],
+[
+"l'été (yoz)",
+"**en** été"
+],
+[
+"l'automne (kuz)",
+"**en** automne"
+],
+[
+"l'hiver (qish)",
+"**en** hiver"
+],
+[
+"le printemps (bahor)",
+"**au** printemps"
+]
+]
+}
+],
+"v": [
+[
+"il fait beau",
+"il fe bo",
+"havo yaxshi"
+],
+[
+"il fait chaud",
+"il fe sho",
+"issiq"
+],
+[
+"il fait froid",
+"il fe frua",
+"sovuq"
+],
+[
+"il pleut",
+"il plö",
+"yomg'ir yog'yapti"
+],
+[
+"il neige",
+"il nej",
+"qor yog'yapti"
+],
+[
+"le vent",
+"lö van",
+"shamol"
+],
+[
+"l'été",
+"lete",
+"yoz"
+],
+[
+"l'automne",
+"loton",
+"kuz"
+],
+[
+"l'hiver",
+"liver",
+"qish"
+],
+[
+"le printemps",
+"lö pranten",
+"bahor"
+],
+[
+"juillet",
+"jüiye",
+"iyul"
+],
+[
+"août",
+"ut",
+"avgust"
+]
+],
+"x": [
+{
+"q": "Il ___ beau.",
+"a": [
+"fait"
+],
+"e": "**il fait beau**."
+},
+{
+"q": "En hiver, il ___. (qor yog'adi)",
+"a": [
+"neige"
+],
+"e": "**il neige**."
+},
+{
+"q": "Il ___ souvent à Londres. (yomg'ir yog'adi)",
+"a": [
+"pleut"
+],
+"e": "**il pleut**."
+},
+{
+"q": "___ été",
+"c": [
+"en",
+"au"
+],
+"a": "en",
+"e": "**en été**."
+},
+{
+"q": "___ printemps",
+"c": [
+"en",
+"au"
+],
+"a": "au",
+"e": "Istisno: **au printemps**."
+},
+{
+"q": "___ hiver",
+"c": [
+"en",
+"au"
+],
+"a": "en",
+"e": "**en hiver**."
+},
+{
+"i": "Fransuzchaga tarjima qiling",
+"q": "Bugun havo sovuq.",
+"a": [
+"Aujourd'hui, il fait froid.",
+"Il fait froid aujourd'hui."
+],
+"e": "**il fait froid**."
+},
+{
+"q": "Il y a ___ vent.",
+"a": [
+"du"
+],
+"e": "**du vent**."
+}
+],
+"d": "«Havo issiq», «yomg'ir yog'yapti», «qishda», «iyulda» deyish.",
+"en": "Weather (il fait…, il pleut), months and seasons."
+},
+{
+"id": "32",
+"p": 80,
+"t": "Je mange de la salade, du poisson et des fruits.",
+"s": "Partitiv artikl: «non yeyman» (du, de la, des)",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "O'zbek tilida «Non yeyman», «Suv ichaman» deganda qo'shimcha so'z ishlatmaymiz. Fransuz tilida esa otdan oldin artikl bo'lishi shart.",
+"_pre": 1
+},
+{
+"p": "Butun narsa emas, balki uning bir qismi nazarda tutilganda **du, de la, des** qo'yiladi (inglizchadagi **some** kabi): **Je mange du pain** — «Men (bir oz) non yeyman».",
+"_pre": 1
+},
+{
+"h": "Bir qismi, noaniq miqdor"
+},
+{
+"p": "Sanab bo'lmaydigan narsaning bir qismi haqida gapirganda **du, de la, de l', des** ishlatiladi."
+},
+{
+"t": [
+[
+"",
+"Misol"
+],
+[
+"du (erkak)",
+"du pain, du poisson"
+],
+[
+"de la (ayol)",
+"de la salade, de la soupe"
+],
+[
+"de l' (unli)",
+"de l'eau"
+],
+[
+"des (ko'plik)",
+"des fruits"
+]
+]
+},
+{
+"h": "aimer + le / manger + du"
+},
+{
+"p": "Did haqida — aniq artikl: **J'aime le pain.** Iste'mol haqida — partitiv: **Je mange du pain.**"
+},
+{
+"h": "Inkor"
+},
+{
+"p": "Inkorda **de / d'**: **Je ne mange pas de viande. Il ne boit pas d'eau.**"
+}
+],
+"v": [
+[
+"le pain",
+"lö pan",
+"non"
+],
+[
+"la viande",
+"la vyand",
+"go'sht"
+],
+[
+"le poisson",
+"lö puason",
+"baliq"
+],
+[
+"la salade",
+"la salad",
+"salat"
+],
+[
+"l'eau",
+"lo",
+"suv"
+],
+[
+"le lait",
+"lö le",
+"sut"
+],
+[
+"le riz",
+"lö ri",
+"guruch"
+],
+[
+"les fruits",
+"le früi",
+"mevalar"
+],
+[
+"les légumes",
+"le legüm",
+"sabzavotlar"
+],
+[
+"le sucre",
+"lö sükr",
+"shakar"
+]
+],
+"x": [
+{
+"q": "Je mange ___ pain.",
+"a": [
+"du"
+],
+"e": "**le pain → du pain**."
+},
+{
+"q": "Elle boit ___ eau.",
+"a": [
+"de l'"
+],
+"e": "Unli: **de l'eau**."
+},
+{
+"q": "Nous mangeons ___ salade.",
+"a": [
+"de la"
+],
+"e": "**la salade → de la salade**."
+},
+{
+"q": "Il achète ___ fruits.",
+"a": [
+"des"
+],
+"e": "Ko'plik: **des**."
+},
+{
+"q": "Tu veux ___ lait ?",
+"a": [
+"du"
+],
+"e": "**du lait**."
+},
+{
+"i": "Inkor qiling",
+"q": "Je mange de la viande.",
+"a": [
+"Je ne mange pas de viande."
+],
+"e": "Inkorda **de**."
+},
+{
+"q": "J'aime ___ poisson.",
+"c": [
+"le",
+"du"
+],
+"a": "le",
+"e": "Did: **le**."
+},
+{
+"q": "Je mange ___ poisson.",
+"c": [
+"le",
+"du"
+],
+"a": "du",
+"e": "Iste'mol: **du**."
+}
+],
+"d": "Sanab bo'lmaydigan narsaning bir qismi haqida gapirish: «suv ichaman», «salat yeyman».",
+"en": "Partitive articles: some bread = du pain, some water = de l'eau."
+},
+{
+"id": "33",
+"p": 82,
+"t": "Un litre de lait, beaucoup de beurre, pas de farine",
+"s": "Miqdor: bir kilo, ko'p, ozgina, umuman yo'q",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "Miqdor aniq aytilsa (bir kilo, ko'p, ozgina), 32-darsdagi **du, de la, des** kerak bo'lmaydi. Ularning o'rniga faqat **de** qo'yiladi: **un litre de lait** (bir litr sut), **beaucoup de sucre** (ko'p shakar).",
+"_pre": 1
+},
+{
+"h": "Miqdor + de"
+},
+{
+"p": "Miqdorni bildiruvchi so'zdan keyin artikl qo'yilmaydi, faqat **de** (unli oldida **d'**) keladi."
+},
+{
+"t": [
+[
+"Miqdor",
+"Misol"
+],
+[
+"un kilo de",
+"un kilo **de** pommes"
+],
+[
+"un litre de",
+"un litre **de** lait"
+],
+[
+"une bouteille de",
+"une bouteille **d'**eau"
+],
+[
+"beaucoup de",
+"beaucoup **de** sucre"
+],
+[
+"un peu de",
+"un peu **de** sel"
+],
+[
+"trop de / assez de",
+"trop **de** travail"
+],
+[
+"pas de",
+"pas **de** farine"
+]
+]
+},
+{
+"p": "Savol: **Combien de …?** — Qancha …? **Combien de pain ?**"
+}
+],
+"v": [
+[
+"un kilo de",
+"ön kilo dö",
+"bir kilo …"
+],
+[
+"un litre de",
+"ön litr dö",
+"bir litr …"
+],
+[
+"une bouteille de",
+"ün butey dö",
+"bir shisha …"
+],
+[
+"un paquet de",
+"ön pake dö",
+"bir paket …"
+],
+[
+"un morceau de",
+"ön morso dö",
+"bir bo'lak …"
+],
+[
+"beaucoup de",
+"boku dö",
+"ko'p"
+],
+[
+"un peu de",
+"ön pö dö",
+"ozgina"
+],
+[
+"trop de",
+"tro dö",
+"haddan ko'p"
+],
+[
+"assez de",
+"ase dö",
+"yetarli"
+],
+[
+"combien de ?",
+"konbyan dö",
+"qancha?"
+],
+[
+"le beurre",
+"lö bör",
+"sariyog'"
+],
+[
+"la farine",
+"la farin",
+"un"
+]
+],
+"x": [
+{
+"q": "un litre ___ lait",
+"a": [
+"de"
+],
+"e": "Miqdordan keyin **de**."
+},
+{
+"q": "une bouteille ___ eau",
+"a": [
+"d'"
+],
+"e": "Unli oldida **d'**."
+},
+{
+"q": "beaucoup ___ sucre",
+"a": [
+"de"
+],
+"e": "**beaucoup de**."
+},
+{
+"q": "un kilo ___ pommes",
+"a": [
+"de"
+],
+"e": "Ko'plikda ham faqat **de**."
+},
+{
+"q": "Il n'y a pas ___ farine.",
+"a": [
+"de"
+],
+"e": "**pas de**."
+},
+{
+"q": "un peu ___ sel",
+"a": [
+"de"
+],
+"e": "**un peu de**."
+},
+{
+"q": "___ de pain voulez-vous ? (qancha)",
+"a": [
+"Combien"
+],
+"e": "**Combien de …?**"
+},
+{
+"q": "J'ai beaucoup ___ amis.",
+"c": [
+"de",
+"des",
+"d'"
+],
+"a": "d'",
+"e": "**beaucoup de**, unli oldida **d'**."
+}
+],
+"d": "«Bir litr sut», «ko'p shakar», «ozgina tuz» kabi miqdorni aytish.",
+"en": "Expressions of quantity + de: un kilo de, beaucoup de, pas de."
+},
+{
+"id": "34",
+"p": 84,
+"t": "Plus grand que… Moins grand que… Aussi grand que…",
+"s": "Solishtirish: …dan kattaroq, …dek katta",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "O'zbek tilida solishtirish uchun **-roq** va **-dan** qo'shimchalari ishlatiladi: «Paul Marc**dan** baland**roq**». Fransuz tilida esa sifat oldidan **plus** (ko'proq), **moins** (kamroq) yoki **aussi** (shunchalik) qo'yiladi, solishtirilayotgan narsadan oldin esa **que** keladi.",
+"_pre": 1
+},
+{
+"t": [
+[
+"Tuzilish",
+"Ma'nosi",
+"Misol"
+],
+[
+"**plus** + sifat + **que**",
+"…dan ko'ra ko'proq",
+"Paul est plus grand que Marc."
+],
+[
+"**moins** + sifat + **que**",
+"…dan ko'ra kamroq",
+"Le train est moins rapide que l'avion."
+],
+[
+"**aussi** + sifat + **que**",
+"…dek, bir xil",
+"Marie est aussi âgée que Léa."
+]
+]
+},
+{
+"p": "Sifat odatdagidek moslashadi: **Elle est plus grande que son frère.**"
+},
+{
+"w": "**bon** sifatida **plus bon** deyilmaydi: **meilleur / meilleure** ishlatiladi. **Ce gâteau est meilleur.**"
+}
+],
+"v": [
+[
+"plus … que",
+"plü … kö",
+"…dan ko'ra ko'proq"
+],
+[
+"moins … que",
+"muan … kö",
+"…dan ko'ra kamroq"
+],
+[
+"aussi … que",
+"osi … kö",
+"…dek"
+],
+[
+"meilleur / meilleure",
+"meyör",
+"yaxshiroq"
+],
+[
+"rapide",
+"rapid",
+"tez"
+],
+[
+"lent / lente",
+"lan / lant",
+"sekin"
+],
+[
+"âgé / âgée",
+"aje",
+"yoshi katta"
+],
+[
+"l'avion",
+"lavyon",
+"samolyot"
+]
+],
+"x": [
+{
+"q": "Paul est ___ grand que Marc. (ko'proq)",
+"a": [
+"plus"
+],
+"e": "**plus … que**."
+},
+{
+"q": "Le train est ___ rapide que l'avion. (kamroq)",
+"a": [
+"moins"
+],
+"e": "**moins … que**."
+},
+{
+"q": "Marie est ___ âgée que Léa. (bir xil)",
+"a": [
+"aussi"
+],
+"e": "**aussi … que**."
+},
+{
+"q": "Ce gâteau est ___ que l'autre. (bon)",
+"a": [
+"meilleur"
+],
+"e": "**bon → meilleur**."
+},
+{
+"q": "Cette pizza est ___ que l'autre. (bon)",
+"a": [
+"meilleure"
+],
+"e": "Ayol rodi: **meilleure**."
+},
+{
+"q": "Elle est plus grande ___ son frère.",
+"a": [
+"que"
+],
+"e": "Solishtirishda **que**."
+},
+{
+"q": "Ma note est ___ que ta note. (yaxshiroq)",
+"c": [
+"plus bonne",
+"meilleure"
+],
+"a": "meilleure",
+"e": "**plus bonne** deyilmaydi."
+}
+],
+"d": "Ikki narsa yoki odamni solishtirish: «Paul Marcdan baland», «Poyezd samolyotdan sekinroq».",
+"en": "Comparatives: plus … que (more than), moins … que (less than), aussi … que (as … as)."
+},
+{
+"id": "35",
+"p": 86,
+"t": "Plus (de), moins (de), autant (de). Le superlatif.",
+"s": "Miqdorni solishtirish va «eng …» daraja",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "34-darsda sifatlarni solishtirdik. Endi otlarni, ya'ni miqdorni solishtiramiz: ot oldidan **plus de, moins de, autant de** qo'yiladi.",
+"_pre": 1
+},
+{
+"p": "«Eng» ma'nosi uchun (o'zbekchadagi «**eng** chiroyli») **le / la / les plus** ishlatiladi: **la plus belle ville**.",
+"_pre": 1
+},
+{
+"h": "Ot bilan solishtirish"
+},
+{
+"p": "**plus de / moins de / autant de + ot + que**: **J'ai plus de livres que toi.** Unli oldida **d'**: **autant d'amis**."
+},
+{
+"h": "Fe'l bilan solishtirish"
+},
+{
+"p": "**fe'l + plus / moins / autant + que**: **Il travaille autant que moi.**"
+},
+{
+"h": "Eng … (superlativ)"
+},
+{
+"p": "**le / la / les plus + sifat**: **C'est la plus belle ville.** **le / la / les moins** — eng kam."
+},
+{
+"p": "Qayerda eng …: **de + joy**: **le plus grand pays du monde**."
+},
+{
+"p": "**bon → le meilleur / la meilleure**: **C'est le meilleur restaurant de Paris.**"
+}
+],
+"v": [
+[
+"plus de",
+"plü dö",
+"ko'proq"
+],
+[
+"moins de",
+"muan dö",
+"kamroq"
+],
+[
+"autant de",
+"otan dö",
+"shuncha"
+],
+[
+"autant que",
+"otan kö",
+"…dek (fe'l bilan)"
+],
+[
+"le plus",
+"lö plü",
+"eng (ko'p)"
+],
+[
+"le moins",
+"lö muan",
+"eng (kam)"
+],
+[
+"le meilleur",
+"lö meyör",
+"eng yaxshi"
+],
+[
+"le monde",
+"lö mond",
+"dunyo"
+]
+],
+"x": [
+{
+"q": "J'ai ___ livres que toi. (ko'proq)",
+"a": [
+"plus de"
+],
+"e": "Ot bilan: **plus de**."
+},
+{
+"q": "Il a ___ argent que moi. (kamroq)",
+"a": [
+"moins d'"
+],
+"e": "Unli oldida **moins d'**."
+},
+{
+"q": "Elle a ___ amis que sa sœur. (bir xil)",
+"a": [
+"autant d'"
+],
+"e": "Ot bilan: **autant d'**."
+},
+{
+"q": "Il travaille ___ que moi. (bir xil)",
+"a": [
+"autant"
+],
+"e": "Fe'l bilan: **autant que**."
+},
+{
+"q": "C'est ___ plus belle ville du monde.",
+"a": [
+"la"
+],
+"e": "**ville** ayol rodi: **la plus**."
+},
+{
+"q": "C'est le ___ restaurant de Paris. (bon)",
+"a": [
+"meilleur"
+],
+"e": "**le meilleur**."
+},
+{
+"q": "C'est le plus grand pays ___ monde.",
+"a": [
+"du"
+],
+"e": "**de + le monde = du monde**."
+}
+],
+"d": "«Menda sendan ko'proq kitob bor» va «Bu dunyodagi eng chiroyli shahar» deyish.",
+"en": "Comparing quantities (plus de, moins de, autant de) and superlatives (le plus…)."
+}
+]

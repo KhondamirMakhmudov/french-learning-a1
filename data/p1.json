@@ -1,0 +1,1755 @@
+[
+{
+"id": "1",
+"p": 8,
+"t": "Vous êtes japonais ? — Oui, je suis japonais.",
+"s": "O'zini tanishtirish: ism, millat, kasb (être)",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "O'zbek tilida «Men talabaman» deganda «-man» qo'shimchasi bilan ifodalaymiz. Fransuz tilida esa buning uchun alohida fe'l bor: **être** — «bo'lmoq». **Je suis** so'zma-so'z «men …man» degani.",
+"_pre": 1
+},
+{
+"p": "Bu darsda ikki shaklni ishlatasiz: **je suis** (men …man) va **vous êtes** (siz …siz). Fe'lning to'liq tuslanishi 4-darsda.",
+"_pre": 1
+},
+{
+"h": "O'zini tanishtirish"
+},
+{
+"p": "Ismni aytish uchun **Je suis + ism** yoki **Je m'appelle + ism** ishlatiladi."
+},
+{
+"e": [
+[
+"Je suis Jean Borel.",
+"Men Jean Borelman."
+],
+[
+"Je m'appelle Kenji.",
+"Mening ismim Kenji."
+]
+]
+},
+{
+"w": "Fransuz tilida ega tushib qolmaydi. **Suis Kenji** deyish xato, to'g'risi **Je suis Kenji**."
+},
+{
+"h": "Millat va kasb"
+},
+{
+"p": "Millat ham, kasb ham **être** fe'li bilan aytiladi va ularning oldidan **artikl qo'yilmaydi**."
+},
+{
+"e": [
+[
+"Je suis français.",
+"Men fransuzman."
+],
+[
+"Je suis médecin.",
+"Men shifokorman."
+],
+[
+"Vous êtes japonais ?",
+"Siz yaponmisiz?"
+],
+[
+"Oui, je suis japonais.",
+"Ha, men yaponman."
+]
+]
+},
+{
+"w": "**Je suis un médecin** deyish xato, to'g'risi **Je suis médecin**."
+}
+],
+"v": [
+[
+"bonjour",
+"bonjur",
+"salom"
+],
+[
+"monsieur",
+"mösyö",
+"janob"
+],
+[
+"madame",
+"madam",
+"xonim"
+],
+[
+"je suis",
+"jö süi",
+"men …man"
+],
+[
+"vous êtes",
+"vuzet",
+"siz …siz"
+],
+[
+"je m'appelle",
+"jö mapel",
+"mening ismim …"
+],
+[
+"français",
+"franse",
+"fransuz"
+],
+[
+"japonais",
+"japone",
+"yapon"
+],
+[
+"anglais",
+"angle",
+"ingliz"
+],
+[
+"étudiant",
+"etüdyan",
+"talaba"
+],
+[
+"professeur",
+"profesör",
+"o'qituvchi"
+],
+[
+"médecin",
+"medsan",
+"shifokor"
+],
+[
+"ingénieur",
+"anjenyör",
+"muhandis"
+]
+],
+"x": [
+{
+"q": "Bonjour, je ___ Jean.",
+"a": [
+"suis"
+],
+"e": "Ism **je suis** bilan aytiladi."
+},
+{
+"q": "Je m'___ Kenji.",
+"a": [
+"appelle"
+],
+"e": "**Je m'appelle** — mening ismim."
+},
+{
+"q": "Vous ___ français ?",
+"a": [
+"êtes"
+],
+"e": "**vous** bilan **êtes**."
+},
+{
+"q": "— Vous êtes japonais ? — Oui, je ___ japonais.",
+"a": [
+"suis"
+],
+"e": "**je** bilan **suis**."
+},
+{
+"i": "To'g'ri gapni tanlang",
+"q": "Men shifokorman.",
+"c": [
+"Je suis médecin.",
+"Je suis un médecin.",
+"Suis médecin."
+],
+"a": "Je suis médecin.",
+"e": "Kasb oldidan artikl qo'yilmaydi va **je** tushib qolmaydi."
+},
+{
+"i": "Fransuzchaga tarjima qiling",
+"q": "Men talabaman.",
+"a": [
+"Je suis étudiant.",
+"Je suis étudiante."
+],
+"e": "**Je suis** + kasb, artiklsiz."
+},
+{
+"i": "Fransuzchaga tarjima qiling",
+"q": "Men muhandisman.",
+"a": [
+"Je suis ingénieur.",
+"Je suis ingénieure."
+],
+"e": "Kasb artiklsiz: **Je suis ingénieur.**"
+}
+],
+"d": "Fransuz tilida o'zingizni qanday tanishtirishni o'rganasiz: «Men Khanman», «Men o'zbekman», «Men dasturchiman».",
+"en": "Introducing yourself with être (to be): Je suis… = I am…"
+},
+{
+"id": "2",
+"p": 10,
+"t": "Il est grand. Elle est grande.",
+"s": "Sifatning ayol rodi: grand → grande",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "O'zbek tilida «u baland» desak, erkakmi yoki ayolmi, farqi yo'q. Fransuz tilida esa **sifat** (odam yoki narsaning belgisini bildiruvchi so'z: baland, yosh, aqlli) kim haqida gapirilayotganiga moslashadi: erkak uchun bir shakl, ayol uchun boshqa shakl.",
+"_pre": 1
+},
+{
+"p": "Ko'pincha ayol rodi uchun so'z oxiriga **-e** qo'shiladi: **grand → grande**.",
+"_pre": 1
+},
+{
+"h": "Asosiy qoida"
+},
+{
+"p": "Ayol rodi = erkak rodi + **-e**."
+},
+{
+"t": [
+[
+"Erkak rodi (il)",
+"Ayol rodi (elle)"
+],
+[
+"grand",
+"grand**e**"
+],
+[
+"étudiant",
+"étudiant**e**"
+],
+[
+"marié",
+"marié**e**"
+],
+[
+"français",
+"français**e**"
+]
+]
+},
+{
+"h": "Istisnolar"
+},
+{
+"p": "So'z **-e** bilan tugasa, o'zgarmaydi: **jeune → jeune**, **sympathique → sympathique**."
+},
+{
+"p": "**-en** bilan tugasa, **-enne** bo'ladi: **italien → italienne**, **lycéen → lycéenne**."
+},
+{
+"h": "Talaffuz"
+},
+{
+"p": "Erkak rodida oxirgi **-s, -d, -t** o'qilmaydi, ayol rodida esa o'qiladi: grand (**gran**) → grande (**grand**)."
+},
+{
+"e": [
+[
+"Il est grand.",
+"U (erkak) baland bo'yli."
+],
+[
+"Elle est grande.",
+"U (ayol) baland bo'yli."
+],
+[
+"Il est italien.",
+"U italyan."
+],
+[
+"Elle est italienne.",
+"U italyan ayol."
+]
+]
+}
+],
+"v": [
+[
+"grand / grande",
+"gran / grand",
+"baland bo'yli, katta"
+],
+[
+"petit / petite",
+"pöti / pötit",
+"past bo'yli, kichik"
+],
+[
+"jeune",
+"jön",
+"yosh"
+],
+[
+"blond / blonde",
+"blon / blond",
+"sariq sochli"
+],
+[
+"brun / brune",
+"brön / brün",
+"qora sochli"
+],
+[
+"marié / mariée",
+"marye",
+"uylangan / turmushga chiqqan"
+],
+[
+"intelligent / intelligente",
+"antelijan / antelijant",
+"aqlli"
+],
+[
+"amusant / amusante",
+"amüzan / amüzant",
+"kulgili, qiziq"
+],
+[
+"sympathique",
+"sanpatik",
+"yoqimli"
+],
+[
+"italien / italienne",
+"italyan / italyen",
+"italyan"
+]
+],
+"x": [
+{
+"q": "Max est grand. Léa est ___.",
+"a": [
+"grande"
+],
+"e": "Ayol rodi: **grand + e**."
+},
+{
+"q": "Il est italien. Elle est ___.",
+"a": [
+"italienne"
+],
+"e": "**-en → -enne**."
+},
+{
+"q": "Il est jeune. Elle est ___.",
+"a": [
+"jeune"
+],
+"e": "So'z **-e** bilan tugaydi, shuning uchun o'zgarmaydi."
+},
+{
+"q": "___ est étudiante.",
+"c": [
+"Il",
+"Elle"
+],
+"a": "Elle",
+"e": "**étudiante** ayol rodida, shuning uchun **elle**."
+},
+{
+"q": "Il est marié. Elle est ___.",
+"a": [
+"mariée"
+],
+"e": "**marié + e = mariée**."
+},
+{
+"q": "Il est intelligent. Elle est ___.",
+"a": [
+"intelligente"
+],
+"e": "**intelligent + e**."
+},
+{
+"q": "Il est sympathique. Elle est ___.",
+"a": [
+"sympathique"
+],
+"e": "**-e** bilan tugaydi, o'zgarmaydi."
+},
+{
+"q": "Elle est ___.",
+"c": [
+"français",
+"française"
+],
+"a": "française",
+"e": "**elle** bilan ayol rodi: **française**."
+}
+],
+"d": "Odamni tasvirlovchi so'zlar (baland, yosh, aqlli) erkak yoki ayol haqida gapirilayotganiga qarab shaklini o'zgartiradi.",
+"en": "Adjectives agree in gender: masculine grand, feminine grande."
+},
+{
+"id": "3",
+"p": 12,
+"t": "Ils sont grands. Elles sont grandes.",
+"s": "Sifatning ko'plik shakli: grands, grandes",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "O'zbek tilida «ular baland» deganda sifat o'zgarmaydi. Fransuz tilida esa sifat sonda ham moslashadi: ko'plikda oxiriga **-s** qo'shiladi.",
+"_pre": 1
+},
+{
+"p": "Demak, bitta sifatning to'rtta shakli bo'lishi mumkin: **grand** (erkak, birlik), **grande** (ayol, birlik), **grands** (erkak, ko'plik), **grandes** (ayol, ko'plik). Yozuvda farq bor, lekin **-s** talaffuzda eshitilmaydi.",
+"_pre": 1
+},
+{
+"h": "Asosiy qoida"
+},
+{
+"p": "Ko'plik = birlik + **-s**. Bu **-s** o'qilmaydi."
+},
+{
+"t": [
+[
+"",
+"Erkak rodi",
+"Ayol rodi"
+],
+[
+"birlik",
+"il est grand",
+"elle est grande"
+],
+[
+"ko'plik",
+"ils sont grand**s**",
+"elles sont grande**s**"
+]
+]
+},
+{
+"h": "O'zgarmaydigan so'zlar"
+},
+{
+"p": "So'z **-s** yoki **-x** bilan tugasa, ko'plikda o'zgarmaydi: **français → français**, **heureux → heureux**."
+},
+{
+"h": "Aralash guruh"
+},
+{
+"p": "Guruhda erkak ham, ayol ham bo'lsa, **erkak rodi** ishlatiladi: **Max et Léa sont grands.**"
+},
+{
+"e": [
+[
+"Ils sont grands.",
+"Ular (erkaklar) baland bo'yli."
+],
+[
+"Elles sont petites.",
+"Ular (ayollar) past bo'yli."
+],
+[
+"Max et Léa sont contents.",
+"Max va Léa xursand."
+]
+]
+}
+],
+"v": [
+[
+"ils sont",
+"il son",
+"ular (erkaklar) …dir"
+],
+[
+"elles sont",
+"el son",
+"ular (ayollar) …dir"
+],
+[
+"content / contente",
+"kontan / kontant",
+"xursand"
+],
+[
+"fatigué / fatiguée",
+"fatige",
+"charchagan"
+],
+[
+"heureux / heureuse",
+"örö / öröz",
+"baxtli"
+],
+[
+"célibataire",
+"selibater",
+"bo'ydoq, turmush qurmagan"
+],
+[
+"espagnol / espagnole",
+"espanyol",
+"ispan"
+],
+[
+"chinois / chinoise",
+"shinua / shinuaz",
+"xitoy"
+],
+[
+"belge",
+"belj",
+"belgiyalik"
+]
+],
+"x": [
+{
+"q": "Il est grand. Ils sont ___.",
+"a": [
+"grands"
+],
+"e": "Ko'plik: **+ s**."
+},
+{
+"q": "Elle est petite. Elles sont ___.",
+"a": [
+"petites"
+],
+"e": "Ayol rodi, ko'plik: **petite + s**."
+},
+{
+"q": "Il est français. Ils sont ___.",
+"a": [
+"français"
+],
+"e": "**-s** bilan tugaydi, o'zgarmaydi."
+},
+{
+"q": "Max et Léa sont ___.",
+"c": [
+"blonds",
+"blondes"
+],
+"a": "blonds",
+"e": "Aralash guruhda erkak rodi ishlatiladi."
+},
+{
+"q": "Elle est espagnole. Elles sont ___.",
+"a": [
+"espagnoles"
+],
+"e": "**espagnole + s**."
+},
+{
+"q": "Il est heureux. Ils sont ___.",
+"a": [
+"heureux"
+],
+"e": "**-x** bilan tugaydi, o'zgarmaydi."
+},
+{
+"q": "Anna et Sofia sont ___.",
+"c": [
+"italiens",
+"italiennes"
+],
+"a": "italiennes",
+"e": "Ikkalasi ham ayol, shuning uchun **italiennes**."
+},
+{
+"q": "Il est fatigué. Ils sont ___.",
+"a": [
+"fatigués"
+],
+"e": "**fatigué + s**."
+}
+],
+"d": "Bir nechta odam yoki narsa haqida gapirganda sifat ham ko'plik shakliga o'tadi.",
+"en": "Adjectives agree in number too: the plural usually adds -s."
+},
+{
+"id": "4",
+"p": 14,
+"t": "Je suis, tu es, il est",
+"s": "être fe'li: men …man, sen …san, u …dir",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "O'zbek tilida shaxs qo'shimcha bilan ko'rsatiladi: talaba**man**, talaba**san**, talaba**miz**. Fransuz tilida esa **être** fe'lining o'zi har bir shaxs uchun boshqa shaklga kiradi: je **suis**, tu **es**, nous **sommes**.",
+"_pre": 1
+},
+{
+"p": "**être** noto'g'ri fe'l, ya'ni umumiy qoidaga bo'ysunmaydi. Uning shakllarini yodlash kerak, chunki u eng ko'p ishlatiladigan fe'l.",
+"_pre": 1
+},
+{
+"h": "être — bo'lmoq"
+},
+{
+"t": [
+[
+"Shaxs",
+"être",
+"O'qilishi"
+],
+[
+"je",
+"suis",
+"jö süi"
+],
+[
+"tu",
+"es",
+"tü e"
+],
+[
+"il / elle / on",
+"est",
+"il e"
+],
+[
+"nous",
+"sommes",
+"nu som"
+],
+[
+"vous",
+"êtes",
+"vuzet"
+],
+[
+"ils / elles",
+"sont",
+"il son"
+]
+]
+},
+{
+"h": "tu yoki vous?"
+},
+{
+"p": "**tu** — do'st, oila a'zosi yoki bolaga. **vous** — notanish yoki katta odamga hurmat bilan, yoki bir nechta kishiga."
+},
+{
+"h": "nous va on"
+},
+{
+"p": "So'zlashuvda **nous** o'rniga ko'pincha **on** ishlatiladi. Fe'l **il** shaklida tuslanadi: **on est = nous sommes**."
+},
+{
+"e": [
+[
+"Tu es fatigué ?",
+"Charchadingmi?"
+],
+[
+"Vous êtes professeur ?",
+"Siz o'qituvchimisiz?"
+],
+[
+"Nous sommes à Paris.",
+"Biz Parijdamiz."
+],
+[
+"On est à Paris.",
+"Biz Parijdamiz. (so'zlashuv)"
+]
+]
+}
+],
+"v": [
+[
+"être",
+"etr",
+"bo'lmoq"
+],
+[
+"tu",
+"tü",
+"sen"
+],
+[
+"vous",
+"vu",
+"siz"
+],
+[
+"nous",
+"nu",
+"biz"
+],
+[
+"on",
+"on",
+"biz (so'zlashuvda); odamlar"
+],
+[
+"ici",
+"isi",
+"shu yerda"
+],
+[
+"en retard",
+"an rötar",
+"kechikkan"
+],
+[
+"prêt / prête",
+"pre / pret",
+"tayyor"
+],
+[
+"ensemble",
+"ansanbl",
+"birga"
+],
+[
+"un ami / une amie",
+"önami / ünami",
+"do'st"
+]
+],
+"x": [
+{
+"q": "Tu ___ fatigué ?",
+"a": [
+"es"
+],
+"e": "**tu es**."
+},
+{
+"q": "Nous ___ étudiants.",
+"a": [
+"sommes"
+],
+"e": "**nous sommes**."
+},
+{
+"q": "Vous ___ prêts ?",
+"a": [
+"êtes"
+],
+"e": "**vous êtes**."
+},
+{
+"q": "Ils ___ en retard.",
+"a": [
+"sont"
+],
+"e": "**ils sont**."
+},
+{
+"q": "On ___ ensemble.",
+"a": [
+"est"
+],
+"e": "**on** bilan fe'l **il** shaklida: **on est**."
+},
+{
+"q": "Je ___ à Paris.",
+"a": [
+"suis"
+],
+"e": "**je suis**."
+},
+{
+"i": "Notanish odamga hurmat bilan",
+"q": "___ êtes professeur ?",
+"c": [
+"Tu",
+"Vous"
+],
+"a": "Vous",
+"e": "Hurmat bilan **vous** ishlatiladi."
+},
+{
+"i": "on o'rniga nous ishlating",
+"q": "On est à Tachkent.",
+"a": [
+"Nous sommes à Tachkent."
+],
+"e": "**on est = nous sommes**."
+}
+],
+"d": "«Bo'lmoq» fe'lining barcha shaxslardagi shakllari; «sen» va «siz», «biz» va «on» farqi.",
+"en": "Full present tense of être (to be); tu vs vous; nous vs on."
+},
+{
+"id": "5",
+"p": 16,
+"t": "Est-ce que vous êtes japonais ? — Non, je ne suis pas japonais.",
+"s": "Savol berish va inkor: «…mi?» va «… emas»",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "O'zbek tilida savol uchun **-mi** qo'shamiz: «Siz yapon**mi**siz?». Fransuz tilida buning ikki yo'li bor: gapni savol ohangida aytish yoki boshiga **Est-ce que** qo'yish. **Est-ce que** ning o'zi tarjima qilinmaydi, u faqat «bu savol» degan belgi.",
+"_pre": 1
+},
+{
+"p": "Inkor uchun o'zbek tilida «emas» yoki «-ma» ishlatamiz. Fransuz tilida esa fe'l ikki so'z orasiga olinadi: **ne** + fe'l + **pas**.",
+"_pre": 1
+},
+{
+"h": "Savol berishning 2 usuli"
+},
+{
+"p": "1) Faqat **ohang** bilan, gap oxirida ovozni ko'tarib: **Vous êtes japonais ?**"
+},
+{
+"p": "2) Gap boshiga **Est-ce que** qo'yib: **Est-ce que vous êtes japonais ?** Unli oldida **est-ce qu'** bo'ladi: **Est-ce qu'il est anglais ?**"
+},
+{
+"h": "Inkor: ne … pas"
+},
+{
+"p": "Fe'l **ne** va **pas** orasiga olinadi. Unli oldida **ne → n'**."
+},
+{
+"t": [
+[
+"Tasdiq",
+"Inkor"
+],
+[
+"Je suis japonais.",
+"Je **ne** suis **pas** japonais."
+],
+[
+"Il est marié.",
+"Il **n'**est **pas** marié."
+],
+[
+"Ils sont contents.",
+"Ils **ne** sont **pas** contents."
+]
+]
+},
+{
+"e": [
+[
+"Est-ce que vous êtes français ?",
+"Siz fransuzmisiz?"
+],
+[
+"Non, je ne suis pas français.",
+"Yo'q, men fransuz emasman."
+]
+]
+}
+],
+"v": [
+[
+"oui",
+"ui",
+"ha"
+],
+[
+"non",
+"non",
+"yo'q"
+],
+[
+"est-ce que",
+"eskö",
+"…mi? (savol)"
+],
+[
+"ne … pas",
+"nö … pa",
+"… emas (inkor)"
+],
+[
+"mais",
+"me",
+"lekin"
+],
+[
+"et vous ?",
+"e vu",
+"siz-chi?"
+],
+[
+"d'accord",
+"dakor",
+"mayli, kelishdik"
+],
+[
+"vraiment",
+"vreman",
+"rostdan"
+]
+],
+"x": [
+{
+"i": "Inkor qiling",
+"q": "Je suis japonais.",
+"a": [
+"Je ne suis pas japonais."
+],
+"e": "**ne + fe'l + pas**."
+},
+{
+"i": "Inkor qiling",
+"q": "Elle est mariée.",
+"a": [
+"Elle n'est pas mariée."
+],
+"e": "Unli oldida **ne → n'**."
+},
+{
+"i": "Inkor qiling",
+"q": "Nous sommes fatigués.",
+"a": [
+"Nous ne sommes pas fatigués."
+],
+"e": "**ne sommes pas**."
+},
+{
+"q": "___ vous êtes français ?",
+"a": [
+"Est-ce que"
+],
+"e": "Savol: **Est-ce que** + gap."
+},
+{
+"q": "___ il est anglais ?",
+"a": [
+"Est-ce qu'"
+],
+"e": "Unli oldida **est-ce qu'**."
+},
+{
+"i": "Est-ce que bilan savol tuzing",
+"q": "Vous êtes médecin.",
+"a": [
+"Est-ce que vous êtes médecin ?"
+],
+"e": "Gap o'zgarmaydi, boshiga **Est-ce que** qo'shiladi."
+},
+{
+"q": "Ils ___ sont pas contents.",
+"c": [
+"ne",
+"n'"
+],
+"a": "ne",
+"e": "**sont** undosh bilan boshlanadi, shuning uchun **ne**."
+},
+{
+"q": "Il ___ est pas grand.",
+"c": [
+"ne",
+"n'"
+],
+"a": "n'",
+"e": "**est** unli bilan boshlanadi, shuning uchun **n'**."
+}
+],
+"d": "«Ha / yo'q» bilan javob beriladigan savollarni tuzish va gapni inkor qilish (ne … pas).",
+"en": "Yes/no questions (intonation or est-ce que) and negation with ne … pas."
+},
+{
+"id": "6",
+"p": 18,
+"t": "Je parle, je regarde, j'aime",
+"s": "-er fe'llar: «men gapiraman», «men yaxshi ko'raman»",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "Lug'atda fe'llar noaniq shaklda beriladi, xuddi o'zbekchadagi «gapirmoq» kabi: **parler**. Gapda esa fe'l kim harakat qilayotganiga moslashadi: «gapir**aman**».",
+"_pre": 1
+},
+{
+"p": "Fransuz fe'llarining taxminan 90 foizi **-er** bilan tugaydi va bir xil qoida bo'yicha o'zgaradi. Shu qoidani bilsangiz, yuzlab fe'llarni ishlata olasiz.",
+"_pre": 1
+},
+{
+"h": "-er bilan tugaydigan fe'llar"
+},
+{
+"p": "Fransuz tilidagi fe'llarning ko'pchiligi **-er** bilan tugaydi: parler, regarder, aimer. **je** bilan: **-er** olib tashlanadi va **-e** qo'shiladi."
+},
+{
+"t": [
+[
+"Fe'l",
+"je bilan"
+],
+[
+"parl**er**",
+"je parl**e**"
+],
+[
+"regard**er**",
+"je regard**e**"
+],
+[
+"aim**er**",
+"j'aim**e**"
+]
+]
+},
+{
+"p": "Fe'l unli yoki **h** bilan boshlansa, **je → j'**: **j'aime, j'écoute, j'habite**."
+},
+{
+"h": "aimer — yaxshi ko'rmoq"
+},
+{
+"p": "**aimer + artikl + ot**: J'aime **le** cinéma. **aimer + fe'l**: J'aime **danser**."
+},
+{
+"p": "Inkor: **Je n'aime pas** la pizza."
+},
+{
+"e": [
+[
+"Je parle français.",
+"Men fransuzcha gapiraman."
+],
+[
+"J'habite à Tachkent.",
+"Men Toshkentda yashayman."
+],
+[
+"J'aime le football.",
+"Men futbolni yaxshi ko'raman."
+]
+]
+}
+],
+"v": [
+[
+"parler",
+"parle",
+"gapirmoq"
+],
+[
+"regarder",
+"rögarde",
+"qaramoq, ko'rmoq"
+],
+[
+"aimer",
+"eme",
+"yaxshi ko'rmoq"
+],
+[
+"écouter",
+"ekute",
+"tinglamoq"
+],
+[
+"habiter",
+"abite",
+"yashamoq"
+],
+[
+"travailler",
+"travaye",
+"ishlamoq"
+],
+[
+"chanter",
+"shante",
+"qo'shiq aytmoq"
+],
+[
+"danser",
+"danse",
+"raqs tushmoq"
+],
+[
+"adorer",
+"adore",
+"juda yaxshi ko'rmoq"
+],
+[
+"détester",
+"deteste",
+"yomon ko'rmoq"
+]
+],
+"x": [
+{
+"q": "Je ___ français. (parler)",
+"a": [
+"parle"
+],
+"e": "**je parle**."
+},
+{
+"q": "J'___ à Paris. (habiter)",
+"a": [
+"habite"
+],
+"e": "**h** o'qilmaydi, shuning uchun **j'habite**."
+},
+{
+"q": "___ écoute la radio.",
+"c": [
+"Je",
+"J'"
+],
+"a": "J'",
+"e": "**écoute** unli bilan boshlanadi: **j'**."
+},
+{
+"q": "J'___ le cinéma. (aimer)",
+"a": [
+"aime"
+],
+"e": "**j'aime**."
+},
+{
+"q": "Je ___ la télé. (regarder)",
+"a": [
+"regarde"
+],
+"e": "**je regarde**."
+},
+{
+"i": "Inkor qiling",
+"q": "J'aime la pizza.",
+"a": [
+"Je n'aime pas la pizza."
+],
+"e": "**je n'aime pas**: **j'** yana **je** bo'ladi."
+},
+{
+"i": "Fransuzchaga tarjima qiling",
+"q": "Men raqs tushishni yaxshi ko'raman.",
+"a": [
+"J'aime danser."
+],
+"e": "**aimer + fe'l** (o'zgarmagan shakli)."
+},
+{
+"q": "Je ___ dans une banque. (travailler)",
+"a": [
+"travaille"
+],
+"e": "**je travaille**."
+}
+],
+"d": "Fransuz tilidagi eng katta fe'llar guruhi (-er) va ularni «men» shaklida ishlatish.",
+"en": "Regular -er verbs with je: je parle, j'aime."
+},
+{
+"id": "7",
+"p": 20,
+"t": "Je parle, tu parles, il parle",
+"s": "-er fe'llarning barcha shaxslardagi shakli",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "6-darsda faqat «men» shaklini o'rgandik. Endi qolgan shaxslar. O'zbekchada «gapir**aman**, gapir**asan**, gapir**amiz**» deganimizdek, fransuz tilida ham fe'l oxiriga har bir shaxs uchun qo'shimcha qo'shiladi.",
+"_pre": 1
+},
+{
+"p": "Yaxshi xabar: oltita qo'shimchadan to'rttasi talaffuzda eshitilmaydi, ya'ni og'zaki nutqda faqat **nous** va **vous** shakllari farq qiladi.",
+"_pre": 1
+},
+{
+"h": "Tuslanish: parler"
+},
+{
+"t": [
+[
+"Shaxs",
+"Qo'shimcha",
+"parler"
+],
+[
+"je",
+"-e",
+"je parl**e**"
+],
+[
+"tu",
+"-es",
+"tu parl**es**"
+],
+[
+"il / elle / on",
+"-e",
+"il parl**e**"
+],
+[
+"nous",
+"-ons",
+"nous parl**ons**"
+],
+[
+"vous",
+"-ez",
+"vous parl**ez**"
+],
+[
+"ils / elles",
+"-ent",
+"ils parl**ent**"
+]
+]
+},
+{
+"p": "**-e, -es, -e, -ent** qo'shimchalari o'qilmaydi, shuning uchun bu to'rt shakl bir xil eshitiladi: **parl**."
+},
+{
+"h": "Talaffuz: qo'shib o'qish"
+},
+{
+"p": "Fe'l unli bilan boshlansa, **nous, vous, ils** dagi **-s** «z» bo'lib o'qiladi: **nous aimons** (nuzemon), **ils habitent** (ilzabit)."
+},
+{
+"w": "**manger → nous mangeons** (e saqlanadi)."
+}
+],
+"v": [
+[
+"jouer",
+"jue",
+"o'ynamoq"
+],
+[
+"manger",
+"manje",
+"yemoq"
+],
+[
+"étudier",
+"etüdye",
+"o'rganmoq, o'qimoq"
+],
+[
+"chercher",
+"sherche",
+"qidirmoq"
+],
+[
+"donner",
+"done",
+"bermoq"
+],
+[
+"téléphoner",
+"telefone",
+"qo'ng'iroq qilmoq"
+],
+[
+"visiter",
+"vizite",
+"ziyorat qilmoq"
+],
+[
+"rentrer",
+"rantre",
+"uyga qaytmoq"
+],
+[
+"commencer",
+"komanse",
+"boshlamoq"
+],
+[
+"terminer",
+"termine",
+"tugatmoq"
+]
+],
+"x": [
+{
+"q": "Tu ___ au tennis ? (jouer)",
+"a": [
+"joues"
+],
+"e": "**tu** bilan **-es**."
+},
+{
+"q": "Nous ___ le français. (étudier)",
+"a": [
+"étudions"
+],
+"e": "**nous** bilan **-ons**."
+},
+{
+"q": "Vous ___ un appartement ? (chercher)",
+"a": [
+"cherchez"
+],
+"e": "**vous** bilan **-ez**."
+},
+{
+"q": "Ils ___ à huit heures. (rentrer)",
+"a": [
+"rentrent"
+],
+"e": "**ils** bilan **-ent**."
+},
+{
+"q": "Elle ___ à sa mère. (téléphoner)",
+"a": [
+"téléphone"
+],
+"e": "**elle** bilan **-e**."
+},
+{
+"q": "Nous ___ au restaurant. (manger)",
+"a": [
+"mangeons"
+],
+"e": "**g** dan keyin **e** saqlanadi: **mangeons**."
+},
+{
+"q": "On ___ le musée. (visiter)",
+"a": [
+"visite"
+],
+"e": "**on** = **il** shakli: **visite**."
+},
+{
+"i": "Inkor qiling",
+"q": "Ils regardent la télé.",
+"a": [
+"Ils ne regardent pas la télé."
+],
+"e": "**ne regardent pas**."
+}
+],
+"d": "parler kabi fe'llarni men, sen, u, biz, siz, ular bilan to'g'ri tuslash.",
+"en": "Full present-tense conjugation of regular -er verbs."
+},
+{
+"id": "8",
+"p": 22,
+"t": "J'achète, vous achetez. Je préfère, vous préférez.",
+"s": "Yozilishi o'zgaradigan -er fe'llar (acheter, préférer)",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "Bu fe'llar oddiy -er fe'llar kabi bir xil qo'shimchalar oladi. Faqat ildizidagi bitta harf o'zgaradi: **e → è**, **é → è**, **l → ll**, **t → tt**. Ma'no o'zgarmaydi, faqat yozilish va talaffuz o'zgaradi.",
+"_pre": 1
+},
+{
+"p": "Yana bir holat: **manger, commencer** kabi fe'llarda **nous** shaklida qattiq o'qilib ketmasligi uchun harf qo'shiladi yoki o'zgaradi: **mangeons, commençons**.",
+"_pre": 1
+},
+{
+"h": "Ildizi o'zgaradigan fe'llar"
+},
+{
+"p": "Ba'zi **-er** fe'llarda **je, tu, il, ils** bilan (oxiri o'qilmaydigan shakllarda) ildiz o'zgaradi. **nous** va **vous** bilan o'zgarmaydi."
+},
+{
+"t": [
+[
+"",
+"acheter",
+"préférer",
+"appeler",
+"jeter"
+],
+[
+"je",
+"ach**è**te",
+"préf**è**re",
+"appe**ll**e",
+"je**tt**e"
+],
+[
+"tu",
+"ach**è**tes",
+"préf**è**res",
+"appe**ll**es",
+"je**tt**es"
+],
+[
+"il",
+"ach**è**te",
+"préf**è**re",
+"appe**ll**e",
+"je**tt**e"
+],
+[
+"nous",
+"achetons",
+"préférons",
+"appelons",
+"jetons"
+],
+[
+"vous",
+"achetez",
+"préférez",
+"appelez",
+"jetez"
+],
+[
+"ils",
+"ach**è**tent",
+"préf**è**rent",
+"appe**ll**ent",
+"je**tt**ent"
+]
+]
+},
+{
+"h": "nous shaklidagi o'zgarishlar"
+},
+{
+"p": "**-ger** fe'llar: **nous mangeons, nous voyageons**. **-cer** fe'llar: **nous commençons** (ç)."
+},
+{
+"e": [
+[
+"J'achète du pain.",
+"Men non sotib olaman."
+],
+[
+"Vous préférez le thé ?",
+"Siz choyni afzal ko'rasizmi?"
+],
+[
+"Nous commençons à neuf heures.",
+"Biz soat to'qqizda boshlaymiz."
+]
+]
+}
+],
+"v": [
+[
+"acheter",
+"ashte",
+"sotib olmoq"
+],
+[
+"préférer",
+"prefere",
+"afzal ko'rmoq"
+],
+[
+"appeler",
+"aple",
+"chaqirmoq, qo'ng'iroq qilmoq"
+],
+[
+"jeter",
+"jöte",
+"tashlamoq"
+],
+[
+"espérer",
+"espere",
+"umid qilmoq"
+],
+[
+"voyager",
+"vuayaje",
+"sayohat qilmoq"
+],
+[
+"payer",
+"peye",
+"to'lamoq"
+],
+[
+"le pain",
+"lö pan",
+"non"
+]
+],
+"x": [
+{
+"q": "J'___ du pain. (acheter)",
+"a": [
+"achète"
+],
+"e": "**je** bilan **è**: **achète**."
+},
+{
+"q": "Nous ___ du pain. (acheter)",
+"a": [
+"achetons"
+],
+"e": "**nous** bilan ildiz o'zgarmaydi."
+},
+{
+"q": "Tu ___ le thé ou le café ? (préférer)",
+"a": [
+"préfères"
+],
+"e": "**tu préfères** (è)."
+},
+{
+"q": "Vous ___ le thé ? (préférer)",
+"a": [
+"préférez"
+],
+"e": "**vous préférez** (é, é)."
+},
+{
+"q": "Je m'___ Khan. (appeler)",
+"a": [
+"appelle"
+],
+"e": "**je** bilan **ll**: **appelle**."
+},
+{
+"q": "Nous ___ à neuf heures. (commencer)",
+"a": [
+"commençons"
+],
+"e": "**-cer → nous -çons**."
+},
+{
+"q": "Nous ___ en train. (voyager)",
+"a": [
+"voyageons"
+],
+"e": "**-ger → nous -geons**."
+},
+{
+"q": "On ___ les papiers. (jeter)",
+"a": [
+"jette"
+],
+"e": "**on jette** (tt)."
+}
+],
+"d": "Ba'zi -er fe'llarda talaffuz qulay bo'lishi uchun ildizdagi harf o'zgaradi yoki ikkilanadi.",
+"en": "Spelling-change -er verbs: j'achète, je préfère, j'appelle, nous mangeons."
+},
+{
+"id": "9",
+"p": 24,
+"t": "Je me lave. Je me regarde.",
+"s": "O'zlik fe'llar: yuvinmoq, kiyinmoq (se laver)",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "O'zbek tilida «yuvmoq» va «yuvinmoq» farq qiladi: yuvinmoq — o'zini yuvmoq. Fransuz tilida bu farq fe'l oldidagi **se** so'zi bilan ko'rsatiladi: **laver** (biror narsani yuvmoq) → **se laver** (yuvinmoq).",
+"_pre": 1
+},
+{
+"p": "**se** shaxsga qarab o'zgaradi: je **me** lave (o'zimni yuvaman), tu **te** laves (o'zingni yuvasan) va hokazo. Kundalik tartib haqidagi ko'p fe'llar aynan shunday.",
+"_pre": 1
+},
+{
+"h": "O'zlik fe'llar"
+},
+{
+"p": "Bu fe'llar oldida **se** turadi: **se laver** (yuvinmoq, so'zma-so'z «o'zini yuvmoq»). **se** shaxsga qarab o'zgaradi."
+},
+{
+"t": [
+[
+"Shaxs",
+"se laver",
+"Ma'nosi"
+],
+[
+"je",
+"je **me** lave",
+"men yuvinaman"
+],
+[
+"tu",
+"tu **te** laves",
+"sen yuvinasan"
+],
+[
+"il / elle",
+"il **se** lave",
+"u yuvinadi"
+],
+[
+"nous",
+"nous **nous** lavons",
+"biz yuvinamiz"
+],
+[
+"vous",
+"vous **vous** lavez",
+"siz yuvinasiz"
+],
+[
+"ils / elles",
+"ils **se** lavent",
+"ular yuvinadi"
+]
+]
+},
+{
+"p": "Unli oldida **me, te, se → m', t', s'**: **je m'habille, il s'appelle**."
+},
+{
+"h": "Inkor"
+},
+{
+"p": "**ne** olmoshdan oldin, **pas** fe'ldan keyin keladi: **Je ne me lève pas.**"
+},
+{
+"e": [
+[
+"Je me lève à sept heures.",
+"Men soat yettida turaman."
+],
+[
+"Elle s'habille.",
+"U kiyinyapti."
+],
+[
+"Nous nous couchons tard.",
+"Biz kech yotamiz."
+]
+]
+}
+],
+"v": [
+[
+"se laver",
+"sö lave",
+"yuvinmoq"
+],
+[
+"se lever",
+"sö löve",
+"o'rnidan turmoq"
+],
+[
+"se coucher",
+"sö kushe",
+"yotmoq"
+],
+[
+"se réveiller",
+"sö reveye",
+"uyg'onmoq"
+],
+[
+"s'habiller",
+"sabiye",
+"kiyinmoq"
+],
+[
+"se doucher",
+"sö dushe",
+"dush qabul qilmoq"
+],
+[
+"se brosser les dents",
+"sö brose le dan",
+"tish yuvmoq"
+],
+[
+"se dépêcher",
+"sö depeshe",
+"shoshilmoq"
+],
+[
+"se reposer",
+"sö röpoze",
+"dam olmoq"
+],
+[
+"se promener",
+"sö promne",
+"sayr qilmoq"
+]
+],
+"x": [
+{
+"q": "Je ___ lave.",
+"a": [
+"me"
+],
+"e": "**je me**."
+},
+{
+"q": "Tu ___ lèves à quelle heure ?",
+"a": [
+"te"
+],
+"e": "**tu te**."
+},
+{
+"q": "Elle ___ habille.",
+"a": [
+"s'"
+],
+"e": "Unli oldida **se → s'**."
+},
+{
+"q": "Nous ___ couchons tard.",
+"a": [
+"nous"
+],
+"e": "**nous nous** (ikkinchi **nous** — o'zimizni)."
+},
+{
+"q": "Vous ___ reposez ?",
+"a": [
+"vous"
+],
+"e": "**vous vous**."
+},
+{
+"q": "Ils ___ promènent dans le parc.",
+"a": [
+"se"
+],
+"e": "**ils se**."
+},
+{
+"i": "Inkor qiling",
+"q": "Je me lève tôt.",
+"a": [
+"Je ne me lève pas tôt."
+],
+"e": "**ne** olmoshdan oldin, **pas** fe'ldan keyin."
+},
+{
+"q": "Je ___ à sept heures. (se réveiller)",
+"a": [
+"me réveille"
+],
+"e": "**je me réveille**."
+}
+],
+"d": "Harakat kishining o'ziga qaratilgan fe'llar: uyg'onmoq, turmoq, yuvinmoq, kiyinmoq.",
+"en": "Reflexive verbs: the action is done to oneself (se laver = to wash oneself)."
+}
+]

@@ -1,0 +1,864 @@
+[
+{
+"id": "56",
+"p": 138,
+"t": "Elle mange du poisson ? — Oui, elle en mange.",
+"s": "en olmoshi: «undan, ulardan»",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "Bitta otni qayta-qayta takrorlamaslik uchun olmosh ishlatiladi. O'zbekchada «Non yeysanmi? — Ha, yeyman» deymiz va «non» so'zini tushirib qoldiramiz. Fransuz tilida esa so'zni tushirib qoldirib bo'lmaydi, uning o'rniga **en** qo'yiladi: **Oui, j'en mange.**",
+"_pre": 1
+},
+{
+"h": "en nimani almashtiradi?"
+},
+{
+"p": "**en** — **du, de la, de l', des** yoki miqdor bilan kelgan otning o'rnini bosadi. Ma'nosi taxminan «undan, ulardan»."
+},
+{
+"t": [
+[
+"Savol",
+"Javob"
+],
+[
+"Tu manges **du pain** ?",
+"Oui, j'**en** mange."
+],
+[
+"Vous avez **des enfants** ?",
+"Oui, j'**en** ai deux."
+],
+[
+"Il y a **du lait** ?",
+"Non, il n'y **en** a pas."
+]
+]
+},
+{
+"p": "Miqdor bo'lsa, u oxirida qoladi: **J'en ai trois. Il en mange beaucoup.**"
+},
+{
+"p": "**en** fe'ldan oldin turadi. Inkorda: **Je n'en mange pas.**"
+}
+],
+"v": [
+[
+"en",
+"an",
+"undan, ulardan"
+],
+[
+"une pomme",
+"ün pom",
+"olma"
+],
+[
+"beaucoup",
+"boku",
+"ko'p"
+],
+[
+"un frère",
+"ön frer",
+"aka, uka"
+],
+[
+"le lait",
+"lö le",
+"sut"
+]
+],
+"x": [
+{
+"q": "— Tu bois du café ? — Oui, j'___ bois.",
+"a": [
+"en"
+],
+"e": "**du café → en**."
+},
+{
+"q": "— Vous avez des enfants ? — Oui, j'en ai ___. (2)",
+"a": [
+"deux"
+],
+"e": "Miqdor oxirida qoladi."
+},
+{
+"i": "en bilan almashtiring",
+"q": "Je mange de la salade.",
+"a": [
+"J'en mange."
+],
+"e": "**de la salade → en**."
+},
+{
+"i": "en bilan almashtiring",
+"q": "Il achète des pommes.",
+"a": [
+"Il en achète."
+],
+"e": "**des pommes → en**."
+},
+{
+"i": "Inkor qiling",
+"q": "J'en veux.",
+"a": [
+"Je n'en veux pas."
+],
+"e": "**ne** + **en** + fe'l + **pas**."
+},
+{
+"q": "Nous ___ avons beaucoup.",
+"a": [
+"en"
+],
+"e": "**en** fe'ldan oldin."
+},
+{
+"q": "— Il y a du lait ? — Non, il n'y ___ a pas.",
+"a": [
+"en"
+],
+"e": "**il n'y en a pas**."
+}
+],
+"d": "Takrorlamaslik uchun du, de la, des yoki miqdor bilan kelgan otni en bilan almashtirish.",
+"en": "The pronoun en replaces de + noun (some, of it, of them)."
+},
+{
+"id": "57",
+"p": 140,
+"t": "Je vais au cinéma. J'y vais à six heures.",
+"s": "y olmoshi: «u yerda, u yerga»",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "**en** kabi, **y** ham takrorni oldini oladi, lekin u **joy** o'rnida keladi. «Parijga borasanmi? — Ha, (u yerga) boraman» → **Oui, j'y vais.**",
+"_pre": 1
+},
+{
+"h": "y — u yerda, u yerga"
+},
+{
+"p": "**y** joyning o'rnini bosadi: **à, au, en, chez, dans, sur…** + joy."
+},
+{
+"t": [
+[
+"Savol",
+"Javob"
+],
+[
+"Tu vas **au cinéma** ?",
+"Oui, j'**y** vais."
+],
+[
+"Il habite **en France** ?",
+"Oui, il **y** habite."
+],
+[
+"Elle est **chez elle** ?",
+"Oui, elle **y** est."
+]
+]
+},
+{
+"p": "**y** fe'ldan oldin turadi. Inkor: **Je n'y vais pas.** Infinitiv bilan: **Je vais y aller.**"
+}
+],
+"v": [
+[
+"y",
+"i",
+"u yerda, u yerga"
+],
+[
+"J'y vais.",
+"ji ve",
+"Men u yerga boraman."
+],
+[
+"On y va !",
+"on i va",
+"Ketdik!"
+],
+[
+"le cinéma",
+"lö sinema",
+"kino"
+],
+[
+"la plage",
+"la plaj",
+"plyaj"
+]
+],
+"x": [
+{
+"q": "— Tu vas à Paris ? — Oui, j'___ vais.",
+"a": [
+"y"
+],
+"e": "**à Paris → y**."
+},
+{
+"i": "y bilan almashtiring",
+"q": "Je vais au cinéma.",
+"a": [
+"J'y vais."
+],
+"e": "**au cinéma → y**."
+},
+{
+"i": "y bilan almashtiring",
+"q": "Il habite en France.",
+"a": [
+"Il y habite."
+],
+"e": "**en France → y**."
+},
+{
+"i": "Inkor qiling",
+"q": "J'y vais.",
+"a": [
+"Je n'y vais pas."
+],
+"e": "**ne** + **y** + fe'l + **pas**."
+},
+{
+"q": "Nous ___ allons demain. (à la plage)",
+"a": [
+"y"
+],
+"e": "**à la plage → y**."
+},
+{
+"q": "— Elle est chez elle ? — Oui, elle ___ est.",
+"a": [
+"y"
+],
+"e": "**chez elle → y**."
+},
+{
+"q": "Je vais ___ aller demain.",
+"c": [
+"y",
+"en"
+],
+"a": "y",
+"e": "Joy: **y**, infinitivdan oldin."
+}
+],
+"d": "Takrorlamaslik uchun joy nomini y bilan almashtirish: «Kinoga borasanmi? — Ha, boraman».",
+"en": "The pronoun y replaces a place (there)."
+},
+{
+"id": "58",
+"p": 142,
+"t": "Il le regarde, il la regarde, il les regarde",
+"s": "«Uni, ularni»: le, la, les olmoshlari",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "O'zbek tilida «Filmni ko'ryapman → **Uni** ko'ryapman» deymiz. Fransuz tilida ham shunday, lekin olmosh fe'ldan **oldin** keladi: **Je regarde le film → Je le regarde** (so'zma-so'z «Men uni ko'ryapman»). Olmosh almashtirilayotgan otning rodiga moslashadi: **le, la** yoki **les**.",
+"_pre": 1
+},
+{
+"h": "Kimni? Nimani?"
+},
+{
+"p": "Fe'ldan keyin to'g'ridan-to'g'ri keladigan ot (predlogsiz) **le, la, les** bilan almashtiriladi."
+},
+{
+"t": [
+[
+"",
+"Misol",
+"Olmosh bilan"
+],
+[
+"le (erkak)",
+"Il regarde **le film**.",
+"Il **le** regarde."
+],
+[
+"la (ayol)",
+"Je connais **Marie**.",
+"Je **la** connais."
+],
+[
+"les (ko'plik)",
+"Nous aimons **les fleurs**.",
+"Nous **les** aimons."
+],
+[
+"l' (unli oldida)",
+"Tu aimes **Paul** ?",
+"Tu **l'**aimes ?"
+]
+]
+},
+{
+"p": "Olmosh fe'ldan **oldin** turadi. Inkor: **Il ne la regarde pas.** Infinitiv bilan: **Je vais le voir.**"
+}
+],
+"v": [
+[
+"le",
+"lö",
+"uni (erkak rodi)"
+],
+[
+"la",
+"la",
+"uni (ayol rodi)"
+],
+[
+"les",
+"le",
+"ularni"
+],
+[
+"regarder",
+"rögarde",
+"qaramoq"
+],
+[
+"connaître",
+"konetr",
+"tanimoq"
+],
+[
+"inviter",
+"anvite",
+"taklif qilmoq"
+]
+],
+"x": [
+{
+"i": "Olmosh bilan almashtiring",
+"q": "Il regarde le film.",
+"a": [
+"Il le regarde."
+],
+"e": "**le film → le**."
+},
+{
+"i": "Olmosh bilan almashtiring",
+"q": "Je connais Marie.",
+"a": [
+"Je la connais."
+],
+"e": "**Marie → la**."
+},
+{
+"i": "Olmosh bilan almashtiring",
+"q": "Nous aimons les fleurs.",
+"a": [
+"Nous les aimons."
+],
+"e": "**les fleurs → les**."
+},
+{
+"q": "Tu ___ aimes ? (Paul)",
+"a": [
+"l'"
+],
+"e": "Unli oldida **le → l'**."
+},
+{
+"q": "Je ___ vois. (les enfants)",
+"a": [
+"les"
+],
+"e": "Ko'plik: **les**."
+},
+{
+"i": "Inkor qiling",
+"q": "Je la regarde.",
+"a": [
+"Je ne la regarde pas."
+],
+"e": "**ne** + olmosh + fe'l + **pas**."
+},
+{
+"q": "— Tu prends le bus ? — Oui, je ___ prends.",
+"c": [
+"le",
+"la",
+"les"
+],
+"a": "le",
+"e": "**le bus** erkak rodi: **le**."
+},
+{
+"q": "J'invite mes amis. Je ___ invite.",
+"a": [
+"les"
+],
+"e": "**mes amis → les**."
+}
+],
+"d": "«Kimni? Nimani?» savoliga javob bo'ladigan otni olmosh bilan almashtirish: «Filmni ko'ryapti → Uni ko'ryapti».",
+"en": "Direct object pronouns: le (him/it), la (her/it), les (them)."
+},
+{
+"id": "59",
+"p": 144,
+"t": "Il lui parle, il leur parle",
+"s": "«Unga, ularga»: lui, leur olmoshlari",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "58-darsdagi **le, la, les** «uni, ularni» degani. **lui, leur** esa «unga, ularga» degani va **à + odam** o'rnida keladi: **Il parle à Marie → Il lui parle.** Bu olmoshlar ham fe'ldan oldin turadi.",
+"_pre": 1
+},
+{
+"h": "Kimga?"
+},
+{
+"p": "**à + odam** **lui** (birlik, erkak ham, ayol ham) yoki **leur** (ko'plik) bilan almashtiriladi."
+},
+{
+"t": [
+[
+"Misol",
+"Olmosh bilan"
+],
+[
+"Il parle **à Marie**.",
+"Il **lui** parle."
+],
+[
+"Je téléphone **à Paul**.",
+"Je **lui** téléphone."
+],
+[
+"Je téléphone **à mes parents**.",
+"Je **leur** téléphone."
+]
+]
+},
+{
+"p": "Bunday fe'llar: **parler à, téléphoner à, écrire à, donner à, dire à, répondre à, demander à**."
+},
+{
+"w": "**regarder, voir, aimer, appeler** predlogsiz keladi, shuning uchun ular bilan **le / la / les** ishlatiladi: **Je la regarde** (lui emas)."
+}
+],
+"v": [
+[
+"lui",
+"lüi",
+"unga"
+],
+[
+"leur",
+"lör",
+"ularga"
+],
+[
+"répondre à",
+"repondr a",
+"javob bermoq"
+],
+[
+"demander à",
+"dömande a",
+"so'ramoq"
+],
+[
+"donner à",
+"done a",
+"bermoq"
+],
+[
+"un cadeau",
+"ön kado",
+"sovg'a"
+]
+],
+"x": [
+{
+"i": "Olmosh bilan almashtiring",
+"q": "Il parle à Marie.",
+"a": [
+"Il lui parle."
+],
+"e": "**à Marie → lui**."
+},
+{
+"i": "Olmosh bilan almashtiring",
+"q": "Je téléphone à mes parents.",
+"a": [
+"Je leur téléphone."
+],
+"e": "**à mes parents → leur**."
+},
+{
+"q": "Tu ___ écris ? (à Paul)",
+"a": [
+"lui"
+],
+"e": "**à Paul → lui**."
+},
+{
+"q": "Nous ___ donnons un cadeau. (aux enfants)",
+"a": [
+"leur"
+],
+"e": "Ko'plik: **leur**."
+},
+{
+"i": "Inkor qiling",
+"q": "Je lui parle.",
+"a": [
+"Je ne lui parle pas."
+],
+"e": "**ne lui parle pas**."
+},
+{
+"q": "Je ___ regarde. (Marie)",
+"c": [
+"la",
+"lui"
+],
+"a": "la",
+"e": "**regarder** predlogsiz: **la**."
+},
+{
+"q": "Je ___ réponds. (au professeur)",
+"c": [
+"le",
+"lui"
+],
+"a": "lui",
+"e": "**répondre à**: **lui**."
+}
+],
+"d": "«Kimga?» savoliga javob bo'ladigan odamni olmosh bilan almashtirish: «Mariega gapiryapti → Unga gapiryapti».",
+"en": "Indirect object pronouns: lui (to him/her), leur (to them)."
+},
+{
+"id": "60",
+"p": 146,
+"t": "Moi, toi, lui…",
+"s": "Urg'uli olmoshlar: moi, toi, lui…",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "**je, tu, il** faqat fe'l oldida, ega bo'lib keladi. Boshqa joylarda (predlogdan keyin, yolg'iz, urg'u uchun) ularning maxsus shakli ishlatiladi: **moi, toi, lui**. Masalan, «men bilan» — **avec moi** (avec je emas).",
+"_pre": 1
+},
+{
+"t": [
+[
+"Oddiy",
+"Urg'uli"
+],
+[
+"je",
+"**moi**"
+],
+[
+"tu",
+"**toi**"
+],
+[
+"il",
+"**lui**"
+],
+[
+"elle",
+"**elle**"
+],
+[
+"nous",
+"**nous**"
+],
+[
+"vous",
+"**vous**"
+],
+[
+"ils",
+"**eux**"
+],
+[
+"elles",
+"**elles**"
+]
+]
+},
+{
+"h": "Qachon ishlatiladi?"
+},
+{
+"p": "1) Urg'u berish uchun: **Moi, je suis ouzbek.**"
+},
+{
+"p": "2) Predlogdan keyin: **avec moi, chez lui, pour toi**."
+},
+{
+"p": "3) **c'est** dan keyin: **C'est moi.**"
+},
+{
+"p": "4) Qisqa javoblarda: **Moi aussi.** (Men ham.) **Moi non plus.** (Men ham … emas.) **Et toi ?**"
+}
+],
+"v": [
+[
+"moi",
+"mua",
+"men"
+],
+[
+"toi",
+"tua",
+"sen"
+],
+[
+"lui",
+"lüi",
+"u (erkak)"
+],
+[
+"eux",
+"ö",
+"ular (erkaklar)"
+],
+[
+"avec",
+"avek",
+"bilan"
+],
+[
+"pour",
+"pur",
+"uchun"
+],
+[
+"moi aussi",
+"mua osi",
+"men ham"
+],
+[
+"moi non plus",
+"mua non plü",
+"men ham (inkorda)"
+]
+],
+"x": [
+{
+"q": "___, je suis ouzbek. (men)",
+"a": [
+"Moi"
+],
+"e": "Urg'u: **moi, je…**"
+},
+{
+"q": "Tu viens avec ___ ? (men)",
+"a": [
+"moi"
+],
+"e": "Predlogdan keyin: **avec moi**."
+},
+{
+"q": "C'est pour ___. (sen)",
+"a": [
+"toi"
+],
+"e": "**pour toi**."
+},
+{
+"q": "Je vais chez ___. (u, erkak)",
+"a": [
+"lui"
+],
+"e": "**chez lui**."
+},
+{
+"q": "Elles travaillent avec ___. (ular, erkaklar)",
+"a": [
+"eux"
+],
+"e": "**ils → eux**."
+},
+{
+"q": "— J'aime le thé. — Moi ___.",
+"a": [
+"aussi"
+],
+"e": "Tasdiq: **moi aussi**."
+},
+{
+"q": "— Je n'aime pas le froid. — Moi ___.",
+"a": [
+"non plus"
+],
+"e": "Inkorga javob: **moi non plus**."
+},
+{
+"q": "Je vais bien. Et ___ ? (siz)",
+"a": [
+"vous"
+],
+"e": "**Et vous ?**"
+}
+],
+"d": "«Men ham», «men bilan», «bu menman» kabi iboralardagi olmoshlar.",
+"en": "Stressed pronouns: moi, toi, lui, elle, nous, vous, eux, elles."
+},
+{
+"id": "61",
+"p": 148,
+"t": "L'homme qui passe… L'homme que je regarde…",
+"s": "Nisbiy olmoshlar: qui va que («…gan odam»)",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "O'zbek tilida «o'tib ketayot**gan** odam», «men ko'r**gan** film» deymiz. Fransuz tilida esa bunday birikmalar **qui** yoki **que** bilan yasaladi: **l'homme qui passe**, **le film que je regarde**. Qaysi birini tanlash undan keyin nima kelishiga bog'liq.",
+"_pre": 1
+},
+{
+"h": "qui — ega o'rnida"
+},
+{
+"p": "**qui** dan keyin darhol **fe'l** keladi: **L'homme qui passe est mon voisin.** — O'tib ketayotgan odam mening qo'shnim."
+},
+{
+"h": "que — to'ldiruvchi o'rnida"
+},
+{
+"p": "**que** dan keyin **ega** (je, tu, il…) keladi: **L'homme que je regarde est grand.** — Men qarab turgan odam baland bo'yli. Unli oldida **qu'**."
+},
+{
+"t": [
+[
+"Ikki gap",
+"Bitta gap"
+],
+[
+"J'ai un ami. **Il** parle français.",
+"J'ai un ami **qui** parle français."
+],
+[
+"C'est un film. **J'aime** ce film.",
+"C'est un film **que** j'aime."
+]
+]
+},
+{
+"p": "Tekshirish usuli: bo'sh joydan keyin fe'l kelsa — **qui**, ega kelsa — **que**."
+}
+],
+"v": [
+[
+"qui",
+"ki",
+"…gan (ega)"
+],
+[
+"que",
+"kö",
+"…gan (to'ldiruvchi)"
+],
+[
+"passer",
+"pase",
+"o'tmoq"
+],
+[
+"porter",
+"porte",
+"kiymoq; ko'tarmoq"
+],
+[
+"un voisin",
+"ön vuazan",
+"qo'shni"
+]
+],
+"x": [
+{
+"q": "L'homme ___ passe est mon voisin.",
+"a": [
+"qui"
+],
+"e": "Keyin fe'l (**passe**): **qui**."
+},
+{
+"q": "Le film ___ je regarde est intéressant.",
+"a": [
+"que"
+],
+"e": "Keyin ega (**je**): **que**."
+},
+{
+"q": "La femme ___ parle est ma mère.",
+"a": [
+"qui"
+],
+"e": "Keyin fe'l: **qui**."
+},
+{
+"q": "Le livre ___ tu lis est à moi.",
+"a": [
+"que"
+],
+"e": "Keyin ega (**tu**): **que**."
+},
+{
+"q": "C'est une ville ___ j'aime.",
+"a": [
+"que"
+],
+"e": "**que** + **j'aime**."
+},
+{
+"q": "C'est un ami ___ habite à Paris.",
+"a": [
+"qui"
+],
+"e": "Keyin fe'l: **qui**."
+},
+{
+"q": "La robe ___ elle porte est jolie.",
+"a": [
+"qu'"
+],
+"e": "Unli oldida **que → qu'**."
+},
+{
+"i": "Ikki gapni qui bilan birlashtiring",
+"q": "J'ai un ami. Il parle français.",
+"a": [
+"J'ai un ami qui parle français."
+],
+"e": "**il** o'rniga **qui**."
+}
+],
+"d": "Ikki gapni birlashtirish: «O'tib ketayotgan odam», «Men ko'rgan film».",
+"en": "Relative pronouns: qui (subject: who/which) and que (object: whom/which)."
+}
+]

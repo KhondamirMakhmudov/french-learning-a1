@@ -1,0 +1,1159 @@
+[
+{
+"id": "21",
+"p": 56,
+"t": "Dino est de Rome. Il est à Paris.",
+"s": "Joy: -da, -dan, …nikida, yaqinida, uzoqda",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "O'zbek tilida joyni qo'shimchalar bilan ifodalaymiz: Parij**da**, Rim**dan**, Marie**nikida**. Fransuz tilida esa bular otdan **oldin** keladigan alohida so'zlar (predloglar): **à** Paris (Parijda), **de** Rome (Rimdan), **chez** Marie (Marienikida).",
+"_pre": 1
+},
+{
+"h": "à va de"
+},
+{
+"p": "**être à + shahar** — hozir qayerdaligi: **Il est à Paris.**"
+},
+{
+"p": "**être de + shahar** — qayerdan kelgani: **Il est de Rome.** — U Rimdan."
+},
+{
+"h": "chez — …nikida"
+},
+{
+"p": "**chez + odam**: **chez Marie** (Marienikida), **chez moi** (uyimda), **chez le médecin** (shifokor oldida)."
+},
+{
+"h": "près de / loin de"
+},
+{
+"p": "**près de** — yaqinida, **loin de** — uzoqda. **de** artikl bilan qo'shiladi: **près du parc, loin de la gare, près de l'hôtel**."
+},
+{
+"e": [
+[
+"Je suis de Tachkent.",
+"Men Toshkentdanman."
+],
+[
+"J'habite près du centre.",
+"Men markazga yaqin yashayman."
+],
+[
+"Ce soir, je suis chez Paul.",
+"Bugun kechqurun Paulnikidaman."
+]
+]
+}
+],
+"v": [
+[
+"chez",
+"she",
+"…nikida"
+],
+[
+"près de",
+"pre dö",
+"yaqinida"
+],
+[
+"loin de",
+"luan dö",
+"uzoqda"
+],
+[
+"le centre",
+"lö santr",
+"markaz"
+],
+[
+"la banlieue",
+"la banlyö",
+"shahar chekkasi"
+],
+[
+"le parc",
+"lö park",
+"bog', park"
+],
+[
+"le bureau",
+"lö büro",
+"ofis, ish xonasi"
+],
+[
+"la plage",
+"la plaj",
+"plyaj"
+],
+[
+"la banque",
+"la bank",
+"bank"
+]
+],
+"x": [
+{
+"q": "Dino est ___ Rome. (kelib chiqishi)",
+"a": [
+"de"
+],
+"e": "Qayerdan: **de**."
+},
+{
+"q": "Il est ___ Paris. (hozir)",
+"a": [
+"à"
+],
+"e": "Qayerda: **à**."
+},
+{
+"q": "Ce soir, je suis ___ Marie.",
+"a": [
+"chez"
+],
+"e": "Odamning uyida: **chez**."
+},
+{
+"q": "J'habite près ___ parc.",
+"a": [
+"du"
+],
+"e": "**de + le = du**."
+},
+{
+"q": "L'hôtel est loin ___ gare.",
+"a": [
+"de la"
+],
+"e": "**de la gare**."
+},
+{
+"q": "La banque est près ___ hôpital.",
+"a": [
+"de l'"
+],
+"e": "Unli oldida **de l'**."
+},
+{
+"q": "J'ai rendez-vous ___ le médecin.",
+"a": [
+"chez"
+],
+"e": "Mutaxassisning oldida: **chez**."
+},
+{
+"i": "Fransuzchaga tarjima qiling",
+"q": "Men Toshkentdanman.",
+"a": [
+"Je suis de Tachkent."
+],
+"e": "**être de + shahar**."
+}
+],
+"d": "Kim qayerda ekanini, qayerdan kelganini va kimnikida ekanini aytish.",
+"en": "Location: à (in/at), de (from), chez (at someone's place), près de (near), loin de (far from)."
+},
+{
+"id": "22",
+"p": 58,
+"t": "En France, à Paris. Au Japon, à Tokyo.",
+"s": "Shahar va mamlakat oldidan: à, en, au, aux",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "O'zbek tilida hamma joy uchun bitta qo'shimcha: Toshkent**da**, Fransiya**da**, Yaponiya**da**. Fransuz tilida esa so'z joyning turiga bog'liq: shahar uchun **à**, mamlakat uchun esa mamlakat nomining rodiga qarab **en**, **au** yoki **aux**.",
+"_pre": 1
+},
+{
+"t": [
+[
+"Qayerda / qayerga",
+"Qoida",
+"Misol"
+],
+[
+"**à**",
+"shahar",
+"à Paris, à Tachkent"
+],
+[
+"**en**",
+"ayol rodidagi mamlakat (ko'pincha -e bilan)",
+"en France, en Italie"
+],
+[
+"**en**",
+"unli bilan boshlanadigan mamlakat",
+"en Ouzbékistan, en Iran"
+],
+[
+"**au**",
+"erkak rodidagi mamlakat",
+"au Japon, au Canada"
+],
+[
+"**aux**",
+"ko'plikdagi mamlakat",
+"aux États-Unis"
+]
+]
+},
+{
+"h": "Qayerdan?"
+},
+{
+"p": "**de France, d'Italie, d'Ouzbékistan** · **du Japon, du Canada** · **des États-Unis**"
+},
+{
+"e": [
+[
+"J'habite en Ouzbékistan, à Tachkent.",
+"Men O'zbekistonda, Toshkentda yashayman."
+],
+[
+"Je voudrais travailler au Canada.",
+"Men Kanadada ishlashni xohlardim."
+]
+]
+}
+],
+"v": [
+[
+"la France",
+"la frans",
+"Fransiya"
+],
+[
+"l'Italie",
+"litali",
+"Italiya"
+],
+[
+"l'Espagne",
+"lespany",
+"Ispaniya"
+],
+[
+"l'Allemagne",
+"lalmany",
+"Germaniya"
+],
+[
+"l'Ouzbékistan",
+"luzbekistan",
+"O'zbekiston"
+],
+[
+"la Russie",
+"la rüsi",
+"Rossiya"
+],
+[
+"le Japon",
+"lö japon",
+"Yaponiya"
+],
+[
+"le Canada",
+"lö kanada",
+"Kanada"
+],
+[
+"le Maroc",
+"lö marok",
+"Marokash"
+],
+[
+"les États-Unis",
+"lezetazüni",
+"AQSh"
+]
+],
+"x": [
+{
+"q": "J'habite ___ Tachkent.",
+"a": [
+"à"
+],
+"e": "Shahar: **à**."
+},
+{
+"q": "Il travaille ___ Canada.",
+"a": [
+"au"
+],
+"e": "**le Canada** erkak rodi: **au**."
+},
+{
+"q": "Elle est ___ France.",
+"a": [
+"en"
+],
+"e": "**la France** ayol rodi: **en**."
+},
+{
+"q": "Nous allons ___ États-Unis.",
+"a": [
+"aux"
+],
+"e": "Ko'plik: **aux**."
+},
+{
+"q": "Je suis né ___ Ouzbékistan.",
+"a": [
+"en"
+],
+"e": "Unli bilan boshlanadi: **en**."
+},
+{
+"q": "Ils habitent ___ Japon.",
+"a": [
+"au"
+],
+"e": "**le Japon**: **au**."
+},
+{
+"q": "Marco vient ___ Italie.",
+"a": [
+"d'"
+],
+"e": "Qayerdan, ayol rodi, unli: **d'Italie**."
+},
+{
+"q": "___ Espagne",
+"c": [
+"en",
+"au"
+],
+"a": "en",
+"e": "**l'Espagne** ayol rodida: **en**."
+}
+],
+"d": "«Fransiyada», «Yaponiyada», «Toshkentda» deyish uchun qaysi so'zni tanlash kerakligi.",
+"en": "Prepositions with cities and countries: à Paris, en France, au Japon, aux États-Unis."
+},
+{
+"id": "23",
+"p": 60,
+"t": "Dans la voiture, sur la voiture, sous la voiture",
+"s": "Joy predloglari: ichida, ustida, ostida, oldida, orqasida",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "O'zbek tilida «stol ustida», «quti ichida» deganimizda joyni bildiruvchi so'z otdan **keyin** keladi. Fransuz tilida esa bu so'zlar otdan **oldin** turadi: **sur la table** (so'zma-so'z «ustida stol»).",
+"_pre": 1
+},
+{
+"t": [
+[
+"Predlog",
+"Ma'nosi",
+"Misol"
+],
+[
+"dans",
+"ichida",
+"dans la boîte"
+],
+[
+"sur",
+"ustida",
+"sur la table"
+],
+[
+"sous",
+"ostida",
+"sous le lit"
+],
+[
+"devant",
+"oldida",
+"devant la maison"
+],
+[
+"derrière",
+"orqasida",
+"derrière la porte"
+],
+[
+"entre",
+"orasida",
+"entre la poste et le café"
+],
+[
+"à côté de",
+"yonida",
+"à côté du cinéma"
+],
+[
+"en face de",
+"qarshisida",
+"en face de la gare"
+]
+]
+},
+{
+"p": "**à côté de** va **en face de** bilan **du, de la, de l', des** qoidasi ishlaydi."
+},
+{
+"e": [
+[
+"Le chat est sous la table.",
+"Mushuk stol ostida."
+],
+[
+"Où sont mes clés ? — Dans ton sac.",
+"Kalitlarim qayerda? — Sumkangda."
+]
+]
+}
+],
+"v": [
+[
+"dans",
+"dan",
+"ichida"
+],
+[
+"sur",
+"sür",
+"ustida"
+],
+[
+"sous",
+"su",
+"ostida"
+],
+[
+"devant",
+"dövan",
+"oldida"
+],
+[
+"derrière",
+"deryer",
+"orqasida"
+],
+[
+"entre",
+"antr",
+"orasida"
+],
+[
+"à côté de",
+"a kote dö",
+"yonida"
+],
+[
+"en face de",
+"an fas dö",
+"qarshisida"
+],
+[
+"les clés",
+"le kle",
+"kalitlar"
+],
+[
+"la boîte",
+"la buat",
+"quti"
+]
+],
+"x": [
+{
+"q": "Le chat est ___ la table. (ustida)",
+"a": [
+"sur"
+],
+"e": "Ustida: **sur**."
+},
+{
+"q": "Le chien dort ___ le lit. (ostida)",
+"a": [
+"sous"
+],
+"e": "Ostida: **sous**."
+},
+{
+"q": "Les clés sont ___ le sac. (ichida)",
+"a": [
+"dans"
+],
+"e": "Ichida: **dans**."
+},
+{
+"q": "La voiture est ___ la maison. (oldida)",
+"a": [
+"devant"
+],
+"e": "Oldida: **devant**."
+},
+{
+"q": "Le jardin est ___ la maison. (orqasida)",
+"a": [
+"derrière"
+],
+"e": "Orqasida: **derrière**."
+},
+{
+"q": "La banque est ___ la poste et le café. (orasida)",
+"a": [
+"entre"
+],
+"e": "Orasida: **entre**."
+},
+{
+"q": "La pharmacie est à côté ___ hôtel.",
+"a": [
+"de l'"
+],
+"e": "**à côté de + l'hôtel**."
+},
+{
+"q": "Le café est en face ___ musée.",
+"a": [
+"du"
+],
+"e": "**de + le = du**."
+}
+],
+"d": "Narsa qayerda turganini aytish: stol ustida, quti ichida, uy oldida.",
+"en": "Prepositions of place: in, on, under, in front of, behind, between, next to, opposite."
+},
+{
+"id": "24",
+"p": 62,
+"t": "Au bord de l'eau, il y a un éléphant.",
+"s": "il y a — «… bor» (biror joyda)",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "O'zbek tilida «Shaharda muzey **bor**» deymiz. Fransuz tilida (inglizchadagi **there is / there are** kabi) buning uchun tayyor ibora bor: **il y a**. U birlik uchun ham, ko'plik uchun ham bir xil.",
+"_pre": 1
+},
+{
+"p": "**avoir** bilan adashtirmang: **J'ai un chat** — mening mushugim bor (egalik). **Il y a un chat** — (bu yerda) mushuk bor (mavjudlik).",
+"_pre": 1
+},
+{
+"h": "il y a — bor"
+},
+{
+"p": "**il y a** birlik bilan ham, ko'plik bilan ham bir xil: **Il y a un lac. Il y a des arbres.**"
+},
+{
+"h": "Savol"
+},
+{
+"p": "**Qu'est-ce qu'il y a … ?** — … nima bor? **Est-ce qu'il y a … ?** — … bormi?"
+},
+{
+"h": "Inkor"
+},
+{
+"p": "**il n'y a pas de / d'**: **Il n'y a pas de lac. Il n'y a pas d'arbres.**"
+},
+{
+"e": [
+[
+"En Afrique, il y a des éléphants.",
+"Afrikada fillar bor."
+],
+[
+"Qu'est-ce qu'il y a dans le frigo ?",
+"Muzlatgichda nima bor?"
+],
+[
+"Il n'y a pas de pain.",
+"Non yo'q."
+]
+]
+}
+],
+"v": [
+[
+"il y a",
+"ilya",
+"bor"
+],
+[
+"il n'y a pas de",
+"il nya pa dö",
+"… yo'q"
+],
+[
+"qu'est-ce qu'il y a ?",
+"keskilya",
+"nima bor?"
+],
+[
+"au bord de",
+"o bor dö",
+"… bo'yida"
+],
+[
+"l'eau",
+"lo",
+"suv"
+],
+[
+"un lac",
+"ön lak",
+"ko'l"
+],
+[
+"une montagne",
+"ün montany",
+"tog'"
+],
+[
+"une forêt",
+"ün fore",
+"o'rmon"
+],
+[
+"un village",
+"ön vilaj",
+"qishloq"
+],
+[
+"le frigo",
+"lö frigo",
+"muzlatgich"
+]
+],
+"x": [
+{
+"q": "Dans le jardin, il ___ a des fleurs.",
+"a": [
+"y"
+],
+"e": "**il y a**."
+},
+{
+"q": "___ il y a dans le sac ?",
+"a": [
+"Qu'est-ce qu'"
+],
+"e": "**Qu'est-ce qu'il y a ?** — nima bor?"
+},
+{
+"i": "Inkor qiling",
+"q": "Il y a un lac.",
+"a": [
+"Il n'y a pas de lac."
+],
+"e": "**il n'y a pas de**."
+},
+{
+"i": "Inkor qiling",
+"q": "Il y a des arbres.",
+"a": [
+"Il n'y a pas d'arbres."
+],
+"e": "Unli oldida **d'**."
+},
+{
+"i": "Fransuzchaga tarjima qiling",
+"q": "Shaharda muzey bor.",
+"a": [
+"Il y a un musée dans la ville.",
+"Dans la ville, il y a un musée."
+],
+"e": "**il y a + un musée**."
+},
+{
+"q": "Est-ce qu'il ___ a une pharmacie ici ?",
+"a": [
+"y"
+],
+"e": "**est-ce qu'il y a** — bormi?"
+},
+{
+"q": "Il y a ___ éléphants.",
+"c": [
+"des",
+"de"
+],
+"a": "des",
+"e": "Tasdiq gapda **des** o'zgarmaydi."
+},
+{
+"q": "Il n'y a pas ___ eau.",
+"c": [
+"de l'",
+"d'"
+],
+"a": "d'",
+"e": "Inkorda **de → d'**."
+}
+],
+"d": "Biror joyda nimadir mavjudligini aytish: «Bog'da gullar bor», «Bu yerda dorixona bormi?».",
+"en": "There is / there are: il y a."
+},
+{
+"id": "25",
+"p": 64,
+"t": "Qui est-ce ? — C'est une amie. Qu'est-ce que c'est ? — C'est un vase.",
+"s": "«Bu kim?» va «Bu nima?»: c'est / ce sont",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "O'zbek tilida «Bu kim?» va «Bu nima?» deb so'raymiz va «Bu — Marie», «Bu — guldon» deb javob beramiz. Fransuz tilida javob **c'est** (bu …dir) bilan boshlanadi, ko'plikda esa **ce sont** (bular …dir).",
+"_pre": 1
+},
+{
+"t": [
+[
+"Savol",
+"Javob"
+],
+[
+"**Qui est-ce ?** — Bu kim?",
+"C'est Marie. C'est un ami."
+],
+[
+"**Qu'est-ce que c'est ?** — Bu nima?",
+"C'est un vase. Ce sont des livres."
+]
+]
+},
+{
+"p": "Ko'plikda **c'est → ce sont**: **Ce sont mes amis.**"
+},
+{
+"h": "Inkor"
+},
+{
+"p": "**Ce n'est pas** un vase, c'est une lampe. **Ce ne sont pas** mes clés."
+},
+{
+"w": "**C'est** bilan inkorda artikl o'zgarmaydi: **Ce n'est pas un vase** (de emas)."
+}
+],
+"v": [
+[
+"qui est-ce ?",
+"ki es",
+"bu kim?"
+],
+[
+"qu'est-ce que c'est ?",
+"keskö se",
+"bu nima?"
+],
+[
+"c'est",
+"se",
+"bu …"
+],
+[
+"ce sont",
+"sö son",
+"bular …"
+],
+[
+"un vase",
+"ön vaz",
+"guldon"
+],
+[
+"une lampe",
+"ün lanp",
+"chiroq"
+],
+[
+"un tableau",
+"ön tablo",
+"rasm, kartina"
+],
+[
+"une clé",
+"ün kle",
+"kalit"
+],
+[
+"un voisin / une voisine",
+"ön vuazan / ün vuazin",
+"qo'shni"
+],
+[
+"un collègue / une collègue",
+"ön koleg",
+"hamkasb"
+]
+],
+"x": [
+{
+"q": "— ___ — C'est Marie.",
+"c": [
+"Qui est-ce ?",
+"Qu'est-ce que c'est ?"
+],
+"a": "Qui est-ce ?",
+"e": "Odam haqida: **Qui est-ce ?**"
+},
+{
+"q": "— ___ — C'est un vase.",
+"c": [
+"Qui est-ce ?",
+"Qu'est-ce que c'est ?"
+],
+"a": "Qu'est-ce que c'est ?",
+"e": "Narsa haqida: **Qu'est-ce que c'est ?**"
+},
+{
+"q": "___ sont des livres.",
+"a": [
+"Ce"
+],
+"e": "Ko'plik: **ce sont**."
+},
+{
+"q": "C'___ une lampe.",
+"a": [
+"est"
+],
+"e": "**c'est**."
+},
+{
+"i": "Inkor qiling",
+"q": "C'est un vase.",
+"a": [
+"Ce n'est pas un vase."
+],
+"e": "Artikl **un** saqlanadi."
+},
+{
+"i": "Inkor qiling",
+"q": "Ce sont mes clés.",
+"a": [
+"Ce ne sont pas mes clés."
+],
+"e": "**ce ne sont pas**."
+},
+{
+"i": "Fransuzchaga tarjima qiling",
+"q": "Bu mening qo'shnim (erkak).",
+"a": [
+"C'est mon voisin."
+],
+"e": "**C'est + mon + ot**."
+}
+],
+"d": "Odam yoki narsa haqida so'rash va «bu — …» deb javob berish.",
+"en": "Identifying people and things: Qui est-ce ? / Qu'est-ce que c'est ? → C'est…"
+},
+{
+"id": "26",
+"p": 66,
+"t": "C'est un homme. Il est grand.",
+"s": "c'est yoki il est: qachon qaysi biri?",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "O'zbekchada «Bu — erkak» va «U baland» gaplarida katta farq yo'q. Fransuz tilida esa ikki xil tuzilish bor: **c'est** dan keyin artikl bilan **ot** keladi (kim yoki nima ekani), **il est / elle est** dan keyin esa **sifat** keladi (qanday ekani).",
+"_pre": 1
+},
+{
+"h": "C'est + ot"
+},
+{
+"p": "**C'est** dan keyin artikl, egalik so'zi yoki ism keladi: **C'est un homme. C'est mon frère. C'est Paul.**"
+},
+{
+"h": "Il est / Elle est + sifat"
+},
+{
+"p": "**Il est** dan keyin sifat yoki artiklsiz kasb/millat keladi: **Il est grand. Il est médecin. Elle est italienne.**"
+},
+{
+"w": "Kasbga sifat qo'shilsa, yana **c'est** kerak: **Il est médecin**, lekin **C'est un bon médecin.**"
+},
+{
+"p": "Narsalar uchun ham shunday: **C'est un sac. Il est lourd.**"
+}
+],
+"v": [
+[
+"un sac",
+"ön sak",
+"sumka"
+],
+[
+"lourd / lourde",
+"lur / lurd",
+"og'ir"
+],
+[
+"léger / légère",
+"leje / lejer",
+"yengil"
+],
+[
+"sympa",
+"sanpa",
+"yoqimli (so'zlashuv)"
+],
+[
+"un bon médecin",
+"ön bon medsan",
+"yaxshi shifokor"
+],
+[
+"un frère",
+"ön frer",
+"aka, uka"
+]
+],
+"x": [
+{
+"q": "___ un homme.",
+"c": [
+"C'est",
+"Il est"
+],
+"a": "C'est",
+"e": "Artikl + ot: **c'est**."
+},
+{
+"q": "___ grand.",
+"c": [
+"C'est",
+"Il est"
+],
+"a": "Il est",
+"e": "Odam haqida sifat: **il est**."
+},
+{
+"q": "___ médecin.",
+"c": [
+"C'est",
+"Il est"
+],
+"a": "Il est",
+"e": "Artiklsiz kasb: **il est**."
+},
+{
+"q": "___ un bon médecin.",
+"c": [
+"C'est",
+"Il est"
+],
+"a": "C'est",
+"e": "Artikl + sifat + kasb: **c'est**."
+},
+{
+"q": "___ mon frère.",
+"c": [
+"C'est",
+"Il est"
+],
+"a": "C'est",
+"e": "Egalik + ot: **c'est**."
+},
+{
+"q": "Regarde ce sac ! ___ lourd.",
+"c": [
+"C'est",
+"Il est"
+],
+"a": "Il est",
+"e": "Aniq narsa haqida sifat: **il est**."
+},
+{
+"q": "___ Marie. Elle est italienne.",
+"c": [
+"C'est",
+"Elle est"
+],
+"a": "C'est",
+"e": "Ism: **c'est**."
+}
+],
+"d": "Ikkalasi ham «bu / u …dir» deb tarjima qilinadi, lekin qaysi biri ishlatilishi keyin nima kelishiga bog'liq.",
+"en": "C'est vs il est: c'est + noun, il est + adjective."
+},
+{
+"id": "27",
+"p": 68,
+"t": "C'est beau ! C'est cher !",
+"s": "c'est + sifat: fikr bildirish («Bu zo'r!»)",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "O'zbek tilida «Palov — mazali», «Bu qimmat» deb fikr bildiramiz. Fransuz tilida buning uchun **c'est + sifat** ishlatiladi. Bunda sifat ot bilan moslashmaydi, doim erkak rodida va birlikda qoladi: **La pizza, c'est bon.**",
+"_pre": 1
+},
+{
+"h": "Umumiy fikr"
+},
+{
+"p": "Biror narsa haqida umumiy fikr bildirish uchun **c'est + sifat** ishlatiladi. Bunda sifat doim **erkak rodida, birlikda** bo'ladi."
+},
+{
+"t": [
+[
+"Umumiy fikr",
+"Aniq narsa haqida"
+],
+[
+"La pizza, c'est **bon**.",
+"Cette pizza est **bonne**."
+],
+[
+"Paris, c'est **beau**.",
+"Cette ville est **belle**."
+]
+]
+},
+{
+"p": "Kuchaytirish: **c'est très cher** (juda), **c'est trop cher** (haddan tashqari), **c'est assez cher** (ancha)."
+},
+{
+"p": "Inkor: **Ce n'est pas cher.**"
+}
+],
+"v": [
+[
+"c'est beau",
+"se bo",
+"chiroyli"
+],
+[
+"c'est cher",
+"se sher",
+"qimmat"
+],
+[
+"c'est bon",
+"se bon",
+"mazali, yaxshi"
+],
+[
+"c'est facile",
+"se fasil",
+"oson"
+],
+[
+"c'est difficile",
+"se difisil",
+"qiyin"
+],
+[
+"c'est génial",
+"se jenyal",
+"zo'r"
+],
+[
+"c'est nul",
+"se nül",
+"bema'ni, yomon (so'zlashuv)"
+],
+[
+"très",
+"tre",
+"juda"
+],
+[
+"trop",
+"tro",
+"haddan tashqari"
+],
+[
+"assez",
+"ase",
+"ancha, yetarli"
+]
+],
+"x": [
+{
+"q": "La pizza, c'est ___ !",
+"c": [
+"bon",
+"bonne"
+],
+"a": "bon",
+"e": "Umumiy fikr: **c'est + erkak rodi**."
+},
+{
+"q": "Cette pizza est ___.",
+"c": [
+"bon",
+"bonne"
+],
+"a": "bonne",
+"e": "Aniq narsa: sifat **pizza** ga moslashadi."
+},
+{
+"i": "Inkor qiling",
+"q": "C'est cher.",
+"a": [
+"Ce n'est pas cher."
+],
+"e": "**ce n'est pas**."
+},
+{
+"i": "Fransuzchaga tarjima qiling",
+"q": "Bu oson.",
+"a": [
+"C'est facile."
+],
+"e": "**c'est + sifat**."
+},
+{
+"q": "Le ski, c'___ génial !",
+"a": [
+"est"
+],
+"e": "**c'est**."
+},
+{
+"q": "La musique classique, c'est ___.",
+"c": [
+"beau",
+"belle"
+],
+"a": "beau",
+"e": "Umumiy fikr: **beau**."
+},
+{
+"i": "Fransuzchaga tarjima qiling",
+"q": "Bu juda qimmat.",
+"a": [
+"C'est très cher.",
+"C'est trop cher."
+],
+"e": "**très / trop + sifat**."
+}
+],
+"d": "Biror narsa haqida fikringizni aytish: «Bu qimmat!», «Fransuz tili — qiyin».",
+"en": "Giving an opinion: c'est + adjective (always masculine singular)."
+}
+]

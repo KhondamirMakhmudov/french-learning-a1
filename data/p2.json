@@ -1,0 +1,2001 @@
+[
+{
+"id": "10",
+"p": 30,
+"t": "Un homme, une femme. Un arbre, une route.",
+"s": "Otlarning rodi: erkak (un) va ayol (une)",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "O'zbek tilida «stol», «kitob» so'zlarining rodi yo'q. Fransuz tilida esa har bir otning rodi bor: **un livre** (kitob — erkak rodi), **une table** (stol — ayol rodi). Narsalar rodining mantiqiy sababi yo'q, uni yodlash kerak.",
+"_pre": 1
+},
+{
+"p": "**un / une** — **artikl**, ya'ni otdan oldin keladigan kichik so'z. Ma'nosi «bir». O'zbek tilida bunday so'z yo'q, lekin fransuz tilida otdan oldin deyarli doim artikl turadi.",
+"_pre": 1
+},
+{
+"h": "Har bir otning rodi bor"
+},
+{
+"p": "Fransuz tilida har bir ot yo **erkak rodida** (**un**), yo **ayol rodida** (**une**) bo'ladi."
+},
+{
+"h": "Odamlar"
+},
+{
+"t": [
+[
+"Erkak",
+"Ayol",
+"Qoida"
+],
+[
+"un étudiant",
+"une étudiant**e**",
+"+ e"
+],
+[
+"un Italien",
+"une Italien**ne**",
+"-en → -enne"
+],
+[
+"un vendeur",
+"une vend**euse**",
+"-eur → -euse"
+],
+[
+"un acteur",
+"une act**rice**",
+"-teur → -trice"
+]
+]
+},
+{
+"h": "Narsalar"
+},
+{
+"p": "Narsalarning rodini taxmin qilib bo'lmaydi: **un livre**, **une table**. Lekin ko'pincha **-tion, -té, -ure, -ette** bilan tugaydiganlar ayol rodida, **-ment, -age, -eau** bilan tugaydiganlar esa erkak rodida bo'ladi."
+},
+{
+"w": "Istisnolar bor: **la plage**, **l'eau** (ayol rodi). Shuning uchun har bir otni artikli bilan birga yodlang."
+}
+],
+"v": [
+[
+"un homme",
+"önom",
+"erkak"
+],
+[
+"une femme",
+"ün fam",
+"ayol"
+],
+[
+"un garçon",
+"ön garson",
+"o'g'il bola"
+],
+[
+"une fille",
+"ün fiy",
+"qiz"
+],
+[
+"un arbre",
+"önarbr",
+"daraxt"
+],
+[
+"une route",
+"ün rut",
+"yo'l"
+],
+[
+"un vendeur / une vendeuse",
+"ön vandör / ün vandöz",
+"sotuvchi"
+],
+[
+"un acteur / une actrice",
+"önaktör / ünaktris",
+"aktyor / aktrisa"
+],
+[
+"une chanson",
+"ün shanson",
+"qo'shiq"
+],
+[
+"un fromage",
+"ön fromaj",
+"pishloq"
+]
+],
+"x": [
+{
+"q": "___ livre",
+"c": [
+"un",
+"une"
+],
+"a": "un",
+"e": "**livre** erkak rodida."
+},
+{
+"q": "___ table",
+"c": [
+"un",
+"une"
+],
+"a": "une",
+"e": "**table** ayol rodida."
+},
+{
+"q": "___ appartement",
+"c": [
+"un",
+"une"
+],
+"a": "un",
+"e": "**-ment** bilan tugaydi, erkak rodi."
+},
+{
+"q": "___ chanson",
+"c": [
+"un",
+"une"
+],
+"a": "une",
+"e": "**chanson** ayol rodida."
+},
+{
+"q": "___ voiture",
+"c": [
+"un",
+"une"
+],
+"a": "une",
+"e": "**-ure** bilan tugaydi, ayol rodi."
+},
+{
+"q": "un acteur → une ___",
+"a": [
+"actrice"
+],
+"e": "**-teur → -trice**."
+},
+{
+"q": "un vendeur → une ___",
+"a": [
+"vendeuse"
+],
+"e": "**-eur → -euse**."
+},
+{
+"q": "un Italien → une ___",
+"a": [
+"Italienne"
+],
+"e": "**-en → -enne**."
+}
+],
+"d": "Fransuz tilida har bir ot — odam ham, narsa ham — erkak yoki ayol rodida bo'ladi. Buni artikldan bilamiz.",
+"en": "Every noun is masculine (un) or feminine (une); feminine forms of people nouns."
+},
+{
+"id": "11",
+"p": 34,
+"t": "Des arbres, des fleurs, des oiseaux",
+"s": "Otlarning ko'plik shakli: des livres",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "O'zbek tilida ko'plik uchun **-lar** qo'shiladi: kitob**lar**. Fransuz tilida esa otga odatda **-s** qo'shiladi, lekin u talaffuz qilinmaydi.",
+"_pre": 1
+},
+{
+"p": "Shuning uchun og'zaki nutqda ko'plikni artikldan bilib olasiz: **le** livre (kitob) — **les** livres (kitoblar), **un** livre — **des** livres.",
+"_pre": 1
+},
+{
+"h": "Asosiy qoida"
+},
+{
+"p": "Ko'plik = birlik + **-s** (o'qilmaydi). Artikl **un/une → des**: un livre → **des** livre**s**."
+},
+{
+"h": "Maxsus holatlar"
+},
+{
+"t": [
+[
+"So'z oxiri",
+"Ko'plik",
+"Misol"
+],
+[
+"-s, -x, -z",
+"o'zgarmaydi",
+"un pays → des pays"
+],
+[
+"-eau, -eu",
+"+ x",
+"un gâteau → des gâteau**x**"
+],
+[
+"-al",
+"-aux",
+"un animal → des anim**aux**"
+],
+[
+"istisno",
+"—",
+"un œil → des **yeux**"
+]
+]
+},
+{
+"h": "Talaffuz"
+},
+{
+"p": "Ko'plik odatda artikldan eshitiladi: **le** livre / **les** livres. Unli oldida qo'shib o'qiladi: **des arbres** (dezarbr)."
+}
+],
+"v": [
+[
+"un arbre / des arbres",
+"önarbr / dezarbr",
+"daraxt / daraxtlar"
+],
+[
+"une fleur",
+"ün flör",
+"gul"
+],
+[
+"un oiseau / des oiseaux",
+"önuazo / dezuazo",
+"qush"
+],
+[
+"un animal / des animaux",
+"önanimal / dezanimo",
+"hayvon"
+],
+[
+"un cheval / des chevaux",
+"ön shöval / de shövo",
+"ot"
+],
+[
+"un œil / des yeux",
+"önöy / dezyö",
+"ko'z / ko'zlar"
+],
+[
+"un gâteau",
+"ön gato",
+"tort"
+],
+[
+"un jeu",
+"ön jö",
+"o'yin"
+],
+[
+"un journal",
+"ön jurnal",
+"gazeta"
+],
+[
+"un bateau",
+"ön bato",
+"kema, qayiq"
+]
+],
+"x": [
+{
+"q": "un livre → des ___",
+"a": [
+"livres"
+],
+"e": "Oddiy holat: **+ s**."
+},
+{
+"q": "un oiseau → des ___",
+"a": [
+"oiseaux"
+],
+"e": "**-eau → + x**."
+},
+{
+"q": "un animal → des ___",
+"a": [
+"animaux"
+],
+"e": "**-al → -aux**."
+},
+{
+"q": "un pays → des ___",
+"a": [
+"pays"
+],
+"e": "**-s** bilan tugaydi, o'zgarmaydi."
+},
+{
+"q": "un jeu → des ___",
+"a": [
+"jeux"
+],
+"e": "**-eu → + x**."
+},
+{
+"q": "un journal → des ___",
+"a": [
+"journaux"
+],
+"e": "**-al → -aux**."
+},
+{
+"q": "un œil → des ___",
+"a": [
+"yeux"
+],
+"e": "Istisno: **un œil → des yeux**."
+},
+{
+"q": "un bateau → des ___",
+"a": [
+"bateaux"
+],
+"e": "**-eau → + x**."
+}
+],
+"d": "Bir nechta narsa haqida gapirganda otga -s qo'shiladi va artikl des bo'ladi; ba'zi istisnolar.",
+"en": "Plural nouns: usually +s; -eau/-eu add -x; -al becomes -aux."
+},
+{
+"id": "12",
+"p": 36,
+"t": "Une tour, un pont, des bateaux. La tour, le pont, les bateaux.",
+"s": "Noaniq va aniq artikl: «bir kitob» va «o'sha kitob»",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "O'zbek tilida artikl yo'q, lekin ma'no farqi bor: «Bir kitob oldim» (qaysi biri noma'lum) va «Kitob**ni** oldim» (ma'lum kitob). Fransuz tilida bu farq artikl bilan ko'rsatiladi.",
+"_pre": 1
+},
+{
+"p": "**un / une / des** — noma'lum, birinchi marta tilga olinayotgan narsa (inglizchadagi **a / an**). **le / la / les** — ma'lum, avval aytilgan yoki yagona narsa (inglizchadagi **the**).",
+"_pre": 1
+},
+{
+"t": [
+[
+"",
+"Erkak",
+"Ayol",
+"Ko'plik"
+],
+[
+"Noaniq",
+"un",
+"une",
+"des"
+],
+[
+"Aniq",
+"le (l')",
+"la (l')",
+"les"
+]
+]
+},
+{
+"h": "Qachon un / une / des?"
+},
+{
+"p": "Narsa birinchi marta tilga olinganda yoki «bir dona» ma'nosida: **Il y a un pont.** — Bir ko'prik bor."
+},
+{
+"h": "Qachon le / la / les?"
+},
+{
+"p": "Narsa ma'lum yoki yagona bo'lganda: **Le pont est vieux.** — (O'sha) ko'prik eski. **la tour Eiffel**, **le soleil**."
+},
+{
+"p": "Umuman, did haqida gapirganda: **J'aime le chocolat.**"
+},
+{
+"p": "Unli yoki **h** oldida **le, la → l'**: **l'école, l'hôtel**."
+},
+{
+"e": [
+[
+"Il y a une tour. La tour est haute.",
+"Bir minora bor. Minora baland."
+],
+[
+"J'aime la musique.",
+"Men musiqani yaxshi ko'raman."
+]
+]
+}
+],
+"v": [
+[
+"une tour",
+"ün tur",
+"minora"
+],
+[
+"un pont",
+"ön pon",
+"ko'prik"
+],
+[
+"la mer",
+"la mer",
+"dengiz"
+],
+[
+"le soleil",
+"lö soley",
+"quyosh"
+],
+[
+"le chocolat",
+"lö shokola",
+"shokolad"
+],
+[
+"le musée",
+"lö müze",
+"muzey"
+],
+[
+"la gare",
+"la gar",
+"vokzal"
+],
+[
+"le fleuve",
+"lö flöv",
+"daryo"
+],
+[
+"la ville",
+"la vil",
+"shahar"
+],
+[
+"la capitale",
+"la kapital",
+"poytaxt"
+]
+],
+"x": [
+{
+"q": "Il y a ___ musée dans la ville.",
+"a": [
+"un"
+],
+"e": "Birinchi marta tilga olinmoqda: **un**."
+},
+{
+"q": "___ musée est grand.",
+"a": [
+"Le"
+],
+"e": "Endi ma'lum muzey haqida: **le**."
+},
+{
+"q": "J'aime ___ chocolat.",
+"a": [
+"le"
+],
+"e": "Did haqida: aniq artikl."
+},
+{
+"q": "Paris est ___ capitale de la France.",
+"a": [
+"la"
+],
+"e": "Yagona narsa: **la**."
+},
+{
+"q": "Voilà ___ bateaux.",
+"a": [
+"des"
+],
+"e": "Noaniq, ko'plik: **des**."
+},
+{
+"q": "___ bateaux sont blancs.",
+"a": [
+"Les"
+],
+"e": "Aniq, ko'plik: **les**."
+},
+{
+"q": "J'adore ___ musique.",
+"a": [
+"la"
+],
+"e": "Did: **la musique**."
+},
+{
+"q": "___ école",
+"c": [
+"le",
+"la",
+"l'"
+],
+"a": "l'",
+"e": "Unli oldida **l'**."
+}
+],
+"d": "Qachon un / une / des, qachon le / la / les ishlatilishi.",
+"en": "Indefinite articles (a/an/some) vs definite articles (the)."
+},
+{
+"id": "13",
+"p": 38,
+"t": "Je visite le Louvre. Je suis au Louvre.",
+"s": "«-da / -ga» va «-ning»: au, aux, du, des",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "**à** taxminan o'zbekchadagi **-da / -ga** qo'shimchalariga, **de** esa **-ning / -dan** qo'shimchalariga to'g'ri keladi. Fransuz tilida ular qo'shimcha emas, otdan oldin turadigan alohida so'z.",
+"_pre": 1
+},
+{
+"p": "Ular **le** yoki **les** artikli bilan yonma-yon kelsa, qo'shilib bitta so'zga aylanadi. Masalan, «kinoda» deyish uchun **à le cinéma** emas, **au cinéma** deyiladi.",
+"_pre": 1
+},
+{
+"h": "à + aniq artikl"
+},
+{
+"t": [
+[
+"",
+"Natija",
+"Misol"
+],
+[
+"à + le",
+"**au**",
+"au cinéma"
+],
+[
+"à + la",
+"à la",
+"à la piscine"
+],
+[
+"à + l'",
+"à l'",
+"à l'école"
+],
+[
+"à + les",
+"**aux**",
+"aux toilettes"
+]
+]
+},
+{
+"h": "de + aniq artikl"
+},
+{
+"t": [
+[
+"",
+"Natija",
+"Misol"
+],
+[
+"de + le",
+"**du**",
+"la carte du Louvre"
+],
+[
+"de + la",
+"de la",
+"la porte de la maison"
+],
+[
+"de + l'",
+"de l'",
+"le nom de l'hôtel"
+],
+[
+"de + les",
+"**des**",
+"le prix des billets"
+]
+]
+},
+{
+"w": "**à le** va **à les**, **de le** va **de les** deyilmaydi. Ular doim qo'shilib ketadi."
+},
+{
+"e": [
+[
+"Je suis au cinéma.",
+"Men kinodaman."
+],
+[
+"Je parle aux enfants.",
+"Men bolalarga gapiryapman."
+],
+[
+"C'est la voiture du professeur.",
+"Bu o'qituvchining mashinasi."
+]
+]
+}
+],
+"v": [
+[
+"le cinéma",
+"lö sinema",
+"kino"
+],
+[
+"la piscine",
+"la pisin",
+"basseyn"
+],
+[
+"l'aéroport",
+"laeropor",
+"aeroport"
+],
+[
+"l'hôpital",
+"lopital",
+"kasalxona"
+],
+[
+"les toilettes",
+"le tualet",
+"hojatxona"
+],
+[
+"une carte postale",
+"ün kart postal",
+"otkritka"
+],
+[
+"un billet",
+"ön biye",
+"chipta"
+],
+[
+"la porte",
+"la port",
+"eshik"
+]
+],
+"x": [
+{
+"q": "Je suis ___ cinéma.",
+"a": [
+"au"
+],
+"e": "**à + le = au**."
+},
+{
+"q": "Elle est ___ piscine.",
+"a": [
+"à la"
+],
+"e": "**à la** o'zgarmaydi."
+},
+{
+"q": "Nous sommes ___ aéroport.",
+"a": [
+"à l'"
+],
+"e": "Unli oldida **à l'**."
+},
+{
+"q": "Je parle ___ enfants.",
+"a": [
+"aux"
+],
+"e": "**à + les = aux**."
+},
+{
+"q": "C'est la voiture ___ professeur.",
+"a": [
+"du"
+],
+"e": "**de + le = du**."
+},
+{
+"q": "La porte ___ maison est rouge.",
+"a": [
+"de la"
+],
+"e": "**de la** o'zgarmaydi."
+},
+{
+"q": "Le prix ___ billets est élevé.",
+"a": [
+"des"
+],
+"e": "**de + les = des**."
+},
+{
+"q": "Le directeur ___ hôpital",
+"a": [
+"de l'"
+],
+"e": "**h** o'qilmaydi: **de l'hôpital**."
+}
+],
+"d": "à (-da, -ga) va de (-ning, -dan) so'zlari le va les bilan qo'shilib, yangi shaklga kiradi.",
+"en": "Contractions: à + le = au, à + les = aux, de + le = du, de + les = des."
+},
+{
+"id": "14",
+"p": 40,
+"t": "Mon père, ton père, son père. Ma mère, ta mère, sa mère.",
+"s": "Egalik so'zlari: mening, sening, uning (mon, ton, son)",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "O'zbek tilida egalik qo'shimcha bilan beriladi: ota**m**, ota**ng**, ota**si**. Fransuz tilida esa otdan oldin alohida so'z qo'yiladi: **mon** père (otam), **ton** père (otang), **son** père (otasi).",
+"_pre": 1
+},
+{
+"p": "Eng muhim farq: bu so'z **egaga emas**, narsaning rodi va soniga moslashadi. Shuning uchun Paul erkak bo'lsa ham, «uning onasi» **sa** mère bo'ladi, chunki **mère** ayol rodida.",
+"_pre": 1
+},
+{
+"h": "Egalik so'zlari jadvali"
+},
+{
+"t": [
+[
+"Kimniki",
+"Erkak rodi",
+"Ayol rodi",
+"Ko'plik"
+],
+[
+"mening",
+"mon",
+"ma",
+"mes"
+],
+[
+"sening",
+"ton",
+"ta",
+"tes"
+],
+[
+"uning",
+"son",
+"sa",
+"ses"
+],
+[
+"bizning",
+"notre",
+"notre",
+"nos"
+],
+[
+"sizning",
+"votre",
+"votre",
+"vos"
+],
+[
+"ularning",
+"leur",
+"leur",
+"leurs"
+]
+]
+},
+{
+"p": "Tanlov **egaga emas**, narsaning rodi va soniga bog'liq: Marie → **son** père, Paul → **sa** mère."
+},
+{
+"w": "Ayol rodidagi so'z unli bilan boshlansa, **ma, ta, sa → mon, ton, son**: **mon amie, son adresse**."
+},
+{
+"e": [
+[
+"Mon père est médecin.",
+"Mening otam shifokor."
+],
+[
+"Sa sœur est jolie.",
+"Uning singlisi chiroyli."
+],
+[
+"Leurs enfants sont petits.",
+"Ularning bolalari kichkina."
+]
+]
+}
+],
+"v": [
+[
+"le père",
+"lö per",
+"ota"
+],
+[
+"la mère",
+"la mer",
+"ona"
+],
+[
+"le frère",
+"lö frer",
+"aka, uka"
+],
+[
+"la sœur",
+"la sör",
+"opa, singil"
+],
+[
+"le fils",
+"lö fis",
+"o'g'il"
+],
+[
+"la fille",
+"la fiy",
+"qiz"
+],
+[
+"le mari",
+"lö mari",
+"er"
+],
+[
+"la femme",
+"la fam",
+"xotin"
+],
+[
+"les parents",
+"le paran",
+"ota-ona"
+],
+[
+"les grands-parents",
+"le gran paran",
+"bobo-buvi"
+]
+],
+"x": [
+{
+"q": "(je) ___ père",
+"a": [
+"mon"
+],
+"e": "**père** erkak rodi: **mon**."
+},
+{
+"q": "(je) ___ mère",
+"a": [
+"ma"
+],
+"e": "**mère** ayol rodi: **ma**."
+},
+{
+"q": "(tu) ___ amie",
+"a": [
+"ton"
+],
+"e": "Ayol rodi, lekin unli bilan boshlanadi: **ton**."
+},
+{
+"q": "(il) ___ sœur",
+"a": [
+"sa"
+],
+"e": "**sœur** ayol rodi: **sa**."
+},
+{
+"q": "(nous) ___ enfants",
+"a": [
+"nos"
+],
+"e": "Ko'plik: **nos**."
+},
+{
+"q": "(vous) ___ maison",
+"a": [
+"votre"
+],
+"e": "**vous**, birlik: **votre**."
+},
+{
+"q": "(ils) ___ parents",
+"a": [
+"leurs"
+],
+"e": "**ils**, ko'plik: **leurs**."
+},
+{
+"q": "Paul aime ___ mère.",
+"c": [
+"son",
+"sa",
+"ses"
+],
+"a": "sa",
+"e": "Paul erkak, lekin **mère** ayol rodida: **sa**."
+}
+],
+"d": "«Mening otam», «sening onang» kabi egalikni ifodalovchi so'zlar va ularni qanday tanlash.",
+"en": "Possessive adjectives: my, your, his/her, our, their."
+},
+{
+"id": "15",
+"p": 42,
+"t": "Ce chat, cette voiture, ces arbres",
+"s": "Ko'rsatish so'zlari: bu, shu (ce, cette, ces)",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "O'zbek tilida «bu» so'zi o'zgarmaydi: bu kitob, bu mashina, bu daraxtlar. Fransuz tilida esa «bu» otning rodi va soniga qarab to'rt xil shaklga kiradi: **ce, cet, cette, ces**.",
+"_pre": 1
+},
+{
+"p": "Bu so'zlar artikl o'rnida turadi: **le livre → ce livre** (kitob → bu kitob).",
+"_pre": 1
+},
+{
+"t": [
+[
+"",
+"Qachon",
+"Misol"
+],
+[
+"**ce**",
+"erkak rodi",
+"ce chat"
+],
+[
+"**cet**",
+"erkak rodi, unli yoki h oldida",
+"cet homme, cet arbre"
+],
+[
+"**cette**",
+"ayol rodi",
+"cette voiture"
+],
+[
+"**ces**",
+"ko'plik",
+"ces arbres"
+]
+]
+},
+{
+"p": "Yaqin va uzoqni farqlash uchun **-ci** (bu) va **-là** (u) qo'shiladi: **ce livre-ci / ce livre-là**."
+},
+{
+"e": [
+[
+"Cette robe est jolie.",
+"Bu ko'ylak chiroyli."
+],
+[
+"Cet hôtel est cher.",
+"Bu mehmonxona qimmat."
+],
+[
+"Ces chaussures sont confortables.",
+"Bu oyoq kiyimlar qulay."
+]
+]
+}
+],
+"v": [
+[
+"la robe",
+"la rob",
+"ko'ylak (ayollar)"
+],
+[
+"le pantalon",
+"lö pantalon",
+"shim"
+],
+[
+"la chemise",
+"la shömiz",
+"ko'ylak (erkaklar)"
+],
+[
+"les chaussures",
+"le shosür",
+"oyoq kiyim"
+],
+[
+"le manteau",
+"lö manto",
+"palto"
+],
+[
+"cher / chère",
+"sher",
+"qimmat"
+],
+[
+"joli / jolie",
+"joli",
+"chiroyli"
+],
+[
+"confortable",
+"konfortabl",
+"qulay"
+]
+],
+"x": [
+{
+"q": "___ livre",
+"a": [
+"ce"
+],
+"e": "Erkak rodi: **ce**."
+},
+{
+"q": "___ homme",
+"a": [
+"cet"
+],
+"e": "Erkak rodi, **h** o'qilmaydi: **cet**."
+},
+{
+"q": "___ robe",
+"a": [
+"cette"
+],
+"e": "Ayol rodi: **cette**."
+},
+{
+"q": "___ chaussures",
+"a": [
+"ces"
+],
+"e": "Ko'plik: **ces**."
+},
+{
+"q": "___ hôtel",
+"a": [
+"cet"
+],
+"e": "Erkak rodi, unli tovush: **cet**."
+},
+{
+"q": "___ voiture",
+"a": [
+"cette"
+],
+"e": "Ayol rodi: **cette**."
+},
+{
+"q": "___ arbre",
+"a": [
+"cet"
+],
+"e": "Erkak rodi, unli: **cet**."
+},
+{
+"q": "___ manteau",
+"a": [
+"ce"
+],
+"e": "Erkak rodi: **ce**."
+}
+],
+"d": "Biror narsani ko'rsatib «bu kitob», «shu mashina», «bu daraxtlar» deyish.",
+"en": "Demonstrative adjectives: this/that, these/those."
+},
+{
+"id": "16",
+"p": 44,
+"t": "J'ai une voiture. Vous avez une belle voiture.",
+"s": "Egalik: «mening … bor» (avoir) va sifatning o'rni",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "**avoir** fe'lining asosiy ma'nosi — **ega bo'lmoq**. O'zbek tilida egalikni «mening mashinam **bor**» deb aytamiz. Fransuz tilida (ingliz tilidagi **to have** kabi) buning uchun **avoir** ishlatiladi: **J'ai une voiture** so'zma-so'z «Men mashinaga egaman».",
+"_pre": 1
+},
+{
+"p": "Sifatning o'rni: o'zbekchada sifat doim otdan oldin keladi (**qizil** mashina). Fransuz tilida esa ko'pincha otdan **keyin** keladi (une voiture **rouge**). Faqat bir nechta qisqa sifat otdan oldin turadi.",
+"_pre": 1
+},
+{
+"h": "avoir + ot"
+},
+{
+"p": "Egalik **avoir** bilan aytiladi: **J'ai une voiture.** — Mening mashinam bor."
+},
+{
+"h": "Sifatning o'rni"
+},
+{
+"p": "Ko'pchilik sifatlar otdan **keyin** keladi: **une voiture rouge, un livre intéressant**."
+},
+{
+"p": "Bir nechta qisqa va ko'p ishlatiladigan sifatlar otdan **oldin** keladi: **beau, joli, grand, petit, bon, mauvais, jeune, vieux, nouveau**."
+},
+{
+"h": "beau, nouveau, vieux"
+},
+{
+"t": [
+[
+"Erkak",
+"Erkak (unli oldida)",
+"Ayol"
+],
+[
+"beau",
+"**bel** (un bel homme)",
+"belle"
+],
+[
+"nouveau",
+"**nouvel** (un nouvel ami)",
+"nouvelle"
+],
+[
+"vieux",
+"**vieil** (un vieil arbre)",
+"vieille"
+]
+]
+},
+{
+"e": [
+[
+"Vous avez une belle voiture.",
+"Sizning chiroyli mashinangiz bor."
+],
+[
+"J'ai un nouvel ordinateur.",
+"Mening yangi kompyuterim bor."
+]
+]
+}
+],
+"v": [
+[
+"beau / belle",
+"bo / bel",
+"chiroyli"
+],
+[
+"bon / bonne",
+"bon / bon",
+"yaxshi, mazali"
+],
+[
+"mauvais / mauvaise",
+"move / movez",
+"yomon"
+],
+[
+"nouveau / nouvelle",
+"nuvo / nuvel",
+"yangi"
+],
+[
+"vieux / vieille",
+"vyö / vyey",
+"eski, qari"
+],
+[
+"rouge",
+"ruj",
+"qizil"
+],
+[
+"rapide",
+"rapid",
+"tez"
+],
+[
+"intéressant / intéressante",
+"anteresan / anteresant",
+"qiziqarli"
+]
+],
+"x": [
+{
+"i": "To'g'ri tartibni tanlang",
+"q": "qizil mashina",
+"c": [
+"une voiture rouge",
+"une rouge voiture"
+],
+"a": "une voiture rouge",
+"e": "Rang otdan keyin keladi."
+},
+{
+"i": "To'g'ri tartibni tanlang",
+"q": "kichkina kvartira",
+"c": [
+"un petit appartement",
+"un appartement petit"
+],
+"a": "un petit appartement",
+"e": "**petit** otdan oldin keladi."
+},
+{
+"q": "un ___ homme (beau)",
+"a": [
+"bel"
+],
+"e": "Unli oldida **beau → bel**."
+},
+{
+"q": "une ___ maison (beau)",
+"a": [
+"belle"
+],
+"e": "Ayol rodi: **belle**."
+},
+{
+"q": "un ___ ami (nouveau)",
+"a": [
+"nouvel"
+],
+"e": "Unli oldida **nouveau → nouvel**."
+},
+{
+"q": "une ___ voiture (vieux)",
+"a": [
+"vieille"
+],
+"e": "Ayol rodi: **vieille**."
+},
+{
+"q": "J'___ une moto. (avoir)",
+"a": [
+"ai"
+],
+"e": "**j'ai**."
+},
+{
+"q": "Vous ___ un bel appartement. (avoir)",
+"a": [
+"avez"
+],
+"e": "**vous avez**."
+}
+],
+"d": "«Mening mashinam bor» degan egalik fransuz tilida avoir (ega bo'lmoq) fe'li bilan aytiladi. Sifat otdan oldin yoki keyin kelishi ham o'rganiladi.",
+"en": "Possession with avoir (to have): J'ai une voiture = I have a car. Adjective position."
+},
+{
+"id": "17",
+"p": 46,
+"t": "Ma fille a les yeux noirs. Mon fils a trois ans.",
+"s": "avoir bilan tashqi ko'rinish va yosh: «ko'zi qora», «uch yoshda»",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "16-darsda **avoir** ning asosiy ma'nosini ko'rdik: **ega bo'lmoq**. Fransuz tilida bu fe'l o'zbekchadan farqli ravishda tashqi ko'rinish va yoshni aytishda ham ishlatiladi.",
+"_pre": 1
+},
+{
+"p": "Biz «Qizimning ko'zlari qora» deymiz, fransuzlar esa «Qizim qora ko'zlarga **ega**» deydi: **Ma fille a les yeux noirs.** Yosh ham xuddi shunday: biz «O'g'lim uch yoshda» deymiz, fransuzlar esa «O'g'lim uch yilga **ega**»: **Mon fils a trois ans.** Shuning uchun yoshni aytishda **être** emas, **avoir** ishlatiladi.",
+"_pre": 1
+},
+{
+"h": "Tashqi ko'rinish"
+},
+{
+"p": "Ko'z va soch **avoir + les** bilan tasvirlanadi: **Elle a les yeux bleus. Il a les cheveux courts.**"
+},
+{
+"p": "Sifat ko'plikda bo'ladi: **les yeux noirs**. **marron** (jigarrang) esa o'zgarmaydi: **les yeux marron**."
+},
+{
+"h": "Yosh"
+},
+{
+"p": "Yosh **avoir** bilan aytiladi: **J'ai trente ans.** Savol: **Quel âge avez-vous ?**"
+},
+{
+"w": "**Je suis 30 ans** deyish xato. To'g'risi: **J'ai 30 ans.**"
+},
+{
+"e": [
+[
+"Ma fille a les yeux noirs.",
+"Qizimning ko'zlari qora."
+],
+[
+"Mon fils a trois ans.",
+"O'g'lim uch yoshda."
+],
+[
+"Quel âge avez-vous ?",
+"Siz necha yoshdasiz?"
+]
+]
+}
+],
+"v": [
+[
+"les yeux",
+"lezyö",
+"ko'zlar"
+],
+[
+"les cheveux",
+"le shövö",
+"sochlar"
+],
+[
+"bleu",
+"blö",
+"ko'k"
+],
+[
+"vert",
+"ver",
+"yashil"
+],
+[
+"marron",
+"maron",
+"jigarrang"
+],
+[
+"long / longue",
+"lon / long",
+"uzun"
+],
+[
+"court / courte",
+"kur / kurt",
+"qisqa"
+],
+[
+"frisé / frisée",
+"frize",
+"jingalak"
+],
+[
+"la barbe",
+"la barb",
+"soqol"
+],
+[
+"Quel âge avez-vous ?",
+"kelaj ave vu",
+"Necha yoshdasiz?"
+]
+],
+"x": [
+{
+"q": "Ma fille ___ les yeux noirs. (avoir)",
+"a": [
+"a"
+],
+"e": "**elle a**."
+},
+{
+"q": "J'___ trente ans. (avoir)",
+"a": [
+"ai"
+],
+"e": "Yosh **avoir** bilan."
+},
+{
+"q": "Il a ___ cheveux courts.",
+"a": [
+"les"
+],
+"e": "**avoir + les cheveux**."
+},
+{
+"i": "Fransuzchaga tarjima qiling",
+"q": "Men 25 yoshdaman.",
+"a": [
+"J'ai 25 ans.",
+"J'ai vingt-cinq ans."
+],
+"e": "**J'ai … ans.**"
+},
+{
+"q": "Quel âge ___-vous ?",
+"a": [
+"avez"
+],
+"e": "**Quel âge avez-vous ?**"
+},
+{
+"q": "Il ___ dix ans.",
+"c": [
+"est",
+"a"
+],
+"a": "a",
+"e": "Yosh: **avoir**, ya'ni **il a**."
+},
+{
+"q": "Elle a les yeux ___. (vert)",
+"a": [
+"verts"
+],
+"e": "**les yeux** ko'plikda: **verts**."
+}
+],
+"d": "Fransuz tilida ko'z, soch rangi va yosh ham avoir (ega bo'lmoq) fe'li bilan aytiladi: «uning qora ko'zlari bor», «uning uch yili bor».",
+"en": "Describing looks and age with avoir: She has black eyes. He is three (literally: has three years)."
+},
+{
+"id": "18",
+"p": 48,
+"t": "Il a mal à la tête. Ils ont faim.",
+"s": "avoir bilan og'riq va holatlar: «boshim og'riyapti», «ochman»",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "O'zbek tilida «Men ochman», «Men sovqotdim» deymiz, ya'ni holatni o'zimizga bog'laymiz. Fransuz tilida esa bu holatlar «menda bor» ko'rinishida aytiladi, ya'ni yana **avoir** bilan: **J'ai faim** so'zma-so'z «Menda ochlik bor».",
+"_pre": 1
+},
+{
+"p": "Og'riq ham shunday: **J'ai mal à la tête** so'zma-so'z «Menda boshda og'riq bor», ya'ni «Boshim og'riyapti».",
+"_pre": 1
+},
+{
+"h": "Og'riq: avoir mal à"
+},
+{
+"p": "**avoir mal + à + artikl + tana a'zosi**: **à la, au, aux** qoidasi ishlaydi."
+},
+{
+"t": [
+[
+"",
+"Misol",
+"Ma'nosi"
+],
+[
+"à la",
+"J'ai mal **à la** tête.",
+"Boshim og'riyapti."
+],
+[
+"au",
+"Il a mal **au** dos.",
+"Uning beli og'riyapti."
+],
+[
+"aux",
+"Elle a mal **aux** dents.",
+"Uning tishlari og'riyapti."
+]
+]
+},
+{
+"h": "Ehtiyoj va holat: avoir + ot"
+},
+{
+"p": "**avoir faim** (och qolmoq), **avoir soif** (chanqamoq), **avoir chaud / froid** (isib ketmoq / sovqotmoq), **avoir sommeil** (uyqusi kelmoq), **avoir peur** (qo'rqmoq)."
+},
+{
+"w": "O'zbekchada «men ochman» desak ham, fransuz tilida **J'ai faim** deyiladi. **Je suis faim** deyish xato."
+}
+],
+"v": [
+[
+"la tête",
+"la tet",
+"bosh"
+],
+[
+"le dos",
+"lö do",
+"bel, orqa"
+],
+[
+"le ventre",
+"lö vantr",
+"qorin"
+],
+[
+"les dents",
+"le dan",
+"tishlar"
+],
+[
+"la gorge",
+"la gorj",
+"tomoq"
+],
+[
+"avoir faim",
+"avuar fan",
+"och qolmoq"
+],
+[
+"avoir soif",
+"avuar suaf",
+"chanqamoq"
+],
+[
+"avoir chaud",
+"avuar sho",
+"isib ketmoq"
+],
+[
+"avoir froid",
+"avuar frua",
+"sovqotmoq"
+],
+[
+"avoir sommeil",
+"avuar somey",
+"uyqusi kelmoq"
+],
+[
+"avoir peur",
+"avuar pör",
+"qo'rqmoq"
+]
+],
+"x": [
+{
+"q": "J'ai mal ___ tête.",
+"a": [
+"à la"
+],
+"e": "**la tête → à la tête**."
+},
+{
+"q": "Il a mal ___ dos.",
+"a": [
+"au"
+],
+"e": "**le dos → au dos**."
+},
+{
+"q": "Elle a mal ___ dents.",
+"a": [
+"aux"
+],
+"e": "**les dents → aux dents**."
+},
+{
+"q": "J'ai mal ___ ventre.",
+"a": [
+"au"
+],
+"e": "**le ventre → au ventre**."
+},
+{
+"i": "Fransuzchaga tarjima qiling",
+"q": "Men ochman.",
+"a": [
+"J'ai faim."
+],
+"e": "**avoir faim**."
+},
+{
+"i": "Fransuzchaga tarjima qiling",
+"q": "Biz chanqadik.",
+"a": [
+"Nous avons soif.",
+"On a soif."
+],
+"e": "**avoir soif**."
+},
+{
+"q": "Il fait 40 degrés. J'ai ___.",
+"c": [
+"chaud",
+"froid"
+],
+"a": "chaud",
+"e": "40 daraja issiq: **j'ai chaud**."
+},
+{
+"q": "Je ___ sommeil. (avoir)",
+"a": [
+"ai"
+],
+"e": "**j'ai sommeil**."
+}
+],
+"d": "Og'riq, ochlik, chanqoq, sovuq va qo'rquv kabi holatlar ham avoir fe'li bilan, «menda … bor» shaklida aytiladi.",
+"en": "Sensations with avoir: avoir faim (to be hungry), avoir mal à la tête (to have a headache)."
+},
+{
+"id": "19",
+"p": 50,
+"t": "J'ai, tu as, il a",
+"s": "avoir fe'lining tuslanishi: menda bor, senda bor…",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "**avoir** — fransuz tilidagi eng muhim ikki fe'ldan biri (ikkinchisi **être**). U egalik (16-dars), tashqi ko'rinish va yosh (17-dars), holatlar (18-dars) uchun ishlatiladi. Keyinroq o'tgan zamon yasashda ham kerak bo'ladi (45-dars).",
+"_pre": 1
+},
+{
+"p": "Bu noto'g'ri fe'l, shakllarini yodlash kerak.",
+"_pre": 1
+},
+{
+"t": [
+[
+"Shaxs",
+"avoir",
+"O'qilishi"
+],
+[
+"je",
+"**j'ai**",
+"je"
+],
+[
+"tu",
+"as",
+"tü a"
+],
+[
+"il / elle / on",
+"a",
+"il a"
+],
+[
+"nous",
+"avons",
+"nuzavon"
+],
+[
+"vous",
+"avez",
+"vuzave"
+],
+[
+"ils / elles",
+"ont",
+"ilzon"
+]
+]
+},
+{
+"w": "**ils ont** (ilzon — z tovushi) va **ils sont** (ilson — s tovushi) farqiga e'tibor bering."
+},
+{
+"h": "Savol va inkor"
+},
+{
+"p": "Savol: **Est-ce que vous avez un chien ?** yoki **Avez-vous un chien ?**"
+},
+{
+"p": "Inkor: **Je n'ai pas** de chien. (keyingi darsda batafsil)"
+}
+],
+"v": [
+[
+"avoir",
+"avuar",
+"ega bo'lmoq, …i bor"
+],
+[
+"un vélo",
+"ön velo",
+"velosiped"
+],
+[
+"un chien",
+"ön shyan",
+"it"
+],
+[
+"un ordinateur",
+"önordinatör",
+"kompyuter"
+],
+[
+"un rendez-vous",
+"ön randevu",
+"uchrashuv"
+],
+[
+"une question",
+"ün kestyon",
+"savol"
+],
+[
+"un problème",
+"ön problem",
+"muammo"
+],
+[
+"le temps",
+"lö tan",
+"vaqt"
+]
+],
+"x": [
+{
+"q": "Tu ___ un vélo ?",
+"a": [
+"as"
+],
+"e": "**tu as**."
+},
+{
+"q": "Nous ___ un chien.",
+"a": [
+"avons"
+],
+"e": "**nous avons**."
+},
+{
+"q": "Vous ___ des enfants ?",
+"a": [
+"avez"
+],
+"e": "**vous avez**."
+},
+{
+"q": "Ils ___ un rendez-vous.",
+"a": [
+"ont"
+],
+"e": "**ils ont**."
+},
+{
+"q": "Elle ___ une question.",
+"a": [
+"a"
+],
+"e": "**elle a**."
+},
+{
+"q": "Ils ___ français. (être)",
+"c": [
+"ont",
+"sont"
+],
+"a": "sont",
+"e": "Millat: **être → ils sont**."
+},
+{
+"q": "Ils ___ un chat.",
+"c": [
+"ont",
+"sont"
+],
+"a": "ont",
+"e": "Egalik: **avoir → ils ont**."
+},
+{
+"q": "J'___ un problème.",
+"a": [
+"ai"
+],
+"e": "**j'ai**."
+}
+],
+"d": "«Ega bo'lmoq» fe'lining barcha shaxslardagi shakllari, savol va inkor bilan.",
+"en": "Full present tense of avoir (to have)."
+},
+{
+"id": "20",
+"p": 52,
+"t": "Je n'ai pas la télévision. Je n'ai pas de chat.",
+"s": "Inkorda artikllar: «mushugim yo'q» (pas de)",
+"rule": [
+{
+"h": "Asosiy g'oya",
+"_pre": 1
+},
+{
+"p": "O'zbek tilida «Mushugim bor» → «Mushugim **yo'q**». Fransuz tilida esa inkor qilganda artikl ham o'zgarishi mumkin.",
+"_pre": 1
+},
+{
+"p": "Mantiqi shunday: «bitta mushuk» (**un** chat) inkorda «hech qanday mushuk» ma'nosiga o'tadi va **de** bilan ifodalanadi: **Je n'ai pas de chat.** Aniq artikl (**le, la, les**) esa ma'lum narsani bildirgani uchun o'zgarmaydi: **Je n'aime pas le café.**",
+"_pre": 1
+},
+{
+"h": "Aniq artikllar o'zgarmaydi"
+},
+{
+"p": "**le, la, les** inkorda ham saqlanadi: **J'aime le café → Je n'aime pas le café.**"
+},
+{
+"h": "Noaniq artikllar → de"
+},
+{
+"p": "**un, une, des** inkorda **de** (unli oldida **d'**) bo'ladi:"
+},
+{
+"t": [
+[
+"Tasdiq",
+"Inkor"
+],
+[
+"J'ai **un** chat.",
+"Je n'ai pas **de** chat."
+],
+[
+"Il a **une** voiture.",
+"Il n'a pas **de** voiture."
+],
+[
+"Nous avons **des** enfants.",
+"Nous n'avons pas **d'**enfants."
+]
+]
+},
+{
+"w": "**être** bilan o'zgarmaydi: **C'est un chat → Ce n'est pas un chat.**"
+}
+],
+"v": [
+[
+"la télévision",
+"la televizyon",
+"televizor"
+],
+[
+"un chat",
+"ön sha",
+"mushuk"
+],
+[
+"l'argent",
+"larjan",
+"pul"
+],
+[
+"un jardin",
+"ön jardan",
+"bog'"
+],
+[
+"un balcon",
+"ön balkon",
+"balkon"
+],
+[
+"un ascenseur",
+"önasansör",
+"lift"
+],
+[
+"la voiture",
+"la vuatür",
+"mashina"
+],
+[
+"le café",
+"lö kafe",
+"qahva"
+]
+],
+"x": [
+{
+"i": "Inkor qiling",
+"q": "J'ai un chat.",
+"a": [
+"Je n'ai pas de chat."
+],
+"e": "**un → de**."
+},
+{
+"i": "Inkor qiling",
+"q": "Il a une voiture.",
+"a": [
+"Il n'a pas de voiture."
+],
+"e": "**une → de**."
+},
+{
+"i": "Inkor qiling",
+"q": "Nous avons des enfants.",
+"a": [
+"Nous n'avons pas d'enfants."
+],
+"e": "**des → d'** (unli oldida)."
+},
+{
+"i": "Inkor qiling",
+"q": "J'aime le café.",
+"a": [
+"Je n'aime pas le café."
+],
+"e": "Aniq artikl **le** o'zgarmaydi."
+},
+{
+"q": "Je n'ai pas ___ ordinateur.",
+"a": [
+"d'"
+],
+"e": "Inkorda **de**, unli oldida **d'**."
+},
+{
+"q": "Elle n'aime pas ___ télévision.",
+"a": [
+"la"
+],
+"e": "Aniq artikl saqlanadi."
+},
+{
+"q": "Ce n'est pas ___ chat, c'est un chien.",
+"c": [
+"un",
+"de"
+],
+"a": "un",
+"e": "**être** bilan artikl o'zgarmaydi."
+},
+{
+"q": "Il n'y a pas ___ ascenseur.",
+"a": [
+"d'"
+],
+"e": "Inkorda **de → d'**."
+}
+],
+"d": "«Menda … yo'q» deganda un, une, des artikllari de ga aylanadi, le, la, les esa o'zgarmaydi.",
+"en": "Articles after negation: un/une/des become de; le/la/les stay."
+}
+]
