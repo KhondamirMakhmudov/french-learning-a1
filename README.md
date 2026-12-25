@@ -27,16 +27,9 @@ Eng osoni: **Vercel → loyihangiz → Storage → Create Database → Neon (Pos
 
 Yoki [neon.tech](https://neon.tech) da baza yarating va ulanish satrini (`postgresql://...?sslmode=require`) nusxa oling.
 
-### 2. Bazani tayyorlash (o'z kompyuteringizda)
+### 2. Bazani tayyorlash
 
-```bash
-git clone https://github.com/KhondamirMakhmudov/french-learning-a1.git
-cd french-learning-a1
-cp .env.example .env        # DATABASE_URL ni to'ldiring
-npm install
-npm run db:push             # jadvallarni yaratadi
-npm run db:seed             # 61 dars, matnlar, fe'llar, menyu va sozlamalarni yozadi
-```
+Hech narsa qilish shart emas: har bir Vercel build'ida `prisma db push` jadvallarni yaratadi, baza bo'sh bo'lsa `seed` 61 dars, matnlar, fe'llar, menyu va sozlamalarni yozadi. Baza to'lgan bo'lsa seed o'tkazib yuboriladi, admin o'zgarishlari saqlanib qoladi.
 
 ### 3. GitHub OAuth App (admin kirishi uchun)
 

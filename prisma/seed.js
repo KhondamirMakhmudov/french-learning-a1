@@ -34,6 +34,11 @@ export const DEFAULT_SETTINGS = {
 };
 
 async function main() {
+  // Vercel build: faqat baza bo'sh bo'lsa to'ldiradi, admin o'zgarishlarini ustidan yozmaydi.
+  if (process.argv.includes('--if-empty') && (await prisma.part.count()) > 0) {
+    console.log('✓ Baza allaqachon to\'ldirilgan, seed o\'tkazib yuborildi.');
+    return;
+  }
   for (const [id, title] of PARTS) {
     await prisma.part.upsert({ where: { id }, update: { title, order: id }, create: { id, title, order: id } });
   }
