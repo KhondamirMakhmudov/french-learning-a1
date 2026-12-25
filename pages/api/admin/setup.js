@@ -8,7 +8,7 @@ export default handler({
   async POST(req, res) {
     if ((await adminCount()) > 0) return res.status(403).json({ error: 'Admin allaqachon yaratilgan. Kirish sahifasidan foydalaning.' });
     const { key, name, username: un, password } = req.body || {};
-    if (!safeEqual(key, process.env.NEXTAUTH_SECRET)) return res.status(403).json({ error: "Sozlash kaliti noto'g'ri." });
+    if (!safeEqual(String(key || '').trim(), String(process.env.NEXTAUTH_SECRET || '').trim())) return res.status(403).json({ error: "Sozlash kaliti noto'g'ri." });
     const username = normUsername(un);
     if (!str(name).trim()) return res.status(400).json({ error: 'Ismni kiriting.' });
     if (!validUsername(username)) return res.status(400).json({ error: "Login noto'g'ri: 3–32 belgi, lotin harflari, raqamlar, . _ -" });
