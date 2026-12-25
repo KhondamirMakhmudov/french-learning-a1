@@ -2,28 +2,27 @@ import Link from 'next/link';
 import Head from 'next/head';
 import { useEffect, useState } from 'react';
 import ArrowForward from '@mui/icons-material/ArrowForwardRounded';
-import { allLessons } from '@/lib/data';
+import { allLessons, withSite } from '@/lib/data';
 import { useStore } from '@/lib/store';
 import { sayList } from '@/lib/utils';
 import { ExerciseList, Play, RuleBlocks } from '@/components/ui';
 
 export async function getStaticPaths() {
-  return { paths: allLessons().map((l) => ({ params: { id: l.id } })), fallback: false };
+  return { paths: (await allLessons()).map((l) => ({ params: { id: l.id } })), fallback: 'blocking' };
 }
 
 // Faqat shu darsning ma'lumoti sahifaga qo'shiladi
 export async function getStaticProps({ params }) {
-  const all = allLessons();
+  const all = await allLessons();
   const i = all.findIndex((l) => l.id === params.id);
+  if (i < 0) return { notFound: true, revalidate: 60 };
   const l = all[i];
   const nav = (x) => (x ? { id: x.id, s: x.s } : null);
-  return {
-    props: {
-      lesson: { ...l, items: (l.x || []).map((x, k) => ({ id: `${l.id}-${k}`, x, lid: l.id, ls: l.s })) },
-      prev: nav(all[i - 1]),
-      next: nav(all[i + 1]),
-    },
-  };
+  return withSite({
+    lesson: { ...l, items: l.x.map((x) => ({ id: x.id, x, lid: l.id, ls: l.s })) },
+    prev: nav(all[i - 1]),
+    next: nav(all[i + 1]),
+  });
 }
 
 function Vocab({ list }) {
@@ -61,7 +60,7 @@ function Vocab({ list }) {
   );
 }
 
-export default function Lesson({ lesson: l, prev, next }) {
+export default function Lesson({ lesson: l, prev, next, site }) {
   const { st, update } = useStore();
   const [tab, setTab] = useState('r');
   useEffect(() => { setTab('r'); update((n) => { n.last = { v: l.id, t: Date.now() }; }); }, [l.id]); // eslint-disable-line
@@ -77,7 +76,7 @@ export default function Lesson({ lesson: l, prev, next }) {
         {next && <Link className="btn-ghost" href={`/lessons/${next.id}/`} aria-label="Keyingi dars">{next.id} ›</Link>}
       </div>
       <div className="mb-4">
-        <span className="eyebrow">{l.part}-qism · {l.id}-dars{l.p ? ` · kitobda ${l.p}-bet` : ''}</span>
+        <span className="eyebrow">{l.part}-qism · {l.id}-dars{l.p && site.settings.showBookPages ? ` · kitobda ${l.p}-bet` : ''}</span>
         <h1 className="text-[clamp(26px,4vw,36px)] mt-0.5 mb-1.5">{l.s}</h1>
         <p className="italic text-[17px] text-mute">{l.t}</p>
       </div>

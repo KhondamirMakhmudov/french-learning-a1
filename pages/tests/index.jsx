@@ -1,12 +1,12 @@
 import Link from 'next/link';
 import ErrorOutlineOutlined from '@mui/icons-material/ErrorOutlineOutlined';
 import ShuffleRounded from '@mui/icons-material/ShuffleRounded';
-import { PARTS } from '@/lib/data';
+import { getParts, withSite } from '@/lib/data';
 import { useStore } from '@/lib/store';
 import { PageHead } from '@/components/ui';
 
 export async function getStaticProps() {
-  return { props: { parts: PARTS } };
+  return withSite({ parts: await getParts() });
 }
 
 export default function Tests({ parts }) {

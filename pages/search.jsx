@@ -3,12 +3,12 @@ import { useRouter } from 'next/router';
 import { useEffect, useMemo, useState } from 'react';
 import SearchOutlined from '@mui/icons-material/SearchOutlined';
 import ArrowForward from '@mui/icons-material/ArrowForwardRounded';
-import { searchIndex } from '@/lib/data';
+import { searchIndex, withSite } from '@/lib/data';
 import { plain } from '@/lib/utils';
 import { Play, PageHead } from '@/components/ui';
 
 export async function getStaticProps() {
-  return { props: { index: searchIndex() } };
+  return withSite({ index: await searchIndex() });
 }
 
 // Topilgan qismni sariq bilan belgilash (accentsiz solishtiriladi)

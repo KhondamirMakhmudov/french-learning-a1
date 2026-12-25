@@ -1,15 +1,15 @@
 import { useState } from 'react';
-import { texts as loadTexts } from '@/lib/data';
+import { texts as loadTexts, withSite } from '@/lib/data';
 import { useStore, bump } from '@/lib/store';
 import { plain, say, sayList } from '@/lib/utils';
 import { Play, PageHead } from '@/components/ui';
 
 export async function getStaticProps() {
-  return { props: { texts: loadTexts() } };
+  return withSite({ texts: await loadTexts() });
 }
 
 // Savol: ism(lar), variant tanlash yoki kalit so'zli to'liq gap
-function Question({ q, index }) {
+function Question({ q, index, names: known }) {
   const { update } = useStore();
   const [val, setVal] = useState('');
   const [picked, setPicked] = useState(null);
@@ -20,7 +20,7 @@ function Question({ q, index }) {
     const v = plain(val);
     if (!v) return;
     if (q.names) {
-      const names = ['claire', 'marc', 'sara', 'omar'].filter((n) => new RegExp(`\\b${n}\\b`).test(v));
+      const names = known.filter((n) => new RegExp(`\\b${n}\\b`).test(v));
       show(names.length === q.names.length && q.names.every((n) => names.includes(n)));
     } else show(q.keys.every((k) => v.includes(plain(k))));
   };
@@ -62,6 +62,9 @@ export default function Reading({ texts }) {
   const [ti, setTi] = useState(0);
   const [uz, setUz] = useState(true);
   const T = texts[ti];
+  if (!T) return <div><PageHead eyebrow="Compréhension" title="Matn tinglash" /><div className="card p-7 text-center text-mute">Hozircha matn yo'q.</div></div>;
+  // Ism savollari uchun: matndagi so'zlovchilar ismlari
+  const known = [...new Set(T.parts.map((p) => plain(p.who)).concat(T.qs.flatMap((q) => q.names || [])))];
   const allSentences = T.parts.flatMap((p) => p.s.map((x) => x[0]));
   return (
     <div>
@@ -95,7 +98,7 @@ export default function Reading({ texts }) {
       {T.note && <p className="text-mute text-[13px]" dangerouslySetInnerHTML={{ __html: T.note }} />}
       <h2 className="sec mt-[22px]">Savollar</h2>
       <p className="text-mute -mt-1.5 mb-3" dangerouslySetInnerHTML={{ __html: T.qhint }} />
-      <div className="grid gap-3" key={ti}>{T.qs.map((q, i) => <Question key={q.q} q={q} index={i} />)}</div>
+      <div className="grid gap-3" key={ti}>{T.qs.map((q, i) => <Question key={q.q + i} q={q} index={i} names={known} />)}</div>
       <h2 className="sec mt-[22px]">Matndagi yangi so'zlar</h2>
       <div className="grid gap-2">
         {T.v.map((r) => (

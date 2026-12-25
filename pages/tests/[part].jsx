@@ -1,16 +1,19 @@
 import Link from 'next/link';
 import { useEffect, useRef, useState } from 'react';
-import { PARTS, allExercises } from '@/lib/data';
+import { getParts, allExercises, withSite } from '@/lib/data';
 import { useStore, bump } from '@/lib/store';
 import { check, shuffle } from '@/lib/utils';
+import { trackAttempt } from '@/lib/track';
 import { Bar, Md } from '@/components/ui';
 
 export async function getStaticPaths() {
-  return { paths: PARTS.map((p) => ({ params: { part: String(p.n) } })), fallback: false };
+  return { paths: (await getParts()).map((p) => ({ params: { part: String(p.n) } })), fallback: 'blocking' };
 }
 export async function getStaticProps({ params }) {
   const n = Number(params.part);
-  return { props: { part: PARTS.find((p) => p.n === n), items: allExercises((l) => l.part === n) } };
+  const part = (await getParts()).find((p) => p.n === n);
+  if (!part) return { notFound: true, revalidate: 60 };
+  return withSite({ part, items: await allExercises((l) => l.part === n) });
 }
 
 export default function Bilan({ part, items }) {
@@ -25,6 +28,7 @@ export default function Bilan({ part, items }) {
   useEffect(restart, [part.n]); // eslint-disable-line
   useEffect(() => { inp.current?.focus({ preventScroll: true }); }, [i]);
 
+  if (!items.length) return <div className="card p-7 text-center text-mute">Bu qismda hozircha mashq yo'q.</div>;
   if (!q.length) return null;
   const finished = i >= q.length;
 
@@ -32,6 +36,7 @@ export default function Bilan({ part, items }) {
     const it = q[i], x = it.x;
     const r = x.c ? (chosen === x.a ? 'ok' : 'bad') : check(val, x.a) || 'bad';
     const all = [...ans, { it, val: x.c ? chosen : val, r }];
+    trackAttempt(it.lid, it.id, r !== 'bad');
     update((n) => {
       bump(n);
       if (r !== 'bad') n.done[it.id] = n.done[it.id] || Date.now(); else n.wrong[it.id] = { v: 1, t: Date.now() };

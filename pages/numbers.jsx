@@ -2,6 +2,11 @@ import { useRef, useState } from 'react';
 import { useStore, bump } from '@/lib/store';
 import { numFr, say, sayList, stopSpeech } from '@/lib/utils';
 import { PageHead } from '@/components/ui';
+import { withSite } from '@/lib/data';
+
+export async function getStaticProps() {
+  return withSite({});
+}
 
 const range = (a, b) => Array.from({ length: b - a + 1 }, (_, i) => a + i);
 const GROUPS = [

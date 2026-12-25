@@ -3,6 +3,7 @@ import { useState } from 'react';
 import PlayArrow from '@mui/icons-material/PlayArrowRounded';
 import { useStore, bump } from '@/lib/store';
 import { check, fullSentence, say } from '@/lib/utils';
+import { trackAttempt } from '@/lib/track';
 
 // **qalin** matnni <b> ga aylantiradi; ___ ni bo'sh joy chizig'i qiladi
 export function Md({ text, blank }) {
@@ -83,7 +84,7 @@ export function RuleBlocks({ rule }) {
 }
 
 // Bitta mashq kartochkasi. items: {id, x, lid, ls}
-export function ExerciseCard({ item, index, showSrc, onAnswer }) {
+export function ExerciseCard({ item, index, showSrc, onAnswer, preview }) {
   const { st, update } = useStore();
   const { id, x } = item;
   const [val, setVal] = useState('');
@@ -93,13 +94,15 @@ export function ExerciseCard({ item, index, showSrc, onAnswer }) {
 
   const finish = (r) => {
     setRes(r);
+    onAnswer && onAnswer(r);
+    if (r !== 'bad') say(fullSentence(x, correct), 0.95);
+    if (preview) return; // admin ko'rinishida progress va statistika yozilmaydi
+    trackAttempt(item.lid, id, r !== 'bad');
     update((n) => {
       bump(n);
       if (r !== 'bad') { n.done[id] = Date.now(); n.wrong[id] = { v: 0, t: Date.now() }; }
       else n.wrong[id] = { v: 1, t: Date.now() };
     });
-    onAnswer && onAnswer(r);
-    if (r !== 'bad') say(fullSentence(x, correct), 0.95);
   };
   const submit = () => { if (res) return; const r = check(val, x.a); if (r) finish(r); };
   const choose = (o) => { if (res) return; setPicked(o); finish(o === x.a ? 'ok' : 'bad'); };
@@ -112,7 +115,7 @@ export function ExerciseCard({ item, index, showSrc, onAnswer }) {
           {x.i && <span className="block text-mute text-[13px] font-medium"><Md text={x.i} /></span>}
           <Md text={x.q} blank />
           {showSrc && <span className="block text-mute text-[13px] font-medium">{item.lid}-dars: {item.ls}</span>}
-          {!showSrc && st.done[id] && !res && <span className="ml-1.5 align-middle inline-block bg-okbg text-ok text-xs font-semibold rounded-full px-2">bajarilgan</span>}
+          {!showSrc && !preview && st.done[id] && !res && <span className="ml-1.5 align-middle inline-block bg-okbg text-ok text-xs font-semibold rounded-full px-2">bajarilgan</span>}
         </span>
       </div>
       {x.c ? (
@@ -143,7 +146,7 @@ export function ExerciseCard({ item, index, showSrc, onAnswer }) {
 }
 
 // Mashqlar ro'yxati + natija
-export function ExerciseList({ items, showSrc, empty = "Bu yerda hozircha mashq yo'q." }) {
+export function ExerciseList({ items, showSrc, preview, empty = "Bu yerda hozircha mashq yo'q." }) {
   const [round, setRound] = useState(0);
   const [right, setRight] = useState(0);
   if (!items.length) return <div className="card p-7 text-center text-mute">{empty}</div>;
@@ -151,7 +154,7 @@ export function ExerciseList({ items, showSrc, empty = "Bu yerda hozircha mashq 
     <>
       <div className="grid gap-3" key={round}>
         {items.map((it, i) => (
-          <ExerciseCard key={it.id} item={it} index={i} showSrc={showSrc} onAnswer={(r) => r !== 'bad' && setRight((v) => v + 1)} />
+          <ExerciseCard key={it.id} item={it} index={i} showSrc={showSrc} preview={preview} onAnswer={(r) => r !== 'bad' && setRight((v) => v + 1)} />
         ))}
       </div>
       <div className="card mt-4 flex flex-wrap gap-2.5 items-center justify-between px-4 py-3.5">

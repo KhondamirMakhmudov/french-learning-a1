@@ -1,12 +1,12 @@
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
-import { allExercises } from '@/lib/data';
+import { allExercises, withSite } from '@/lib/data';
 import { useStore } from '@/lib/store';
 import { shuffle } from '@/lib/utils';
 import { ExerciseList, PageHead } from '@/components/ui';
 
 export async function getStaticProps() {
-  return { props: { items: allExercises() } };
+  return withSite({ items: await allExercises() });
 }
 
 export default function Mix({ items }) {
@@ -14,7 +14,7 @@ export default function Mix({ items }) {
   const [pick, setPick] = useState(null);
   const make = () => {
     const started = new Set(items.filter((it) => st.done[it.id]).map((it) => it.lid));
-    const pool = started.size ? items.filter((it) => started.has(it.lid)) : items.filter((it) => Number(it.lid) <= 3);
+    const pool = started.size ? items.filter((it) => started.has(it.lid)) : items.slice(0, 25);
     setPick(shuffle(pool).slice(0, 12));
   };
   useEffect(() => { if (ready && !pick) make(); }, [ready]); // eslint-disable-line

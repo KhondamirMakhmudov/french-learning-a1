@@ -1,12 +1,12 @@
 import { useEffect, useRef, useState } from 'react';
 import PlayArrow from '@mui/icons-material/PlayArrowRounded';
-import { verbs as loadVerbs } from '@/lib/data';
+import { verbs as loadVerbs, withSite } from '@/lib/data';
 import { useStore, bump } from '@/lib/store';
 import { check, norm, say } from '@/lib/utils';
 import { PageHead } from '@/components/ui';
 
 export async function getStaticProps() {
-  return { props: { verbs: loadVerbs() } };
+  return withSite({ verbs: await loadVerbs() });
 }
 
 const TN = { pr: 'Hozirgi (présent)', pc: "O'tgan (passé composé)", im: "O'tgan davomli (imparfait)", fp: 'Yaqin kelasi (futur proche)', fu: 'Kelasi (futur simple)' };

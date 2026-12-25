@@ -1,10 +1,10 @@
 import { useEffect, useState } from 'react';
-import { allExercises } from '@/lib/data';
+import { allExercises, withSite } from '@/lib/data';
 import { useStore } from '@/lib/store';
 import { ExerciseList, PageHead } from '@/components/ui';
 
 export async function getStaticProps() {
-  return { props: { items: allExercises() } };
+  return withSite({ items: await allExercises() });
 }
 
 export default function Mistakes({ items }) {

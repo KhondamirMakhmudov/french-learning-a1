@@ -1,0 +1,96 @@
+// Fransuz daftari — ma'lumotlar bazasi sxemasi
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// Kitob qismlari (1-qism, 2-qism, ...)
+model Part {
+  id      Int      @id
+  title   String
+  order   Int      @default(0)
+  lessons Lesson[]
+}
+
+model Lesson {
+  id          String   @id // URL'dagi raqam: /lessons/17
+  partId      Int
+  part        Part     @relation(fields: [partId], references: [id])
+  order       Int      @default(0)
+  title       String // fransuzcha misol gap
+  topic       String // o'zbekcha mavzu nomi
+  description String   @default("")
+  en          String   @default("")
+  page        Int?
+  rule        Json     @default("[]") // qoida bloklari
+  vocab       Json     @default("[]") // [[fr, o'qilishi, uz], ...]
+  exercises   Json     @default("[]") // [{id, i?, q, a, c?, e?}, ...]
+  published   Boolean  @default(true)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@index([partId, order])
+}
+
+model ReadingText {
+  id        String   @id @default(cuid())
+  slug      String   @unique
+  title     String
+  lead      String   @default("")
+  note      String   @default("")
+  qhint     String   @default("")
+  parts     Json     @default("[]") // [{who, c, s: [[fr, uz], ...]}]
+  questions Json     @default("[]")
+  vocab     Json     @default("[]")
+  order     Int      @default(0)
+  published Boolean  @default(true)
+  updatedAt DateTime @updatedAt
+}
+
+model Verb {
+  id         String @id @default(cuid())
+  infinitive String @unique
+  uz         String
+  group      String // er | ir | irr
+  tenses     Json // {pr, pc, im, fp, fu}: har biri 6 ta shakl
+  alt        Json?
+  order      Int    @default(0)
+}
+
+model NavItem {
+  id      String  @id @default(cuid())
+  href    String
+  label   String
+  icon    String
+  order   Int     @default(0)
+  visible Boolean @default(true)
+  mobile  Boolean @default(false)
+}
+
+model Setting {
+  key   String @id
+  value Json
+}
+
+// Anonim statistika (foydalanuvchi akkauntlari yo'q)
+model Visitor {
+  id        String   @id
+  firstSeen DateTime @default(now())
+  lastSeen  DateTime @default(now())
+}
+
+model Attempt {
+  id         Int      @id @default(autoincrement())
+  visitorId  String
+  lessonId   String
+  exerciseId String
+  correct    Boolean
+  createdAt  DateTime @default(now())
+
+  @@index([createdAt])
+  @@index([lessonId])
+}

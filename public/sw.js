@@ -6,7 +6,8 @@ self.addEventListener('activate', (e) => {
 });
 self.addEventListener('fetch', (e) => {
   const req = e.request;
-  if (req.method !== 'GET' || new URL(req.url).origin !== location.origin) return;
+  const u = new URL(req.url);
+  if (req.method !== 'GET' || u.origin !== location.origin || u.pathname.startsWith('/api') || u.pathname.startsWith('/admin')) return;
   const isStatic = req.url.includes('/_next/static/') || /\.(woff2?|png|svg|ico)$/.test(req.url);
   if (isStatic) {
     e.respondWith(caches.match(req).then((hit) => hit || fetch(req).then((res) => {

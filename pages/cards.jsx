@@ -1,11 +1,12 @@
 import { useEffect, useState } from 'react';
-import { PARTS, vocab } from '@/lib/data';
+import { getParts, vocab, withSite } from '@/lib/data';
 import { useStore, bump, DAYMS } from '@/lib/store';
 import { say, shuffle } from '@/lib/utils';
 import { Bar, PageHead } from '@/components/ui';
 
 export async function getStaticProps() {
-  return { props: { words: vocab(), parts: PARTS } };
+  const [words, parts] = await Promise.all([vocab(), getParts()]);
+  return withSite({ words, parts });
 }
 
 // Takrorlash oraliqlari (kun): bilgan sayin so'z kamroq qaytadi

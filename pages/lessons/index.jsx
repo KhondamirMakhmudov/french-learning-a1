@@ -2,23 +2,19 @@ import Link from 'next/link';
 import { useRouter } from 'next/router';
 import { useEffect, useState } from 'react';
 import ExpandMore from '@mui/icons-material/ExpandMoreRounded';
-import { PARTS, lessonMeta } from '@/lib/data';
+import { getParts, lessonMeta, withSite } from '@/lib/data';
 import { useStore } from '@/lib/store';
 import { Bar, PageHead } from '@/components/ui';
 
 export async function getStaticProps() {
-  return { props: { lessons: lessonMeta(), parts: PARTS } };
+  const [lessons, parts] = await Promise.all([lessonMeta(), getParts()]);
+  return withSite({ lessons, parts });
 }
 
 export default function Lessons({ lessons, parts }) {
   const { st } = useStore();
   const router = useRouter();
-  const pct = (l) => {
-    if (!l.n) return 0;
-    let d = 0;
-    for (let i = 0; i < l.n; i++) if (st.done[`${l.id}-${i}`]) d++;
-    return Math.round((d / l.n) * 100);
-  };
+  const pct = (l) => (l.ids.length ? Math.round((l.ids.filter((id) => st.done[id]).length / l.ids.length) * 100) : 0);
   const [open, setOpen] = useState(0);
 
   useEffect(() => {
@@ -27,7 +23,7 @@ export default function Lessons({ lessons, parts }) {
     if (q) return setOpen(q);
     const last = lessons.find((l) => l.id === st.last?.v);
     const next = (last && pct(last) < 100 && last) || lessons.find((l) => pct(l) < 100) || lessons[0];
-    setOpen(next.part);
+    if (next) setOpen(next.part);
   }, [router.isReady]); // eslint-disable-line
 
   return (
@@ -35,8 +31,8 @@ export default function Lessons({ lessons, parts }) {
       <PageHead eyebrow="Grammaire progressive · A1" title="Darslar" lead={`8 qism, ${lessons.length} dars. Qismni bosib, ichidagi darslarni oching.`} />
       {parts.map((p) => {
         const ls = lessons.filter((l) => l.part === p.n);
-        const n = ls.reduce((a, l) => a + l.n, 0);
-        const v = n ? Math.round(ls.reduce((a, l) => a + (pct(l) * l.n) / 100, 0) / n * 100) : 0;
+        const n = ls.reduce((a, l) => a + l.ids.length, 0);
+        const v = n ? Math.round(ls.reduce((a, l) => a + l.ids.filter((id) => st.done[id]).length, 0) / n * 100) : 0;
         const fin = ls.filter((l) => pct(l) === 100).length;
         const isOpen = open === p.n;
         return (

@@ -1,49 +1,105 @@
 # Fransuz daftari — A1 grammatika
 
-Fransuz tili A1 grammatikasi uchun o'quv ilovasi: o'zbekcha qoidalar, ovozli lug'at, avtomatik tekshiriladigan mashqlar, kartochkalar, fe'l trenajyori, nazorat testlari, matn tinglash va sonlar.
+Fransuz tili A1 grammatikasi uchun o'quv ilovasi va uning admin paneli.
 
-**Stek:** Next.js 14 (Pages Router), JavaScript (JSX), Tailwind CSS, MUI ikonkalar. Sayt to'liq statik (`output: 'export'`) yig'iladi, server kerak emas.
+**Sayt:** o'zbekcha qoidalar, ovozli lug'at, avtomatik tekshiriladigan mashqlar, kartochkalar, fe'l trenajyori, nazorat testlari, matn tinglash, sonlar, qidiruv, kunlik maqsad. Offlayn ishlaydi, telefonga o'rnatish mumkin.
 
-## Ishga tushirish
+**Admin panel (`/admin`):** darslar (qoida bloklari, lug'at, mashqlar, jonli ko'rinish), matnlar, fe'llar (avto-tuslash), menyu, sozlamalar (nom, ranglar) va statistika. Saqlangan o'zgarish saytda darhol ko'rinadi.
+
+**Stek:** Next.js 14 (Pages Router), JavaScript (JSX), Tailwind CSS, MUI ikonkalar, PostgreSQL + Prisma 7, NextAuth (GitHub), React Query.
+
+---
+
+## Qanday ishlaydi
+
+- Ochiq sahifalar **statik** (ISR): tez ochiladi, har birini serverda qayta hisoblash shart emas.
+- Admin "Saqlash" ni bosganda API bazaga yozadi va tegishli sahifalarni darhol qayta yaratadi (`res.revalidate`).
+- Admin panelga faqat `ADMIN_GITHUB_LOGINS` dagi GitHub akkauntlar kira oladi.
+- Foydalanuvchi progressi brauzerda (`localStorage`) saqlanadi. Statistika uchun faqat anonim id va javoblar yoziladi.
+
+---
+
+## Joylashtirish (bir martalik sozlash, ~15 daqiqa)
+
+### 1. Bepul PostgreSQL baza
+
+Eng osoni: **Vercel → loyihangiz → Storage → Create Database → Neon (Postgres)**. Vercel `DATABASE_URL` ni o'zi qo'shadi.
+
+Yoki [neon.tech](https://neon.tech) da baza yarating va ulanish satrini (`postgresql://...?sslmode=require`) nusxa oling.
+
+### 2. Bazani tayyorlash (o'z kompyuteringizda)
 
 ```bash
+git clone https://github.com/KhondamirMakhmudov/french-learning-a1.git
+cd french-learning-a1
+cp .env.example .env        # DATABASE_URL ni to'ldiring
 npm install
-npm run dev        # http://localhost:3000
-npm run build      # tayyor sayt "out/" papkasida
+npm run db:push             # jadvallarni yaratadi
+npm run db:seed             # 61 dars, matnlar, fe'llar, menyu va sozlamalarni yozadi
 ```
 
-## Vercel'ga joylash
+### 3. GitHub OAuth App (admin kirishi uchun)
 
-1. Loyihani GitHub'ga push qiling.
-2. [vercel.com/new](https://vercel.com/new) → repozitoriyni tanlang → **Deploy**. Hech qanday sozlama kerak emas.
-3. Sayt `loyiha-nomi.vercel.app` manzilida ochiladi. Har bir `git push` dan keyin avtomatik yangilanadi.
+1. [github.com/settings/developers](https://github.com/settings/developers) → **New OAuth App**
+2. **Homepage URL:** `https://sizning-domen.vercel.app`
+3. **Authorization callback URL:** `https://sizning-domen.vercel.app/api/auth/callback/github`
+4. **Client ID** va yangi **Client secret** ni nusxa oling.
+
+> Lokal ishlatish uchun alohida OAuth App yarating: callback `http://localhost:3000/api/auth/callback/github`.
+
+### 4. Vercel'dagi muhit o'zgaruvchilari
+
+**Project → Settings → Environment Variables:**
+
+| Nomi | Qiymati |
+|---|---|
+| `DATABASE_URL` | 1-qadamdagi ulanish satri (Neon integratsiyasida o'zi qo'shiladi) |
+| `NEXTAUTH_SECRET` | `openssl rand -base64 32` natijasi |
+| `NEXTAUTH_URL` | `https://sizning-domen.vercel.app` |
+| `GITHUB_ID` | OAuth App Client ID |
+| `GITHUB_SECRET` | OAuth App Client secret |
+| `ADMIN_GITHUB_LOGINS` | `KhondamirMakhmudov` |
+
+`ADMIN_DEV_PASSWORD` ni production'da **qo'ymang**.
+
+### 5. Deploy
+
+**Deployments → Redeploy** (yoki shunchaki `git push`). Keyin `https://sizning-domen.vercel.app/admin` ga kiring.
+
+---
+
+## Lokal ishlab chiqish
+
+```bash
+npm run dev          # http://localhost:3000, admin: /admin
+npm run db:studio    # bazani brauzerda ko'rish (Prisma Studio)
+```
+
+GitHub OAuth sozlamasdan admin panelni lokal sinash uchun `.env` ga `ADMIN_DEV_PASSWORD="biror-parol"` qo'shing. Bu kirish usuli faqat `npm run dev` da ishlaydi.
 
 ## Tuzilishi
 
 ```
-pages/            sahifalar (har bir dars va test alohida statik sahifa bo'lib yig'iladi)
-  lessons/[id]    dars: qoida, lug'at, mashqlar
-  tests/[part]    qism bo'yicha nazorat testi
-  cards, verbs, reading, numbers, search, mistakes, mix
-components/       Layout (menyu) va ui (mashq kartochkasi, ovoz tugmasi, qoida bloklari)
+pages/
+  index, lessons/[id], tests/[part], cards, verbs, reading, numbers, search, mistakes, mix   ochiq sayt
+  admin/            admin panel sahifalari (login, dashboard, lessons, texts, verbs, menu, settings)
+  api/admin/*       admin API (faqat admin uchun)
+  api/track         anonim statistika
+components/
+  Layout, ui, icons                ochiq sayt
+  admin/AdminLayout, kit, AdminShell   admin panel
 lib/
-  data.js         build paytida JSON'larni o'qiydi (faqat serverda)
-  store.js        progress: localStorage + React context
-  utils.js        javob tekshirish, ovoz, sonlarni so'zga aylantirish
-data/
-  p1.json … p8.json   8 qism, 61 dars
-  verbs.json          51 fe'l, 5 zamon
-  texts.json          tinglash uchun matnlar
-public/           manifest, ikonkalar, service worker (offlayn rejim)
+  data.js        bazadan o'qish (getStaticProps uchun)
+  auth.js        NextAuth sozlamalari va admin tekshiruvi
+  revalidate.js  saqlangandan keyin sahifalarni yangilash
+  query.js       useGetQuery / usePostQuery
+  store.js       foydalanuvchi progressi (localStorage)
+  conjugate.js   to'g'ri fe'llarni avto-tuslash
+prisma/
+  schema.prisma  ma'lumotlar modeli
+  seed.js        boshlang'ich ma'lumotlar (data/*.json dan)
 ```
-
-## Yangi dars yoki matn qo'shish
-
-- Dars: `data/pN.json` ga yangi obyekt qo'shing (mavjud darslar namuna sifatida).
-- Matn: `data/texts.json` ga qo'shing. Savol turlari: `names` (ism), `c` + `a` (tanlov), `keys` (kalit so'zli to'liq gap).
 
 ## Eslatma
 
-- Progress brauzerning `localStorage`ida saqlanadi, har bir qurilmada alohida.
-- Ovozni brauzerning fransuzcha ovozi (Web Speech API) o'qiydi. Telefon sozlamalarida fransuzcha ovoz o'rnatilgan bo'lsa, talaffuz yaxshiroq bo'ladi.
-- Mashqlar va izohlar *Grammaire progressive du français A1* mavzulari asosida yangidan yozilgan. Saytni hammaga ochiq qilsangiz, dars sarlavhalaridagi kitob sahifalariga havolalarni va `data/texts.json` dagi ikki matnni (boshqa varaqlardan olingan) o'zingiznikiga almashtirishni tavsiya qilaman.
+Mashqlar va izohlar *Grammaire progressive du français A1* mavzulari asosida yangidan yozilgan. Saytni hammaga ochiq qilsangiz, **Sozlamalar → "Darslarda kitob sahifasini ko'rsatish"** ni o'chiring va `Matnlar` bo'limidagi ikki matnni (boshqa varaqlardan olingan) o'zingiznikiga almashtiring.
