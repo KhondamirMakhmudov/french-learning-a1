@@ -1,49 +1,49 @@
 import { useRouter } from 'next/router';
 import { useState } from 'react';
-import { getServerSession } from 'next-auth/next';
-import { signIn, getProviders } from 'next-auth/react';
-import GitHub from '@mui/icons-material/GitHub';
-import { authOptions } from '@/lib/auth';
+import { signIn } from 'next-auth/react';
+import { adminCount, hasValidSession } from '@/lib/auth';
+import { AuthCard, PasswordInput } from '@/components/admin/auth';
 
 export async function getServerSideProps(ctx) {
-  const s = await getServerSession(ctx.req, ctx.res, authOptions);
-  if (s?.user?.isAdmin) return { redirect: { destination: '/admin', permanent: false } };
-  const providers = await getProviders();
-  return { props: { providers: Object.values(providers || {}).map((p) => ({ id: p.id, name: p.name })) } };
+  if ((await adminCount()) === 0) return { redirect: { destination: '/admin/setup', permanent: false } };
+  if (await hasValidSession(ctx.req, ctx.res)) return { redirect: { destination: '/admin', permanent: false } };
+  return { props: {} };
 }
 
 const ERR = {
-  AccessDenied: "Bu GitHub akkauntga admin panelga kirish ruxsati berilmagan.",
-  CredentialsSignin: "Parol noto'g'ri.",
-  default: 'Kirishda xatolik yuz berdi. Qayta urinib ko\'ring.',
+  CredentialsSignin: "Email yoki parol noto'g'ri.",
+  Locked: "Juda ko'p noto'g'ri urinish. Akkaunt 15 daqiqaga qulflandi.",
+  Blocked: 'Bu akkaunt bloklangan. Bosh admin bilan bog\'laning.',
+  default: "Kirishda xatolik yuz berdi. Qayta urinib ko'ring.",
 };
 
-export default function Login({ providers }) {
-  const { query } = useRouter();
+export default function Login() {
+  const router = useRouter();
+  const [email, setEmail] = useState('');
   const [pw, setPw] = useState('');
-  const hasGitHub = providers.some((p) => p.id === 'github');
-  const hasDev = providers.some((p) => p.id === 'dev');
+  const [busy, setBusy] = useState(false);
+  const [err, setErr] = useState(router.query.error ? ERR[router.query.error] || ERR.default : null);
+  const submit = async (e) => {
+    e.preventDefault();
+    setBusy(true); setErr(null);
+    const r = await signIn('credentials', { email, password: pw, redirect: false });
+    if (r?.ok && !r.error) return router.replace('/admin');
+    setBusy(false);
+    setErr(ERR[r?.error] || ERR.default);
+  };
   return (
-    <div className="min-h-screen grid place-items-center p-4 bg-paper">
-      <div className="card paper w-full max-w-[420px] !p-8 !pl-12">
-        <span className="eyebrow">Fransuz daftari</span>
-        <h1 className="text-[28px] mb-2">Admin panel</h1>
-        <p className="text-mute mb-6">Darslar, matnlar va sayt sozlamalarini boshqarish uchun kiring.</p>
-        {query.error && <div className="fb-bad mb-4">{ERR[query.error] || ERR.default}</div>}
-        {hasGitHub && (
-          <button onClick={() => signIn('github', { callbackUrl: '/admin' })} className="w-full inline-flex items-center justify-center gap-2.5 min-h-[48px] rounded-xl bg-[#24292f] text-white font-semibold hover:brightness-125">
-            <GitHub fontSize="small" /> GitHub bilan kirish
-          </button>
-        )}
-        {hasDev && (
-          <form onSubmit={(e) => { e.preventDefault(); signIn('dev', { password: pw, callbackUrl: '/admin' }); }} className="mt-4 grid gap-2">
-            <span className="text-xs text-mute">Lokal ishlab chiqish rejimi</span>
-            <input type="password" value={pw} onChange={(e) => setPw(e.target.value)} placeholder="Dev parol" aria-label="Dev parol" className="inp !basis-auto" />
-            <button className="btn">Parol bilan kirish</button>
-          </form>
-        )}
-        {!hasGitHub && !hasDev && <div className="fb-warn">Kirish usuli sozlanmagan. <code>.env</code> faylida GITHUB_ID va GITHUB_SECRET ni to'ldiring.</div>}
-      </div>
-    </div>
+    <AuthCard title="Admin panel" sub="Darslar, matnlar va sayt sozlamalarini boshqarish uchun kiring.">
+      {router.query.relogin && !err && <div className="fb-ok mb-4">Parol o'zgartirildi. Yangi parol bilan kiring.</div>}
+      {err && <div className="fb-bad mb-4" role="alert">{err}</div>}
+      <form onSubmit={submit} className="grid gap-3">
+        <label className="grid gap-1.5"><span className="text-sm font-semibold">Email</span>
+          <input type="email" autoComplete="username" required value={email} onChange={(e) => setEmail(e.target.value)} className="inp !basis-auto" autoFocus />
+        </label>
+        <label className="grid gap-1.5"><span className="text-sm font-semibold">Parol</span>
+          <PasswordInput autoComplete="current-password" required value={pw} onChange={(e) => setPw(e.target.value)} />
+        </label>
+        <button className="btn mt-2 min-h-[48px]" disabled={busy}>{busy ? 'Tekshirilmoqda…' : 'Kirish'}</button>
+      </form>
+    </AuthCard>
   );
 }

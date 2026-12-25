@@ -94,3 +94,19 @@ model Attempt {
   @@index([createdAt])
   @@index([lessonId])
 }
+
+// Admin panel foydalanuvchilari (email + parol). Rol: ADMIN (hammasi) yoki EDITOR (faqat kontent).
+model AdminUser {
+  id             String    @id @default(cuid())
+  email          String    @unique
+  name           String
+  passwordHash   String
+  role           String    @default("EDITOR")
+  active         Boolean   @default(true)
+  sessionVersion Int       @default(0) // oshirilsa, eski sessiyalar bekor bo'ladi
+  failedLogins   Int       @default(0)
+  lockedUntil    DateTime?
+  lastLoginAt    DateTime?
+  createdAt      DateTime  @default(now())
+  updatedAt      DateTime  @updatedAt
+}

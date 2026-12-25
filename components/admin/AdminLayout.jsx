@@ -2,13 +2,14 @@
 import Link from 'next/link';
 import { useRouter } from 'next/router';
 import { useEffect, useState } from 'react';
-import { signOut, useSession } from 'next-auth/react';
+import { signOut } from 'next-auth/react';
 import DashboardOutlined from '@mui/icons-material/DashboardOutlined';
 import MenuBookOutlined from '@mui/icons-material/MenuBookOutlined';
 import HearingOutlined from '@mui/icons-material/HearingOutlined';
 import EditOutlined from '@mui/icons-material/EditOutlined';
 import ListAltOutlined from '@mui/icons-material/ListAltOutlined';
 import TuneOutlined from '@mui/icons-material/TuneOutlined';
+import GroupOutlined from '@mui/icons-material/GroupOutlined';
 import OpenInNew from '@mui/icons-material/OpenInNewRounded';
 import Logout from '@mui/icons-material/LogoutRounded';
 import MenuRounded from '@mui/icons-material/MenuRounded';
@@ -21,13 +22,14 @@ const NAV = [
   ['/admin/lessons', 'Darslar', MenuBookOutlined],
   ['/admin/texts', 'Matnlar', HearingOutlined],
   ['/admin/verbs', "Fe'llar", EditOutlined],
-  ['/admin/menu', 'Menyu', ListAltOutlined],
-  ['/admin/settings', 'Sozlamalar', TuneOutlined],
+  ['/admin/menu', 'Menyu', ListAltOutlined, true],
+  ['/admin/settings', 'Sozlamalar', TuneOutlined, true],
+  ['/admin/users', 'Adminlar', GroupOutlined, true],
 ];
+export const ROLE_NAME = { ADMIN: 'Admin', EDITOR: 'Muharrir' };
 
-export default function AdminLayout({ children }) {
+export default function AdminLayout({ me, children }) {
   const router = useRouter();
-  const { data: session } = useSession();
   const [open, setOpen] = useState(false);
   const [dark, setDark] = useState(false);
   useEffect(() => setDark(document.documentElement.classList.contains('dark')), []);
@@ -41,7 +43,7 @@ export default function AdminLayout({ children }) {
         <span className="relative grid place-items-center w-9 h-9 rounded-[10px] bg-bluef text-white font-hand font-bold text-xl overflow-hidden">A1<span className="absolute left-2 inset-y-0 w-0.5 bg-[#ff6b6f]" /></span>
         <span><b className="block font-head leading-tight">Fransuz daftari</b><span className="text-xs text-mute">Admin panel</span></span>
       </Link>
-      {NAV.map(([href, label, Icon]) => (
+      {NAV.filter((n) => !n[3] || me?.role === 'ADMIN').map(([href, label, Icon]) => (
         <Link key={href} href={href} className={`flex items-center gap-3 px-3 min-h-[42px] rounded-xl font-semibold text-[15px] ${active(href) ? 'bg-soft text-blue' : 'text-mute hover:bg-soft hover:text-ink'}`}>
           <Icon fontSize="small" />{label}
         </Link>
@@ -49,11 +51,13 @@ export default function AdminLayout({ children }) {
       <div className="mt-auto pt-4 border-t border-line">
         <a href="/" target="_blank" rel="noreferrer" className="flex items-center gap-3 px-3 min-h-[42px] rounded-xl font-semibold text-[15px] text-mute hover:bg-soft"><OpenInNew fontSize="small" />Saytni ko'rish</a>
         <button onClick={toggleTheme} className="w-full flex items-center gap-3 px-3 min-h-[42px] rounded-xl font-semibold text-[15px] text-mute hover:bg-soft">{dark ? <LightModeOutlined fontSize="small" /> : <DarkModeOutlined fontSize="small" />}{dark ? "Yorug' rejim" : "Qorong'i rejim"}</button>
-        {session?.user && (
-          <div className="flex items-center gap-2.5 px-2 mt-3">
-            {session.user.image ? <img src={session.user.image} alt="" className="w-8 h-8 rounded-full" /> : <span className="w-8 h-8 rounded-full bg-soft grid place-items-center font-bold text-blue">{(session.user.name || 'A')[0]}</span>}
-            <span className="flex-1 min-w-0"><b className="block text-sm truncate">{session.user.name}</b><span className="block text-xs text-mute truncate">@{session.user.login}</span></span>
-            <button title="Chiqish" aria-label="Chiqish" onClick={() => signOut({ callbackUrl: '/admin/login' })} className="w-8 h-8 grid place-items-center rounded-lg text-mute hover:bg-soft"><Logout fontSize="small" /></button>
+        {me && (
+          <div className="flex items-center gap-1 px-1 mt-3">
+            <Link href="/admin/profile" title="Profil va parol" className={`flex-1 min-w-0 flex items-center gap-2.5 p-1.5 rounded-xl hover:bg-soft ${active('/admin/profile') ? 'bg-soft' : ''}`}>
+              <span className="w-8 h-8 shrink-0 rounded-full bg-soft grid place-items-center font-bold text-blue">{(me.name || 'A')[0].toUpperCase()}</span>
+              <span className="min-w-0"><b className="block text-sm truncate">{me.name}</b><span className="block text-xs text-mute truncate">{ROLE_NAME[me.role] || me.role} · {me.email}</span></span>
+            </Link>
+            <button title="Chiqish" aria-label="Chiqish" onClick={() => signOut({ callbackUrl: '/admin/login' })} className="w-8 h-8 shrink-0 grid place-items-center rounded-lg text-mute hover:bg-soft"><Logout fontSize="small" /></button>
           </div>
         )}
       </div>

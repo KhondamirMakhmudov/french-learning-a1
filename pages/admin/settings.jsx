@@ -4,7 +4,7 @@ import { useGetQuery, usePostQuery } from '@/lib/query';
 import { AdminHead } from '@/components/admin/AdminLayout';
 import { Card, Field, Input, SaveBar, Spinner, Switch, Textarea, useEditorGuards, useUi } from '@/components/admin/kit';
 
-export const getServerSideProps = requireAdminPage;
+export const getServerSideProps = requireAdminPage.admin;
 
 const PRESETS = [['#2747d4', '#e0393f'], ['#0f766e', '#f59e0b'], ['#7c3aed', '#ec4899'], ['#1f2937', '#ef4444'], ['#0369a1', '#16a34a']];
 

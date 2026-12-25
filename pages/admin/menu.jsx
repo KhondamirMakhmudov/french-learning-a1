@@ -7,7 +7,7 @@ import { AdminHead } from '@/components/admin/AdminLayout';
 import { ICONS, Icon } from '@/components/icons';
 import { Btn, Card, Grip, IconBtn, Input, Modal, SaveBar, Select, Spinner, Switch, removeAt, setAt, useDragSort, useEditorGuards, useUi } from '@/components/admin/kit';
 
-export const getServerSideProps = requireAdminPage;
+export const getServerSideProps = requireAdminPage.admin;
 
 const ROUTES = [
   ['/', 'Bosh sahifa'], ['/lessons/', 'Darslar'], ['/cards/', 'Kartochkalar'], ['/verbs/', "Fe'llar"], ['/tests/', 'Testlar'],

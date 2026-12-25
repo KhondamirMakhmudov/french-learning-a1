@@ -1,3 +1,4 @@
+import { useRouter } from 'next/router';
 import Link from 'next/link';
 import AddRounded from '@mui/icons-material/AddRounded';
 import { requireAdminPage } from '@/lib/auth';
@@ -43,6 +44,7 @@ function DayChart({ rows }) {
 const pct = (r) => Math.round((r.ok / r.n) * 100);
 
 export default function Dashboard() {
+  const { query } = useRouter();
   const { data, isLoading } = useGetQuery({ key: ['stats'], url: '/api/admin/stats', refetchInterval: 60000 });
   if (isLoading || !data) return <Spinner />;
   const { visitors, attempts, perDay, hardLessons, hardExercises, content } = data;
@@ -51,6 +53,7 @@ export default function Dashboard() {
       <AdminHead title="Boshqaruv paneli" sub="Sayt statistikasi va tezkor amallar. Ma'lumotlar anonim yig'iladi.">
         <Link href="/admin/lessons?new=1" className="inline-flex items-center gap-1.5 rounded-xl font-semibold bg-bluef text-white min-h-[40px] px-4"><AddRounded fontSize="small" />Yangi dars</Link>
       </AdminHead>
+      {query.denied && <div className="fb-warn !mt-0 mb-5">Bu bo'lim faqat admin uchun. Sizning rolingiz: muharrir.</div>}
 
       <div className="grid gap-3 mb-5 grid-cols-2 md:grid-cols-4">
         <Stat label="Bugun" value={visitors.day} sub="faol foydalanuvchi" tone="text-blue" />

@@ -7,11 +7,11 @@ import { revalidate, allPaths } from '@/lib/revalidate';
 
 export default handler({
   async GET(req, res) {
-    if (!(await requireAdminApi(req, res))) return;
+    if (!(await requireAdminApi(req, res, { role: 'ADMIN' }))) return;
     res.json(await getSettings());
   },
   async PUT(req, res) {
-    if (!(await requireAdminApi(req, res))) return;
+    if (!(await requireAdminApi(req, res, { role: 'ADMIN' }))) return;
     const b = req.body || {};
     const keys = Object.keys(DEFAULT_SETTINGS).filter((k) => k in b);
     await prisma.$transaction(keys.map((key) => prisma.setting.upsert({ where: { key }, update: { value: b[key] }, create: { key, value: b[key] } })));
