@@ -2,7 +2,7 @@
 // O'zingizni bloklash/o'chirish/rolini tushirish mumkin emas; kamida bitta faol ADMIN qolishi shart.
 import { prisma } from '@/lib/prisma';
 import { handler, str } from '@/lib/api';
-import { requireAdminApi, hashPassword, normEmail, validEmail, publicUser, MIN_PASSWORD, ROLES } from '@/lib/auth';
+import { requireAdminApi, hashPassword, normUsername, validUsername, publicUser, MIN_PASSWORD, ROLES } from '@/lib/auth';
 
 const otherActiveAdmins = (id) => prisma.adminUser.count({ where: { role: ROLES.ADMIN, active: true, NOT: { id } } });
 
@@ -17,7 +17,7 @@ export default handler({
     const data = {};
     let kick = false;
     if (b.name !== undefined) { if (!str(b.name).trim()) return res.status(400).json({ error: 'Ismni kiriting.' }); data.name = b.name.trim(); }
-    if (b.email !== undefined) { const email = normEmail(b.email); if (!validEmail(email)) return res.status(400).json({ error: "Email noto'g'ri." }); data.email = email; }
+    if (b.username !== undefined) { const username = normUsername(b.username); if (!validUsername(username)) return res.status(400).json({ error: "Login noto'g'ri: 3–32 belgi, lotin harflari, raqamlar, . _ -" }); data.username = username; }
     if (b.role !== undefined) {
       const role = b.role === ROLES.ADMIN ? ROLES.ADMIN : ROLES.EDITOR;
       if (role !== u.role) {

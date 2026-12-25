@@ -3,7 +3,7 @@ import { useState } from 'react';
 import AddRounded from '@mui/icons-material/PersonAddAlt1Rounded';
 import LockClock from '@mui/icons-material/LockClockOutlined';
 import { requireAdminPage } from '@/lib/auth';
-import { MIN_PASSWORD } from '@/lib/authShared';
+import { MIN_PASSWORD, USERNAME_HINT } from '@/lib/authShared';
 import { useGetQuery, usePostQuery } from '@/lib/query';
 import { AdminHead, ROLE_NAME } from '@/components/admin/AdminLayout';
 import { Btn, Card, Field, Input, Modal, Select, Spinner, Switch, useUi } from '@/components/admin/kit';
@@ -26,12 +26,12 @@ function UserForm({ user, me, onClose }) {
   const { toast, ask } = useUi();
   const isNew = !user.id;
   const isMe = user.id === me.id;
-  const [f, setF] = useState({ name: user.name || '', email: user.email || '', role: user.role || 'EDITOR', active: user.active ?? true, password: '' });
+  const [f, setF] = useState({ name: user.name || '', username: user.username || '', role: user.role || 'EDITOR', active: user.active ?? true, password: '' });
   const mut = usePostQuery({ invalidate: [['users']] });
   const set = (k) => (e) => setF({ ...f, [k]: e.target.value });
   const save = () => {
     if (isNew && f.password.length < MIN_PASSWORD) return toast(`Parol kamida ${MIN_PASSWORD} belgi bo'lsin`, 'err');
-    const body = { name: f.name, email: f.email, role: f.role, active: f.active };
+    const body = { name: f.name, username: f.username, role: f.role, active: f.active };
     if (f.password) body.password = f.password;
     mut.mutate(
       { url: isNew ? '/api/admin/users' : `/api/admin/users/${user.id}`, method: isNew ? 'POST' : 'PUT', body },
@@ -39,7 +39,7 @@ function UserForm({ user, me, onClose }) {
     );
   };
   const remove = async () => {
-    if (!(await ask({ title: "Foydalanuvchini o'chirish", text: `${user.name} (${user.email}) butunlay o'chiriladi.`, danger: true, ok: "O'chirish" }))) return;
+    if (!(await ask({ title: "Foydalanuvchini o'chirish", text: `${user.name} (@${user.username}) butunlay o'chiriladi.`, danger: true, ok: "O'chirish" }))) return;
     mut.mutate({ url: `/api/admin/users/${user.id}`, method: 'DELETE' }, { onSuccess: () => { toast("O'chirildi"); onClose(); }, onError: (e) => toast(e.message, 'err') });
   };
   const unlock = () => mut.mutate({ url: `/api/admin/users/${user.id}`, method: 'PUT', body: { unlock: true } }, { onSuccess: () => { toast('Qulf ochildi'); onClose(); } });
@@ -47,7 +47,7 @@ function UserForm({ user, me, onClose }) {
     <Modal title={isNew ? 'Yangi foydalanuvchi' : user.name} onClose={onClose} width={520}>
       <div className="grid gap-4">
         <Field label="Ism"><Input value={f.name} onChange={set('name')} autoFocus={isNew} /></Field>
-        <Field label="Email (kirish uchun)"><Input type="email" value={f.email} onChange={set('email')} /></Field>
+        <Field label="Login" hint={USERNAME_HINT}><Input value={f.username} onChange={set('username')} autoCapitalize="none" spellCheck={false} placeholder="masalan: aziza" /></Field>
         <Field label="Rol" hint={isMe ? "O'zingizning rolingizni o'zgartira olmaysiz." : ROLE_HINT[f.role]}>
           <Select value={f.role} onChange={set('role')} disabled={isMe}>
             <option value="EDITOR">Muharrir</option>
@@ -104,7 +104,7 @@ export default function Users({ me }) {
                     <td className="p-2">
                       <div className="flex items-center gap-2.5">
                         <span className="w-8 h-8 shrink-0 rounded-full bg-soft grid place-items-center font-bold text-blue">{u.name[0].toUpperCase()}</span>
-                        <span className="min-w-0"><b className="block truncate">{u.name}{u.id === me.id && <span className="text-mute font-normal"> (siz)</span>}</b><span className="block text-xs text-mute truncate">{u.email}</span></span>
+                        <span className="min-w-0"><b className="block truncate">{u.name}{u.id === me.id && <span className="text-mute font-normal"> (siz)</span>}</b><span className="block text-xs text-mute truncate">@{u.username}</span></span>
                       </div>
                     </td>
                     <td className="p-2"><span className={`text-xs font-semibold rounded-full px-2.5 py-1 ${u.role === 'ADMIN' ? 'bg-bluef text-white' : 'bg-soft text-blue'}`}>{ROLE_NAME[u.role]}</span></td>

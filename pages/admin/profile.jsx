@@ -31,7 +31,7 @@ export default function Profile({ me }) {
   };
   return (
     <div className="max-w-[640px]">
-      <AdminHead title="Profilim" sub={`${me.email} · ${ROLE_NAME[me.role]}`} />
+      <AdminHead title="Profilim" sub={`@${me.username} · ${ROLE_NAME[me.role]}`} />
       <Card title="Ism" className="mb-5">
         <div className="flex gap-2 items-end">
           <Field label="Panelda ko'rinadigan ism" className="flex-1"><Input value={name} onChange={(e) => setName(e.target.value)} /></Field>

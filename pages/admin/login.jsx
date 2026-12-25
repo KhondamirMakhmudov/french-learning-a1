@@ -11,7 +11,7 @@ export async function getServerSideProps(ctx) {
 }
 
 const ERR = {
-  CredentialsSignin: "Email yoki parol noto'g'ri.",
+  CredentialsSignin: "Login yoki parol noto'g'ri.",
   Locked: "Juda ko'p noto'g'ri urinish. Akkaunt 15 daqiqaga qulflandi.",
   Blocked: 'Bu akkaunt bloklangan. Bosh admin bilan bog\'laning.',
   default: "Kirishda xatolik yuz berdi. Qayta urinib ko'ring.",
@@ -19,14 +19,14 @@ const ERR = {
 
 export default function Login() {
   const router = useRouter();
-  const [email, setEmail] = useState('');
+  const [username, setUsername] = useState('');
   const [pw, setPw] = useState('');
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState(router.query.error ? ERR[router.query.error] || ERR.default : null);
   const submit = async (e) => {
     e.preventDefault();
     setBusy(true); setErr(null);
-    const r = await signIn('credentials', { email, password: pw, redirect: false });
+    const r = await signIn('credentials', { username, password: pw, redirect: false });
     if (r?.ok && !r.error) return router.replace('/admin');
     setBusy(false);
     setErr(ERR[r?.error] || ERR.default);
@@ -36,8 +36,8 @@ export default function Login() {
       {router.query.relogin && !err && <div className="fb-ok mb-4">Parol o'zgartirildi. Yangi parol bilan kiring.</div>}
       {err && <div className="fb-bad mb-4" role="alert">{err}</div>}
       <form onSubmit={submit} className="grid gap-3">
-        <label className="grid gap-1.5"><span className="text-sm font-semibold">Email</span>
-          <input type="email" autoComplete="username" required value={email} onChange={(e) => setEmail(e.target.value)} className="inp !basis-auto" autoFocus />
+        <label className="grid gap-1.5"><span className="text-sm font-semibold">Login</span>
+          <input name="username" autoComplete="username" autoCapitalize="none" spellCheck={false} required value={username} onChange={(e) => setUsername(e.target.value)} className="inp !basis-auto" autoFocus />
         </label>
         <label className="grid gap-1.5"><span className="text-sm font-semibold">Parol</span>
           <PasswordInput autoComplete="current-password" required value={pw} onChange={(e) => setPw(e.target.value)} />

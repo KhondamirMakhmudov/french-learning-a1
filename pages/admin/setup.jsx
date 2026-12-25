@@ -3,6 +3,7 @@ import { useRouter } from 'next/router';
 import { useState } from 'react';
 import { signIn } from 'next-auth/react';
 import { adminCount, MIN_PASSWORD } from '@/lib/auth';
+import { USERNAME_RE, USERNAME_HINT } from '@/lib/authShared';
 import { AuthCard, PasswordInput } from '@/components/admin/auth';
 
 export async function getServerSideProps() {
@@ -12,19 +13,20 @@ export async function getServerSideProps() {
 
 export default function Setup({ min }) {
   const router = useRouter();
-  const [f, setF] = useState({ key: '', name: '', email: '', password: '', password2: '' });
+  const [f, setF] = useState({ key: '', name: '', username: '', password: '', password2: '' });
   const [err, setErr] = useState(null);
   const [busy, setBusy] = useState(false);
   const set = (k) => (e) => setF({ ...f, [k]: e.target.value });
   const submit = async (e) => {
     e.preventDefault();
+    if (!USERNAME_RE.test(f.username.trim().toLowerCase())) return setErr(`Login: ${USERNAME_HINT}.`);
     if (f.password.length < min) return setErr(`Parol kamida ${min} belgi bo'lsin.`);
     if (f.password !== f.password2) return setErr('Parollar bir xil emas.');
     setBusy(true); setErr(null);
     const r = await fetch('/api/admin/setup', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(f) });
     const d = await r.json().catch(() => ({}));
     if (!r.ok) { setBusy(false); return setErr(d.error || 'Xatolik'); }
-    const s = await signIn('credentials', { email: f.email, password: f.password, redirect: false });
+    const s = await signIn('credentials', { username: f.username, password: f.password, redirect: false });
     router.replace(s?.ok ? '/admin' : '/admin/login');
   };
   return (
@@ -38,8 +40,9 @@ export default function Setup({ min }) {
         <label className="grid gap-1.5"><span className="text-sm font-semibold">Ismingiz</span>
           <input required value={f.name} onChange={set('name')} className="inp !basis-auto" autoComplete="name" />
         </label>
-        <label className="grid gap-1.5"><span className="text-sm font-semibold">Email</span>
-          <input type="email" required value={f.email} onChange={set('email')} className="inp !basis-auto" autoComplete="username" />
+        <label className="grid gap-1.5"><span className="text-sm font-semibold">Login</span>
+          <input required value={f.username} onChange={set('username')} className="inp !basis-auto" autoComplete="username" autoCapitalize="none" spellCheck={false} placeholder="masalan: khondamir" />
+          <span className="text-xs text-mute">{USERNAME_HINT}</span>
         </label>
         <label className="grid gap-1.5"><span className="text-sm font-semibold">Parol <span className="text-mute font-normal">(kamida {min} belgi)</span></span>
           <PasswordInput required value={f.password} onChange={set('password')} autoComplete="new-password" />

@@ -6,7 +6,7 @@ Fransuz tili A1 grammatikasi uchun o'quv ilovasi va uning admin paneli.
 
 **Admin panel (`/admin`):** darslar (qoida bloklari, lug'at, mashqlar, jonli ko'rinish), matnlar, fe'llar (avto-tuslash), menyu, sozlamalar (nom, ranglar) va statistika. Saqlangan o'zgarish saytda darhol ko'rinadi.
 
-**Stek:** Next.js 14 (Pages Router), JavaScript (JSX), Tailwind CSS, MUI ikonkalar, PostgreSQL + Prisma 7, NextAuth (email + parol), React Query.
+**Stek:** Next.js 14 (Pages Router), JavaScript (JSX), Tailwind CSS, MUI ikonkalar, PostgreSQL + Prisma 7, NextAuth (login + parol), React Query.
 
 ---
 
@@ -14,7 +14,7 @@ Fransuz tili A1 grammatikasi uchun o'quv ilovasi va uning admin paneli.
 
 - Ochiq sahifalar **statik** (ISR): tez ochiladi, har birini serverda qayta hisoblash shart emas.
 - Admin "Saqlash" ni bosganda API bazaga yozadi va tegishli sahifalarni darhol qayta yaratadi (`res.revalidate`).
-- Admin panelga email + parol bilan kiriladi. Parollar bcrypt bilan saqlanadi, 5 ta noto'g'ri urinishdan keyin akkaunt 15 daqiqaga qulflanadi.
+- Admin panelga login + parol bilan kiriladi. Parollar bcrypt bilan saqlanadi, 5 ta noto'g'ri urinishdan keyin akkaunt 15 daqiqaga qulflanadi.
 - **Adminlar** sahifasida foydalanuvchi qo'shasiz, rol berasiz (*Admin*: hammasi; *Muharrir*: faqat kontent), bloklaysiz, parolini tiklaysiz. Bloklangan yoki paroli o'zgargan foydalanuvchining sessiyasi darhol yopiladi.
 - Foydalanuvchi progressi brauzerda (`localStorage`) saqlanadi. Statistika uchun faqat anonim id va javoblar yoziladi.
 
@@ -44,7 +44,7 @@ Hech narsa qilish shart emas: har bir Vercel build'ida `prisma db push` jadvalla
 
 ### 4. Deploy va birinchi admin
 
-**Deployments → Redeploy** (yoki shunchaki `git push`). Keyin `https://sizning-domen.vercel.app/admin` ni oching: hali admin yo'q bo'lgani uchun **Bosh admin yaratish** sahifasi chiqadi. "Sozlash kaliti" maydoniga `NEXTAUTH_SECRET` qiymatini, keyin ismingiz, email va parolni kiriting. Bu sahifa faqat bir marta ishlaydi.
+**Deployments → Redeploy** (yoki shunchaki `git push`). Keyin `https://sizning-domen.vercel.app/admin` ni oching: hali admin yo'q bo'lgani uchun **Bosh admin yaratish** sahifasi chiqadi. "Sozlash kaliti" maydoniga `NEXTAUTH_SECRET` qiymatini, keyin ismingiz, login va parolni kiriting. Bu sahifa faqat bir marta ishlaydi.
 
 ---
 
@@ -70,7 +70,7 @@ components/
   admin/AdminLayout, kit, AdminShell   admin panel
 lib/
   data.js        bazadan o'qish (getStaticProps uchun)
-  auth.js        NextAuth (email + parol), qulflash, rollar va admin tekshiruvi
+  auth.js        NextAuth (login + parol), qulflash, rollar va admin tekshiruvi
   revalidate.js  saqlangandan keyin sahifalarni yangilash
   query.js       useGetQuery / usePostQuery
   store.js       foydalanuvchi progressi (localStorage)

@@ -55,7 +55,7 @@ export default function AdminLayout({ me, children }) {
           <div className="flex items-center gap-1 px-1 mt-3">
             <Link href="/admin/profile" title="Profil va parol" className={`flex-1 min-w-0 flex items-center gap-2.5 p-1.5 rounded-xl hover:bg-soft ${active('/admin/profile') ? 'bg-soft' : ''}`}>
               <span className="w-8 h-8 shrink-0 rounded-full bg-soft grid place-items-center font-bold text-blue">{(me.name || 'A')[0].toUpperCase()}</span>
-              <span className="min-w-0"><b className="block text-sm truncate">{me.name}</b><span className="block text-xs text-mute truncate">{ROLE_NAME[me.role] || me.role} · {me.email}</span></span>
+              <span className="min-w-0"><b className="block text-sm truncate">{me.name}</b><span className="block text-xs text-mute truncate">{ROLE_NAME[me.role] || me.role} · @{me.username}</span></span>
             </Link>
             <button title="Chiqish" aria-label="Chiqish" onClick={() => signOut({ callbackUrl: '/admin/login' })} className="w-8 h-8 shrink-0 grid place-items-center rounded-lg text-mute hover:bg-soft"><Logout fontSize="small" /></button>
           </div>

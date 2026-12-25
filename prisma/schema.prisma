@@ -95,10 +95,11 @@ model Attempt {
   @@index([lessonId])
 }
 
-// Admin panel foydalanuvchilari (email + parol). Rol: ADMIN (hammasi) yoki EDITOR (faqat kontent).
+// Admin panel foydalanuvchilari (login + parol). Rol: ADMIN (hammasi) yoki EDITOR (faqat kontent).
 model AdminUser {
   id             String    @id @default(cuid())
-  email          String    @unique
+  // Bazadagi ustun nomi "email" qoldirildi (oldingi versiya bilan mos), ilovada login sifatida ishlatiladi
+  username       String    @unique @map("email")
   name           String
   passwordHash   String
   role           String    @default("EDITOR")
