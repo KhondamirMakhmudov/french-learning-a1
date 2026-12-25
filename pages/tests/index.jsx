@@ -4,10 +4,12 @@ import ShuffleRounded from '@mui/icons-material/ShuffleRounded';
 import { getParts, withSite } from '@/lib/data';
 import { useStore } from '@/lib/store';
 import { PageHead } from '@/components/ui';
+import { gated } from '@/lib/gate';
 
-export async function getStaticProps() {
+async function load() {
   return withSite({ parts: await getParts() });
 }
+export const getServerSideProps = (ctx) => gated(ctx, load);
 
 export default function Tests({ parts }) {
   const { st, isWrong } = useStore();

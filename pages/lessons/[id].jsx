@@ -3,27 +3,27 @@ import Head from 'next/head';
 import { useEffect, useState } from 'react';
 import ArrowForward from '@mui/icons-material/ArrowForwardRounded';
 import { allLessons, withSite } from '@/lib/data';
-import { useStore } from '@/lib/store';
+import { useStore, useAccount } from '@/lib/store';
 import { sayList } from '@/lib/utils';
 import { ExerciseList, Play, RuleBlocks } from '@/components/ui';
+import { gated } from '@/lib/gate';
 
-export async function getStaticPaths() {
-  return { paths: (await allLessons()).map((l) => ({ params: { id: l.id } })), fallback: 'blocking' };
-}
 
 // Faqat shu darsning ma'lumoti sahifaga qo'shiladi
-export async function getStaticProps({ params }) {
+async function load({ params }) {
   const all = await allLessons();
   const i = all.findIndex((l) => l.id === params.id);
-  if (i < 0) return { notFound: true, revalidate: 60 };
+  if (i < 0) return { notFound: true };
   const l = all[i];
   const nav = (x) => (x ? { id: x.id, s: x.s } : null);
   return withSite({
     lesson: { ...l, items: l.x.map((x) => ({ id: x.id, x, lid: l.id, ls: l.s })) },
     prev: nav(all[i - 1]),
     next: nav(all[i + 1]),
+    index: i,
   });
 }
+export const getServerSideProps = (ctx) => gated(ctx, load, { lessonId: ctx.params.id });
 
 function Vocab({ list }) {
   const { st, update } = useStore();
@@ -60,8 +60,12 @@ function Vocab({ list }) {
   );
 }
 
-export default function Lesson({ lesson: l, prev, next, site }) {
+export default function Lesson({ lesson: l, prev, next, index, site }) {
   const { st, update } = useStore();
+  const { account } = useAccount();
+  const S = site.settings;
+  // Mehmon ochiq darsda: keyingi dars yopiq bo'lsa, ro'yxatdan o'tishni taklif qilamiz
+  const nextLocked = S.requireLogin && account === null && next && index + 1 >= (Number(S.freeLessons) || 0);
   const [tab, setTab] = useState('r');
   useEffect(() => { setTab('r'); update((n) => { n.last = { v: l.id, t: Date.now() }; }); }, [l.id]); // eslint-disable-line
   const doneN = l.items.filter((it) => st.done[it.id]).length;
@@ -95,7 +99,15 @@ export default function Lesson({ lesson: l, prev, next, site }) {
       {tab === 'r' && <RuleBlocks rule={l.rule || []} />}
       {tab === 'v' && <Vocab list={l.v || []} />}
       {tab === 'x' && <ExerciseList key={l.id} items={l.items} />}
-      {next && (
+      {nextLocked ? (
+        <div className="card paper mt-[18px] flex flex-wrap items-center gap-4 justify-between">
+          <div>
+            <b className="font-hand font-bold text-[22px] text-red">Davom etamizmi?</b>
+            <p className="text-[15px]">Keyingi dars, <b>{next.s}</b>, va qolgan barcha darslar bepul akkaunt bilan ochiladi. Progressingiz ham saqlanadi.</p>
+          </div>
+          <Link className="btn" href={`/kirish/?tab=register&next=${encodeURIComponent(`/lessons/${next.id}/`)}`}>Bepul ro'yxatdan o'tish <ArrowForward fontSize="small" /></Link>
+        </div>
+      ) : next && (
         <div className="mt-[18px] text-right">
           <Link className="btn-ghost" href={`/lessons/${next.id}/`}>Keyingi dars: {next.s} <ArrowForward fontSize="small" /></Link>
         </div>

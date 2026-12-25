@@ -1,7 +1,7 @@
 import { Html, Head, Main, NextScript } from 'next/document';
 
 // Sahifa ochilishidan oldin rejimni (yorug'/qorong'i) qo'yamiz, shunda ekran "miltillamaydi"
-const themeScript = `try{var t=localStorage.getItem('fga-theme');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('dark')}catch(e){}`;
+const themeScript = `try{var t=localStorage.getItem('fga-theme');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('dark');if(localStorage.getItem('fga-acct'))document.documentElement.classList.add('acct')}catch(e){}`;
 
 export default function Document() {
   return (

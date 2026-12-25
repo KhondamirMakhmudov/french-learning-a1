@@ -111,3 +111,25 @@ model AdminUser {
   createdAt      DateTime  @default(now())
   updatedAt      DateTime  @updatedAt
 }
+
+// O'quvchi akkauntlari (ixtiyoriy). Progress bitta JSON'da, admin ro'yxati uchun qisqa ko'rsatkichlar alohida.
+model Learner {
+  id             String    @id @default(cuid())
+  username       String    @unique
+  name           String
+  passwordHash   String
+  active         Boolean   @default(true)
+  sessionVersion Int       @default(0)
+  failedLogins   Int       @default(0)
+  lockedUntil    DateTime?
+  progress       Json      @default("{}")
+  doneCount      Int       @default(0)
+  wrongCount     Int       @default(0)
+  activeDays     Int       @default(0)
+  lastActiveAt   DateTime?
+  lastLoginAt    DateTime?
+  createdAt      DateTime  @default(now())
+  updatedAt      DateTime  @updatedAt
+
+  @@index([lastActiveAt])
+}

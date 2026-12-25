@@ -2,10 +2,12 @@ import { useEffect, useState } from 'react';
 import { allExercises, withSite } from '@/lib/data';
 import { useStore } from '@/lib/store';
 import { ExerciseList, PageHead } from '@/components/ui';
+import { gated } from '@/lib/gate';
 
-export async function getStaticProps() {
+async function load() {
   return withSite({ items: await allExercises() });
 }
+export const getServerSideProps = (ctx) => gated(ctx, load);
 
 export default function Mistakes({ items }) {
   const { st, ready, isWrong } = useStore();

@@ -3,10 +3,12 @@ import { texts as loadTexts, withSite } from '@/lib/data';
 import { useStore, bump } from '@/lib/store';
 import { plain, say, sayList } from '@/lib/utils';
 import { Play, PageHead } from '@/components/ui';
+import { gated } from '@/lib/gate';
 
-export async function getStaticProps() {
+async function load() {
   return withSite({ texts: await loadTexts() });
 }
+export const getServerSideProps = (ctx) => gated(ctx, load);
 
 // Savol: ism(lar), variant tanlash yoki kalit so'zli to'liq gap
 function Question({ q, index, names: known }) {

@@ -3,11 +3,13 @@ import { getParts, vocab, withSite } from '@/lib/data';
 import { useStore, bump, DAYMS } from '@/lib/store';
 import { say, shuffle } from '@/lib/utils';
 import { Bar, PageHead } from '@/components/ui';
+import { gated } from '@/lib/gate';
 
-export async function getStaticProps() {
+async function load() {
   const [words, parts] = await Promise.all([vocab(), getParts()]);
   return withSite({ words, parts });
 }
+export const getServerSideProps = (ctx) => gated(ctx, load);
 
 // Takrorlash oraliqlari (kun): bilgan sayin so'z kamroq qaytadi
 const IV = [0, 1, 3, 7, 14, 30, 60];

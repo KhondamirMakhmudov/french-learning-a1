@@ -310,7 +310,7 @@ export default function LessonEditor() {
     if (!dirty || save.isPending) return;
     const wasPublished = JSON.parse(snap).published;
     save.mutate({ url: `/api/admin/lessons/${id}`, method: 'PUT', body: { ...form, publishedChanged: wasPublished !== form.published } }, {
-      onSuccess: (r) => { const f = pick(r.lesson); setForm(f); setSnap(JSON.stringify(f)); toast(`Saqlandi. Saytda yangilandi (${r.revalidated} sahifa).`); },
+      onSuccess: (r) => { const f = pick(r.lesson); setForm(f); setSnap(JSON.stringify(f)); toast("Saqlandi. Saytda darhol ko'rinadi."); },
       onError: (e) => toast(e.message, 'err'),
     });
   }, [dirty, form, id, snap, save, toast]);

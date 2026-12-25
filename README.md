@@ -4,7 +4,9 @@ Fransuz tili A1 grammatikasi uchun o'quv ilovasi va uning admin paneli.
 
 **Sayt:** o'zbekcha qoidalar, ovozli lug'at, avtomatik tekshiriladigan mashqlar, kartochkalar, fe'l trenajyori, nazorat testlari, matn tinglash, sonlar, qidiruv, kunlik maqsad. Offlayn ishlaydi, telefonga o'rnatish mumkin.
 
-**Admin panel (`/admin`):** darslar (qoida bloklari, lug'at, mashqlar, jonli ko'rinish), matnlar, fe'llar (avto-tuslash), menyu, sozlamalar (nom, ranglar) va statistika. Saqlangan o'zgarish saytda darhol ko'rinadi.
+**O'quvchi akkauntlari:** kirmagan mehmon bosh sahifada tanishtiruv (landing) ko'radi. Birinchi 2 ta dars hammaga ochiq, qolganlari uchun bepul ro'yxatdan o'tish (ism, login, parol) kerak. Progress bazada saqlanadi va telefon/kompyuter o'rtasida avtomatik sinxronlanadi. Ochiq darslar soni va login talabini **Sozlamalar** dan o'zgartirish mumkin.
+
+**Admin panel (`/admin`):** darslar (qoida bloklari, lug'at, mashqlar, jonli ko'rinish), o'quvchilar (progress, bloklash, parolni tiklash), matnlar, fe'llar (avto-tuslash), menyu, sozlamalar (nom, ranglar) va statistika. Saqlangan o'zgarish saytda darhol ko'rinadi.
 
 **Stek:** Next.js 14 (Pages Router), JavaScript (JSX), Tailwind CSS, MUI ikonkalar, PostgreSQL + Prisma 7, NextAuth (login + parol), React Query.
 

@@ -4,10 +4,12 @@ import { verbs as loadVerbs, withSite } from '@/lib/data';
 import { useStore, bump } from '@/lib/store';
 import { check, norm, say } from '@/lib/utils';
 import { PageHead } from '@/components/ui';
+import { gated } from '@/lib/gate';
 
-export async function getStaticProps() {
+async function load() {
   return withSite({ verbs: await loadVerbs() });
 }
+export const getServerSideProps = (ctx) => gated(ctx, load);
 
 const TN = { pr: 'Hozirgi (présent)', pc: "O'tgan (passé composé)", im: "O'tgan davomli (imparfait)", fp: 'Yaqin kelasi (futur proche)', fu: 'Kelasi (futur simple)' };
 const GN = { er: '-er', ir: '-ir (finir)', irr: "Noto'g'ri" };

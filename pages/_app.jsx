@@ -22,7 +22,7 @@ export default function App({ Component, pageProps: { session, ...pageProps } })
 
   if (router.pathname.startsWith('/admin')) {
     return (
-      <StoreProvider>
+      <StoreProvider sync={false}>
         <AdminShell session={session} me={pageProps.me} bare={['/admin/login', '/admin/setup'].includes(router.pathname)}>
           <Component {...pageProps} />
         </AdminShell>

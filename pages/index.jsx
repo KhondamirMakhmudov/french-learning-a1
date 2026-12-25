@@ -7,7 +7,8 @@ import ErrorOutlineOutlined from '@mui/icons-material/ErrorOutlineOutlined';
 import HearingOutlined from '@mui/icons-material/HearingOutlined';
 import TagOutlined from '@mui/icons-material/TagOutlined';
 import { getParts, lessonMeta, vocab, verbs, withSite } from '@/lib/data';
-import { useStore } from '@/lib/store';
+import { useStore, useAccount } from '@/lib/store';
+import Landing from '@/components/Landing';
 import { Bar, Ring } from '@/components/ui';
 
 export async function getStaticProps() {
@@ -18,6 +19,9 @@ export async function getStaticProps() {
 export default function Home({ lessons, parts, vocabKeys, verbCount, site }) {
   const S = site.settings;
   const { st, update, goal, todayCount, streak, isWrong } = useStore();
+  const { account } = useAccount();
+  // Kirmagan mehmon: tanishtiruv sahifasi (login talab qilinmasa, hamma uchun oddiy bosh sahifa)
+  if (S.requireLogin && !account) return <Landing lessons={lessons} parts={parts} vocabCount={vocabKeys.length} verbCount={verbCount} site={site} />;
   const doneIn = (l) => l.ids.filter((id) => st.done[id]).length;
   const pct = (l) => (l.ids.length ? Math.round((doneIn(l) / l.ids.length) * 100) : 0);
   const last = lessons.find((l) => l.id === st.last?.v);

@@ -5,16 +5,15 @@ import { useStore, bump } from '@/lib/store';
 import { check, shuffle } from '@/lib/utils';
 import { trackAttempt } from '@/lib/track';
 import { Bar, Md } from '@/components/ui';
+import { gated } from '@/lib/gate';
 
-export async function getStaticPaths() {
-  return { paths: (await getParts()).map((p) => ({ params: { part: String(p.n) } })), fallback: 'blocking' };
-}
-export async function getStaticProps({ params }) {
+async function load({ params }) {
   const n = Number(params.part);
   const part = (await getParts()).find((p) => p.n === n);
-  if (!part) return { notFound: true, revalidate: 60 };
+  if (!part) return { notFound: true };
   return withSite({ part, items: await allExercises((l) => l.part === n) });
 }
+export const getServerSideProps = (ctx) => gated(ctx, load);
 
 export default function Bilan({ part, items }) {
   const { update } = useStore();

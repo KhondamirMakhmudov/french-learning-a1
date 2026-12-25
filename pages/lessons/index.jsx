@@ -3,7 +3,8 @@ import { useRouter } from 'next/router';
 import { useEffect, useState } from 'react';
 import ExpandMore from '@mui/icons-material/ExpandMoreRounded';
 import { getParts, lessonMeta, withSite } from '@/lib/data';
-import { useStore } from '@/lib/store';
+import { useStore, useAccount } from '@/lib/store';
+import LockOutlined from '@mui/icons-material/LockOutlined';
 import { Bar, PageHead } from '@/components/ui';
 
 export async function getStaticProps() {
@@ -11,8 +12,11 @@ export async function getStaticProps() {
   return withSite({ lessons, parts });
 }
 
-export default function Lessons({ lessons, parts }) {
+export default function Lessons({ lessons, parts, site }) {
   const { st } = useStore();
+  const { account } = useAccount();
+  const S = site.settings;
+  const locked = (l) => S.requireLogin && account === null && lessons.indexOf(l) >= (Number(S.freeLessons) || 0);
   const router = useRouter();
   const pct = (l) => (l.ids.length ? Math.round((l.ids.filter((id) => st.done[id]).length / l.ids.length) * 100) : 0);
   const [open, setOpen] = useState(0);
@@ -56,7 +60,8 @@ export default function Lessons({ lessons, parts }) {
                       className="grid grid-cols-[36px_minmax(0,1fr)_46px] gap-3 items-center px-4 pl-5 py-2.5 border-b border-line last:border-0 hover:bg-soft">
                       <span className={`w-8 h-8 rounded-full border-2 grid place-items-center text-[13px] font-bold ${c === 100 ? 'bg-ok border-ok text-white' : c ? 'border-blue text-blue' : 'border-line text-mute'}`}>{c === 100 ? '✓' : l.id}</span>
                       <span><span className="block font-semibold leading-tight">{l.s}</span><span className="block text-mute text-[13px] italic leading-tight mt-0.5">{l.t}</span></span>
-                      <span className={`text-[13px] font-bold text-right ${c === 100 ? 'text-ok' : 'text-mute'}`}>{c}%</span>
+                      {locked(l) ? <span className="text-right text-mute" title="Kirish kerak"><LockOutlined sx={{ fontSize: 18 }} /></span>
+                        : <span className={`text-[13px] font-bold text-right ${c === 100 ? 'text-ok' : 'text-mute'}`}>{c}%</span>}
                     </Link>
                   );
                 })}

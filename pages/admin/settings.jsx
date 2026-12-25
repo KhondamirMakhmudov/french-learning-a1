@@ -57,6 +57,17 @@ export default function AdminSettings() {
               <Switch checked={!!f.showBookPages} onChange={(v) => set({ showBookPages: v })} label="Darslarda kitob sahifasini ko'rsatish" />
             </div>
           </Card>
+          <Card title="O'quvchi akkauntlari">
+            <div className="grid gap-4">
+              <Switch checked={!!f.requireLogin} onChange={(v) => set({ requireLogin: v })} label={f.requireLogin ? "Darslar uchun ro'yxatdan o'tish talab qilinadi" : 'Hamma narsa hammaga ochiq'} />
+              {f.requireLogin && (
+                <Field label="Hammaga ochiq darslar soni" hint="Shuncha birinchi dars kirmasdan ham ochiladi. Qolganlari, kartochkalar, fe'llar, testlar va matnlar uchun kirish kerak.">
+                  <Input type="number" min={0} max={61} value={f.freeLessons ?? 2} onChange={(e) => set({ freeLessons: Math.max(0, parseInt(e.target.value, 10) || 0) })} className="max-w-[140px]" />
+                </Field>
+              )}
+              <p className="text-sm text-mute">Ro'yxatdan o'tgan o'quvchining progressi bazada saqlanadi: telefonda boshlagan darsini kompyuterda davom ettiradi.</p>
+            </div>
+          </Card>
           <Card title="Ranglar">
             <div className="flex gap-6 flex-wrap">
               <ColorField label="Asosiy rang" value={f.primaryColor} onChange={(v) => set({ primaryColor: v })} />

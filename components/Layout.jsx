@@ -6,7 +6,11 @@ import SearchOutlined from '@mui/icons-material/SearchOutlined';
 import ErrorOutlineOutlined from '@mui/icons-material/ErrorOutlineOutlined';
 import DarkModeOutlined from '@mui/icons-material/DarkModeOutlined';
 import LightModeOutlined from '@mui/icons-material/LightModeOutlined';
-import { useStore } from '@/lib/store';
+import { useStore, useAccount } from '@/lib/store';
+import PersonOutline from '@mui/icons-material/PersonOutlineRounded';
+import CloudDone from '@mui/icons-material/CloudDoneOutlined';
+import CloudSync from '@mui/icons-material/CloudSyncOutlined';
+import CloudOff from '@mui/icons-material/CloudOffOutlined';
 import { trackVisit } from '@/lib/track';
 import { Icon } from './icons';
 import { Bar } from './ui';
@@ -53,6 +57,7 @@ const Logo = ({ text }) => (
 export default function Layout({ site = FALLBACK, children }) {
   const router = useRouter();
   const { goal, todayCount, streak, st, isWrong } = useStore();
+  const { account, syncState } = useAccount();
   const [dark, toggleTheme] = useTheme();
   const [q, setQ] = useState('');
   const { settings, nav } = site;
@@ -65,6 +70,29 @@ export default function Layout({ site = FALLBACK, children }) {
   const onSearch = (v) => { setQ(v); router.replace({ pathname: '/search/', query: v ? { q: v } : {} }, undefined, { shallow: router.pathname === '/search' }); };
 
   const colors = `:root{--bluef:${rgb(settings.primaryColor)};--blue:${rgb(settings.primaryColor)};--red:${rgb(settings.accentColor)}}.dark{--bluef:${rgb(settings.primaryColor)};--blue:${rgb(settings.primaryColor, 0.45)};--red:${rgb(settings.accentColor, 0.25)}}`;
+
+  // Mehmon uchun bosh sahifa va kirish sahifasi: menyusiz, keng ko'rinish
+  if (settings.requireLogin && !account && ['/', '/kirish'].includes(router.pathname)) {
+    return (
+      <div id="guest-shell" className="min-h-screen">
+        <style dangerouslySetInnerHTML={{ __html: colors }} />
+        <header className="sticky top-0 z-10 bg-paper/85 backdrop-blur border-b border-line">
+          <div className="max-w-[1120px] mx-auto px-4 lg:px-8 h-16 flex items-center gap-2">
+            <Link href="/" className="flex-1 flex items-center gap-2.5 font-head font-bold text-lg min-w-0"><Logo text={settings.logoText} /><span className="truncate">{settings.siteName}</span></Link>
+            <button onClick={toggleTheme} aria-label="Rejimni almashtirish" className="w-11 h-11 grid place-items-center text-mute">{dark ? <LightModeOutlined /> : <DarkModeOutlined />}</button>
+            {router.pathname !== '/kirish' && <>
+              <Link href="/kirish/" className="hidden sm:inline-flex items-center px-4 min-h-[42px] rounded-xl font-semibold text-blue hover:bg-soft">Kirish</Link>
+              <Link href="/kirish/?tab=register" className="btn !min-h-[42px] !px-4 text-[15px]">Ro'yxatdan o'tish</Link>
+            </>}
+          </div>
+        </header>
+        <main className="max-w-[1120px] mx-auto px-4 lg:px-8 pt-6 pb-16">{children}</main>
+      </div>
+    );
+  }
+
+  const SyncIcon = syncState === 'saving' ? CloudSync : syncState === 'error' ? CloudOff : CloudDone;
+  const syncText = syncState === 'saving' ? 'Saqlanmoqda…' : syncState === 'error' ? 'Saqlanmadi, internetni tekshiring' : 'Progress saqlangan';
 
   return (
     <div className="min-h-screen lg:grid lg:grid-cols-[260px_minmax(0,1fr)]">
@@ -87,7 +115,20 @@ export default function Layout({ site = FALLBACK, children }) {
             </Link>
           );
         })}
-        <div className="mt-auto bg-soft rounded-[14px] p-3.5">
+        <div className="mt-auto" />
+        {account ? (
+          <Link href="/profil/" className={`flex items-center gap-2.5 p-2 rounded-xl hover:bg-soft mb-1 ${path.startsWith('/profil') ? 'bg-soft' : ''}`}>
+            <span className="w-9 h-9 shrink-0 rounded-full bg-bluef text-white grid place-items-center font-bold">{(account.name || '?')[0].toUpperCase()}</span>
+            <span className="min-w-0 flex-1"><b className="block text-sm truncate">{account.name}</b>
+              <span className={`flex items-center gap-1 text-xs ${syncState === 'error' ? 'text-bad' : 'text-mute'}`}><SyncIcon sx={{ fontSize: 14 }} />{syncText}</span></span>
+          </Link>
+        ) : account === null && (
+          <div className="rounded-[14px] border border-line p-3 mb-1">
+            <p className="text-[13px] text-mute mb-2">Progressingiz hamma qurilmada saqlansin</p>
+            <Link href={`/kirish/?next=${encodeURIComponent(path)}`} className="btn w-full !min-h-[40px] text-sm">Kirish yoki ro'yxatdan o'tish</Link>
+          </div>
+        )}
+        <div className="bg-soft rounded-[14px] p-3.5">
           <div className="flex justify-between text-sm text-mute"><span>Bugungi maqsad</span><span><b className="text-ink">{todayCount}</b> / {goal}</span></div>
           <div className="my-2 mb-3"><Bar value={(todayCount / goal) * 100} red /></div>
           <div className="flex justify-between items-center text-sm text-mute"><span>Ketma-ket kunlar</span><span className="font-hand font-bold text-[28px] text-red leading-none">{streak}</span></div>
@@ -101,6 +142,9 @@ export default function Layout({ site = FALLBACK, children }) {
         <header className="lg:hidden sticky top-0 z-10 flex items-center gap-1 px-3.5 py-2 bg-card border-b border-line">
           <Link href="/" className="flex-1 flex items-center gap-2.5 font-head font-bold text-lg min-w-0"><Logo text={settings.logoText} /><span className="truncate">{settings.siteName}</span></Link>
           <button onClick={toggleTheme} aria-label="Rejimni almashtirish" className="w-11 h-11 grid place-items-center text-mute">{dark ? <LightModeOutlined /> : <DarkModeOutlined />}</button>
+          <Link href={account ? '/profil/' : `/kirish/?next=${encodeURIComponent(path)}`} aria-label={account ? 'Profilim' : 'Kirish'} className="w-11 h-11 grid place-items-center text-mute">
+            {account ? <span className="w-8 h-8 rounded-full bg-bluef text-white grid place-items-center font-bold text-sm">{(account.name || '?')[0].toUpperCase()}</span> : <PersonOutline />}
+          </Link>
           <Link href="/search/" aria-label="Qidirish" className="w-11 h-11 grid place-items-center text-mute"><SearchOutlined /></Link>
           <Link href="/mistakes/" aria-label="Xatolar" className="relative w-11 h-11 grid place-items-center text-mute">
             <ErrorOutlineOutlined />

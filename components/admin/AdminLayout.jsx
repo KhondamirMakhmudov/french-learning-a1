@@ -10,6 +10,7 @@ import EditOutlined from '@mui/icons-material/EditOutlined';
 import ListAltOutlined from '@mui/icons-material/ListAltOutlined';
 import TuneOutlined from '@mui/icons-material/TuneOutlined';
 import GroupOutlined from '@mui/icons-material/GroupOutlined';
+import SchoolOutlined from '@mui/icons-material/SchoolOutlined';
 import OpenInNew from '@mui/icons-material/OpenInNewRounded';
 import Logout from '@mui/icons-material/LogoutRounded';
 import MenuRounded from '@mui/icons-material/MenuRounded';
@@ -22,6 +23,7 @@ const NAV = [
   ['/admin/lessons', 'Darslar', MenuBookOutlined],
   ['/admin/texts', 'Matnlar', HearingOutlined],
   ['/admin/verbs', "Fe'llar", EditOutlined],
+  ['/admin/learners', "O'quvchilar", SchoolOutlined],
   ['/admin/menu', 'Menyu', ListAltOutlined, true],
   ['/admin/settings', 'Sozlamalar', TuneOutlined, true],
   ['/admin/users', 'Adminlar', GroupOutlined, true],

@@ -69,3 +69,6 @@ h1, h2, h3 { @apply font-head tracking-tight; line-height: 1.12; }
 /* Admin: sudrab tartiblash holatlari */
 [data-drag='self'] { opacity: .4; }
 [data-drag='over'] { box-shadow: 0 -3px 0 0 rgb(var(--blue)) inset, 0 3px 0 0 rgb(var(--blue)); }
+
+/* Kirgan o'quvchida mehmon sahifasi bir lahza ham ko'rinmasin */
+html.acct #guest-shell { visibility: hidden; }
